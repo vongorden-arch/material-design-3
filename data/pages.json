@@ -1,0 +1,2200 @@
+{
+  "": {
+    "route": "",
+    "title": "Material Design",
+    "file": "raw/official-en/home.md",
+    "tabs": [
+      {
+        "name": "Tab 1",
+        "slug": "tab-1",
+        "sitemap_url": "https://m3.material.io/"
+      }
+    ],
+    "source_url": "https://m3.material.io/",
+    "chunks": 29
+  },
+  "develop": {
+    "route": "develop",
+    "title": "Develop",
+    "file": "raw/official-en/develop.md",
+    "tabs": [
+      {
+        "name": "Overview",
+        "slug": "overview",
+        "sitemap_url": "https://m3.material.io/develop"
+      }
+    ],
+    "source_url": "https://m3.material.io/develop",
+    "chunks": 11
+  },
+  "develop/android/mdc-android": {
+    "route": "develop/android/mdc-android",
+    "title": "Android Views (MDC-Android)",
+    "file": "raw/official-en/develop/android/mdc-android.md",
+    "tabs": [
+      {
+        "name": "Tab 1",
+        "slug": "tab-1",
+        "sitemap_url": "https://m3.material.io/develop/android/mdc-android"
+      }
+    ],
+    "source_url": "https://m3.material.io/develop/android/mdc-android",
+    "chunks": 13
+  },
+  "develop/android/jetpack-compose": {
+    "route": "develop/android/jetpack-compose",
+    "title": "Jetpack Compose",
+    "file": "raw/official-en/develop/android/jetpack-compose.md",
+    "tabs": [
+      {
+        "name": "Tab 1",
+        "slug": "tab-1",
+        "sitemap_url": "https://m3.material.io/develop/android/jetpack-compose"
+      }
+    ],
+    "source_url": "https://m3.material.io/develop/android/jetpack-compose",
+    "chunks": 20
+  },
+  "develop/flutter": {
+    "route": "develop/flutter",
+    "title": "Flutter",
+    "file": "raw/official-en/develop/flutter.md",
+    "tabs": [
+      {
+        "name": "Tab 1",
+        "slug": "tab-1",
+        "sitemap_url": "https://m3.material.io/develop/flutter"
+      }
+    ],
+    "source_url": "https://m3.material.io/develop/flutter",
+    "chunks": 17
+  },
+  "develop/web": {
+    "route": "develop/web",
+    "title": "Web",
+    "file": "raw/official-en/develop/web.md",
+    "tabs": [
+      {
+        "name": "Tab 1",
+        "slug": "tab-1",
+        "sitemap_url": "https://m3.material.io/develop/web"
+      }
+    ],
+    "source_url": "https://m3.material.io/develop/web",
+    "chunks": 8
+  },
+  "foundations": {
+    "route": "foundations",
+    "title": "Foundations",
+    "file": "raw/official-en/foundations.md",
+    "tabs": [
+      {
+        "name": "Tab 1",
+        "slug": "tab-1",
+        "sitemap_url": "https://m3.material.io/foundations"
+      }
+    ],
+    "source_url": "https://m3.material.io/foundations",
+    "chunks": 8
+  },
+  "foundations/overview": {
+    "route": "foundations/overview",
+    "title": "Overview",
+    "file": "raw/official-en/foundations/overview.md",
+    "tabs": [
+      {
+        "name": "Principles",
+        "slug": "principles",
+        "sitemap_url": "https://m3.material.io/foundations/overview/principles"
+      },
+      {
+        "name": "Assistive technology",
+        "slug": "assistive-technology",
+        "sitemap_url": "https://m3.material.io/foundations/overview/assistive-technology"
+      }
+    ],
+    "source_url": "https://m3.material.io/foundations/overview",
+    "chunks": 13
+  },
+  "foundations/designing": {
+    "route": "foundations/designing",
+    "title": "Designing",
+    "file": "raw/official-en/foundations/designing.md",
+    "tabs": [
+      {
+        "name": "Overview",
+        "slug": "overview",
+        "sitemap_url": "https://m3.material.io/foundations/designing/overview"
+      },
+      {
+        "name": "Color contrast",
+        "slug": "color-contrast",
+        "sitemap_url": "https://m3.material.io/foundations/designing/color-contrast"
+      },
+      {
+        "name": "Structure",
+        "slug": "structure",
+        "sitemap_url": "https://m3.material.io/foundations/designing/structure"
+      },
+      {
+        "name": "Flow",
+        "slug": "flow",
+        "sitemap_url": "https://m3.material.io/foundations/designing/flow"
+      },
+      {
+        "name": "Elements",
+        "slug": "elements",
+        "sitemap_url": "https://m3.material.io/foundations/designing/elements"
+      }
+    ],
+    "source_url": "https://m3.material.io/foundations/designing",
+    "chunks": 78
+  },
+  "foundations/writing": {
+    "route": "foundations/writing",
+    "title": "Writing and text",
+    "file": "raw/official-en/foundations/writing.md",
+    "tabs": [
+      {
+        "name": "Best practices",
+        "slug": "best-practices",
+        "sitemap_url": "https://m3.material.io/foundations/writing/best-practices"
+      },
+      {
+        "name": "Text truncation",
+        "slug": "text-truncation",
+        "sitemap_url": "https://m3.material.io/foundations/writing/text-truncation"
+      },
+      {
+        "name": "Text resizing",
+        "slug": "text-resizing",
+        "sitemap_url": "https://m3.material.io/foundations/writing/text-resizing"
+      }
+    ],
+    "source_url": "https://m3.material.io/foundations/writing",
+    "chunks": 48
+  },
+  "foundations/content-design/overview": {
+    "route": "foundations/content-design/overview",
+    "title": "Content design",
+    "file": "raw/official-en/foundations/content-design/overview.md",
+    "tabs": [
+      {
+        "name": "Overview",
+        "slug": "overview",
+        "sitemap_url": "https://m3.material.io/foundations/content-design/overview"
+      }
+    ],
+    "source_url": "https://m3.material.io/foundations/content-design/overview",
+    "chunks": 6
+  },
+  "foundations/content-design/alt-text": {
+    "route": "foundations/content-design/alt-text",
+    "title": "Alt text",
+    "file": "raw/official-en/foundations/content-design/alt-text.md",
+    "tabs": [
+      {
+        "name": "Tab 1",
+        "slug": "tab-1",
+        "sitemap_url": "https://m3.material.io/foundations/content-design/alt-text"
+      }
+    ],
+    "source_url": "https://m3.material.io/foundations/content-design/alt-text",
+    "chunks": 48
+  },
+  "foundations/content-design/global-writing": {
+    "route": "foundations/content-design/global-writing",
+    "title": "Global writing",
+    "file": "raw/official-en/foundations/content-design/global-writing.md",
+    "tabs": [
+      {
+        "name": "Overview",
+        "slug": "overview",
+        "sitemap_url": "https://m3.material.io/foundations/content-design/global-writing/overview"
+      },
+      {
+        "name": "Word choice",
+        "slug": "word-choice",
+        "sitemap_url": "https://m3.material.io/foundations/content-design/global-writing/word-choice"
+      }
+    ],
+    "source_url": "https://m3.material.io/foundations/content-design/global-writing",
+    "chunks": 28
+  },
+  "foundations/content-design/notifications": {
+    "route": "foundations/content-design/notifications",
+    "title": "Notifications",
+    "file": "raw/official-en/foundations/content-design/notifications.md",
+    "tabs": [
+      {
+        "name": "Tab 1",
+        "slug": "tab-1",
+        "sitemap_url": "https://m3.material.io/foundations/content-design/notifications"
+      }
+    ],
+    "source_url": "https://m3.material.io/foundations/content-design/notifications",
+    "chunks": 35
+  },
+  "foundations/content-design/style-guide": {
+    "route": "foundations/content-design/style-guide",
+    "title": "Style guide",
+    "file": "raw/official-en/foundations/content-design/style-guide.md",
+    "tabs": [
+      {
+        "name": "UX writing best practices",
+        "slug": "ux-writing-best-practices",
+        "sitemap_url": "https://m3.material.io/foundations/content-design/style-guide/ux-writing-best-practices"
+      },
+      {
+        "name": "Word choice",
+        "slug": "word-choice",
+        "sitemap_url": "https://m3.material.io/foundations/content-design/style-guide/word-choice"
+      },
+      {
+        "name": "Grammar and punctuation",
+        "slug": "grammar-and-punctuation",
+        "sitemap_url": "https://m3.material.io/foundations/content-design/style-guide/grammar-and-punctuation"
+      }
+    ],
+    "source_url": "https://m3.material.io/foundations/content-design/style-guide",
+    "chunks": 60
+  },
+  "foundations/glossary": {
+    "route": "foundations/glossary",
+    "title": "Material A-Z",
+    "file": "raw/official-en/foundations/glossary.md",
+    "tabs": [
+      {
+        "name": "Tab 1",
+        "slug": "tab-1",
+        "sitemap_url": "https://m3.material.io/foundations/glossary"
+      }
+    ],
+    "source_url": "https://m3.material.io/foundations/glossary",
+    "chunks": 68
+  },
+  "foundations/building-for-all": {
+    "route": "foundations/building-for-all",
+    "title": "Building for all",
+    "file": "raw/official-en/foundations/building-for-all.md",
+    "tabs": [
+      {
+        "name": "User needs",
+        "slug": "user-needs",
+        "sitemap_url": "https://m3.material.io/foundations/building-for-all/user-needs"
+      },
+      {
+        "name": "Co-design",
+        "slug": "co-design",
+        "sitemap_url": "https://m3.material.io/foundations/building-for-all/co-design"
+      }
+    ],
+    "source_url": "https://m3.material.io/foundations/building-for-all",
+    "chunks": 12
+  },
+  "foundations/customization": {
+    "route": "foundations/customization",
+    "title": "Customizing Material",
+    "file": "raw/official-en/foundations/customization.md",
+    "tabs": [
+      {
+        "name": "Tab 1",
+        "slug": "tab-1",
+        "sitemap_url": "https://m3.material.io/foundations/customization"
+      }
+    ],
+    "source_url": "https://m3.material.io/foundations/customization",
+    "chunks": 18
+  },
+  "foundations/design-tokens": {
+    "route": "foundations/design-tokens",
+    "title": "Design tokens",
+    "file": "raw/official-en/foundations/design-tokens.md",
+    "tabs": [
+      {
+        "name": "Overview",
+        "slug": "overview",
+        "sitemap_url": "https://m3.material.io/foundations/design-tokens/overview"
+      },
+      {
+        "name": "How to use tokens",
+        "slug": "how-to-use-tokens",
+        "sitemap_url": "https://m3.material.io/foundations/design-tokens/how-to-use-tokens"
+      }
+    ],
+    "source_url": "https://m3.material.io/foundations/design-tokens",
+    "chunks": 55
+  },
+  "foundations/desktop": {
+    "route": "foundations/desktop",
+    "title": "Design for desktop",
+    "file": "raw/official-en/foundations/desktop.md",
+    "tabs": [
+      {
+        "name": "Overview",
+        "slug": "overview",
+        "sitemap_url": "https://m3.material.io/foundations/desktop/overview"
+      },
+      {
+        "name": "Layout",
+        "slug": "layout",
+        "sitemap_url": "https://m3.material.io/foundations/desktop/layout"
+      },
+      {
+        "name": "Components",
+        "slug": "components",
+        "sitemap_url": "https://m3.material.io/foundations/desktop/components"
+      },
+      {
+        "name": "Interaction",
+        "slug": "interaction",
+        "sitemap_url": "https://m3.material.io/foundations/desktop/interaction"
+      }
+    ],
+    "source_url": "https://m3.material.io/foundations/desktop",
+    "chunks": 65
+  },
+  "foundations/watches": {
+    "route": "foundations/watches",
+    "title": "Design for watches",
+    "file": "raw/official-en/foundations/watches.md",
+    "tabs": [
+      {
+        "name": "Overview",
+        "slug": "overview",
+        "sitemap_url": "https://m3.material.io/foundations/watches/overview"
+      },
+      {
+        "name": "Foundations",
+        "slug": "foundations",
+        "sitemap_url": "https://m3.material.io/foundations/watches/foundations"
+      },
+      {
+        "name": "Styles",
+        "slug": "styles",
+        "sitemap_url": "https://m3.material.io/foundations/watches/styles"
+      },
+      {
+        "name": "Layout",
+        "slug": "layout",
+        "sitemap_url": "https://m3.material.io/foundations/watches/layout"
+      }
+    ],
+    "source_url": "https://m3.material.io/foundations/watches",
+    "chunks": 80
+  },
+  "foundations/xr/design": {
+    "route": "foundations/xr/design",
+    "title": "Design for immersive XR",
+    "file": "raw/official-en/foundations/xr/design.md",
+    "tabs": [
+      {
+        "name": "Overview",
+        "slug": "overview",
+        "sitemap_url": "https://m3.material.io/foundations/xr/design/overview"
+      },
+      {
+        "name": "Interaction",
+        "slug": "interaction",
+        "sitemap_url": "https://m3.material.io/foundations/xr/design/interaction"
+      },
+      {
+        "name": "Layout",
+        "slug": "layout",
+        "sitemap_url": "https://m3.material.io/foundations/xr/design/layout"
+      },
+      {
+        "name": "Accessibility",
+        "slug": "accessibility",
+        "sitemap_url": "https://m3.material.io/foundations/xr/design/accessibility"
+      }
+    ],
+    "source_url": "https://m3.material.io/foundations/xr/design",
+    "chunks": 72
+  },
+  "foundations/xr/components": {
+    "route": "foundations/xr/components",
+    "title": "XR components",
+    "file": "raw/official-en/foundations/xr/components.md",
+    "tabs": [
+      {
+        "name": "Overview",
+        "slug": "overview",
+        "sitemap_url": "https://m3.material.io/foundations/xr/components/overview"
+      },
+      {
+        "name": "App bars",
+        "slug": "app-bars",
+        "sitemap_url": "https://m3.material.io/foundations/xr/components/app-bars"
+      },
+      {
+        "name": "Dialogs",
+        "slug": "dialogs",
+        "sitemap_url": "https://m3.material.io/foundations/xr/components/dialogs"
+      },
+      {
+        "name": "Nav bar",
+        "slug": "nav-bar",
+        "sitemap_url": "https://m3.material.io/foundations/xr/components/nav-bar"
+      },
+      {
+        "name": "Nav rail",
+        "slug": "nav-rail",
+        "sitemap_url": "https://m3.material.io/foundations/xr/components/nav-rail"
+      },
+      {
+        "name": "Toolbars",
+        "slug": "toolbars",
+        "sitemap_url": "https://m3.material.io/foundations/xr/components/toolbars"
+      }
+    ],
+    "source_url": "https://m3.material.io/foundations/xr/components",
+    "chunks": 180
+  },
+  "foundations/layout/layout-overview": {
+    "route": "foundations/layout/layout-overview",
+    "title": "Layout overview",
+    "file": "raw/official-en/foundations/layout/layout-overview.md",
+    "tabs": [
+      {
+        "name": "Overview",
+        "slug": "overview",
+        "sitemap_url": "https://m3.material.io/foundations/layout/layout-overview/overview"
+      },
+      {
+        "name": "Parts of layout",
+        "slug": "parts-of-layout",
+        "sitemap_url": "https://m3.material.io/foundations/layout/layout-overview/parts-of-layout"
+      },
+      {
+        "name": "Adaptive design",
+        "slug": "adaptive-design",
+        "sitemap_url": "https://m3.material.io/foundations/layout/layout-overview/adaptive-design"
+      },
+      {
+        "name": "Spacing",
+        "slug": "spacing",
+        "sitemap_url": "https://m3.material.io/foundations/layout/layout-overview/spacing"
+      },
+      {
+        "name": "Density",
+        "slug": "density",
+        "sitemap_url": "https://m3.material.io/foundations/layout/layout-overview/density"
+      },
+      {
+        "name": "Hardware considerations",
+        "slug": "hardware-considerations",
+        "sitemap_url": "https://m3.material.io/foundations/layout/layout-overview/hardware-considerations"
+      },
+      {
+        "name": "Bidirectionality & RTL",
+        "slug": "bidirectionality-rtl",
+        "sitemap_url": "https://m3.material.io/foundations/layout/layout-overview/bidirectionality-rtl"
+      }
+    ],
+    "source_url": "https://m3.material.io/foundations/layout/layout-overview",
+    "chunks": 203
+  },
+  "foundations/layout/breakpoints": {
+    "route": "foundations/layout/breakpoints",
+    "title": "Breakpoints",
+    "file": "raw/official-en/foundations/layout/breakpoints.md",
+    "tabs": [
+      {
+        "name": "Overview",
+        "slug": "overview",
+        "sitemap_url": "https://m3.material.io/foundations/layout/breakpoints/overview"
+      },
+      {
+        "name": "Compact",
+        "slug": "compact",
+        "sitemap_url": "https://m3.material.io/foundations/layout/breakpoints/compact"
+      },
+      {
+        "name": "Medium",
+        "slug": "medium",
+        "sitemap_url": "https://m3.material.io/foundations/layout/breakpoints/medium"
+      },
+      {
+        "name": "Expanded",
+        "slug": "expanded",
+        "sitemap_url": "https://m3.material.io/foundations/layout/breakpoints/expanded"
+      },
+      {
+        "name": "Large & extra-large",
+        "slug": "large-extra-large",
+        "sitemap_url": "https://m3.material.io/foundations/layout/breakpoints/large-extra-large"
+      }
+    ],
+    "source_url": "https://m3.material.io/foundations/layout/breakpoints",
+    "chunks": 119
+  },
+  "foundations/layout/canonical-examples": {
+    "route": "foundations/layout/canonical-examples",
+    "title": "Canonical layout examples",
+    "file": "raw/official-en/foundations/layout/canonical-examples.md",
+    "tabs": [
+      {
+        "name": "Overview",
+        "slug": "overview",
+        "sitemap_url": "https://m3.material.io/foundations/layout/canonical-examples/overview"
+      },
+      {
+        "name": "Feed",
+        "slug": "feed",
+        "sitemap_url": "https://m3.material.io/foundations/layout/canonical-examples/feed"
+      },
+      {
+        "name": "List-detail",
+        "slug": "list-detail",
+        "sitemap_url": "https://m3.material.io/foundations/layout/canonical-examples/list-detail"
+      },
+      {
+        "name": "Supporting pane",
+        "slug": "supporting-pane",
+        "sitemap_url": "https://m3.material.io/foundations/layout/canonical-examples/supporting-pane"
+      }
+    ],
+    "source_url": "https://m3.material.io/foundations/layout/canonical-examples",
+    "chunks": 79
+  },
+  "foundations/layout/scaffold": {
+    "route": "foundations/layout/scaffold",
+    "title": "Scaffold",
+    "file": "raw/official-en/foundations/layout/scaffold.md",
+    "tabs": [
+      {
+        "name": "Overview",
+        "slug": "overview",
+        "sitemap_url": "https://m3.material.io/foundations/layout/scaffold/overview"
+      },
+      {
+        "name": "Bars",
+        "slug": "bars",
+        "sitemap_url": "https://m3.material.io/foundations/layout/scaffold/bars"
+      },
+      {
+        "name": "Rails",
+        "slug": "rails",
+        "sitemap_url": "https://m3.material.io/foundations/layout/scaffold/rails"
+      },
+      {
+        "name": "Panes",
+        "slug": "panes",
+        "sitemap_url": "https://m3.material.io/foundations/layout/scaffold/panes"
+      }
+    ],
+    "source_url": "https://m3.material.io/foundations/layout/scaffold",
+    "chunks": 83
+  },
+  "foundations/layout/grids-spacing": {
+    "route": "foundations/layout/grids-spacing",
+    "title": "Grids & spacing",
+    "file": "raw/official-en/foundations/layout/grids-spacing.md",
+    "tabs": [
+      {
+        "name": "Overview",
+        "slug": "overview",
+        "sitemap_url": "https://m3.material.io/foundations/layout/grids-spacing/overview"
+      },
+      {
+        "name": "Grids",
+        "slug": "grids",
+        "sitemap_url": "https://m3.material.io/foundations/layout/grids-spacing/grids"
+      },
+      {
+        "name": "Spacing",
+        "slug": "spacing",
+        "sitemap_url": "https://m3.material.io/foundations/layout/grids-spacing/spacing"
+      },
+      {
+        "name": "Density",
+        "slug": "density",
+        "sitemap_url": "https://m3.material.io/foundations/layout/grids-spacing/density"
+      }
+    ],
+    "source_url": "https://m3.material.io/foundations/layout/grids-spacing",
+    "chunks": 94
+  },
+  "foundations/layout/bidirectionality-rtl": {
+    "route": "foundations/layout/bidirectionality-rtl",
+    "title": "Bidirectionality &amp; RTL",
+    "file": "raw/official-en/foundations/layout/bidirectionality-rtl.md",
+    "tabs": [
+      {
+        "name": "Tab 1",
+        "slug": "tab-1",
+        "sitemap_url": "https://m3.material.io/foundations/layout/bidirectionality-rtl"
+      }
+    ],
+    "source_url": "https://m3.material.io/foundations/layout/bidirectionality-rtl",
+    "chunks": 48
+  },
+  "foundations/interaction/gestures": {
+    "route": "foundations/interaction/gestures",
+    "title": "Gestures",
+    "file": "raw/official-en/foundations/interaction/gestures.md",
+    "tabs": [
+      {
+        "name": "Tab 1",
+        "slug": "tab-1",
+        "sitemap_url": "https://m3.material.io/foundations/interaction/gestures"
+      }
+    ],
+    "source_url": "https://m3.material.io/foundations/interaction/gestures",
+    "chunks": 24
+  },
+  "foundations/interaction/inputs": {
+    "route": "foundations/interaction/inputs",
+    "title": "Inputs",
+    "file": "raw/official-en/foundations/interaction/inputs.md",
+    "tabs": [
+      {
+        "name": "Tab 1",
+        "slug": "tab-1",
+        "sitemap_url": "https://m3.material.io/foundations/interaction/inputs"
+      }
+    ],
+    "source_url": "https://m3.material.io/foundations/interaction/inputs",
+    "chunks": 68
+  },
+  "foundations/interaction/selection": {
+    "route": "foundations/interaction/selection",
+    "title": "Selection",
+    "file": "raw/official-en/foundations/interaction/selection.md",
+    "tabs": [
+      {
+        "name": "Tab 1",
+        "slug": "tab-1",
+        "sitemap_url": "https://m3.material.io/foundations/interaction/selection"
+      }
+    ],
+    "source_url": "https://m3.material.io/foundations/interaction/selection",
+    "chunks": 18
+  },
+  "foundations/interaction/states": {
+    "route": "foundations/interaction/states",
+    "title": "States",
+    "file": "raw/official-en/foundations/interaction/states.md",
+    "tabs": [
+      {
+        "name": "Overview",
+        "slug": "overview",
+        "sitemap_url": "https://m3.material.io/foundations/interaction/states/overview"
+      },
+      {
+        "name": "State layers",
+        "slug": "state-layers",
+        "sitemap_url": "https://m3.material.io/foundations/interaction/states/state-layers"
+      },
+      {
+        "name": "Applying states",
+        "slug": "applying-states",
+        "sitemap_url": "https://m3.material.io/foundations/interaction/states/applying-states"
+      }
+    ],
+    "source_url": "https://m3.material.io/foundations/interaction/states",
+    "chunks": 105
+  },
+  "foundations/usability": {
+    "route": "foundations/usability",
+    "title": "Usability",
+    "file": "raw/official-en/foundations/usability.md",
+    "tabs": [
+      {
+        "name": "Overview",
+        "slug": "overview",
+        "sitemap_url": "https://m3.material.io/foundations/usability/overview"
+      },
+      {
+        "name": "Applying M3 Expressive",
+        "slug": "applying-m3-expressive",
+        "sitemap_url": "https://m3.material.io/foundations/usability/applying-m3-expressive"
+      }
+    ],
+    "source_url": "https://m3.material.io/foundations/usability",
+    "chunks": 67
+  },
+  "styles": {
+    "route": "styles",
+    "title": "Styles",
+    "file": "raw/official-en/styles.md",
+    "tabs": [
+      {
+        "name": "Tab 1",
+        "slug": "tab-1",
+        "sitemap_url": "https://m3.material.io/styles"
+      }
+    ],
+    "source_url": "https://m3.material.io/styles",
+    "chunks": 6
+  },
+  "styles/color/system": {
+    "route": "styles/color/system",
+    "title": "Color system",
+    "file": "raw/official-en/styles/color/system.md",
+    "tabs": [
+      {
+        "name": "Overview",
+        "slug": "overview",
+        "sitemap_url": "https://m3.material.io/styles/color/system/overview"
+      },
+      {
+        "name": "How the system works",
+        "slug": "how-the-system-works",
+        "sitemap_url": "https://m3.material.io/styles/color/system/how-the-system-works"
+      }
+    ],
+    "source_url": "https://m3.material.io/styles/color/system",
+    "chunks": 93
+  },
+  "styles/color/roles": {
+    "route": "styles/color/roles",
+    "title": "Color roles",
+    "file": "raw/official-en/styles/color/roles.md",
+    "tabs": [
+      {
+        "name": "Tab 1",
+        "slug": "tab-1",
+        "sitemap_url": "https://m3.material.io/styles/color/roles"
+      }
+    ],
+    "source_url": "https://m3.material.io/styles/color/roles",
+    "chunks": 77
+  },
+  "styles/color/choosing-a-scheme": {
+    "route": "styles/color/choosing-a-scheme",
+    "title": "Choosing a scheme",
+    "file": "raw/official-en/styles/color/choosing-a-scheme.md",
+    "tabs": [
+      {
+        "name": "Tab 1",
+        "slug": "tab-1",
+        "sitemap_url": "https://m3.material.io/styles/color/choosing-a-scheme"
+      }
+    ],
+    "source_url": "https://m3.material.io/styles/color/choosing-a-scheme",
+    "chunks": 15
+  },
+  "styles/color/static": {
+    "route": "styles/color/static",
+    "title": "Static color schemes",
+    "file": "raw/official-en/styles/color/static.md",
+    "tabs": [
+      {
+        "name": "Baseline",
+        "slug": "baseline",
+        "sitemap_url": "https://m3.material.io/styles/color/static/baseline"
+      },
+      {
+        "name": "Custom brand",
+        "slug": "custom-brand",
+        "sitemap_url": "https://m3.material.io/styles/color/static/custom-brand"
+      }
+    ],
+    "source_url": "https://m3.material.io/styles/color/static",
+    "chunks": 18
+  },
+  "styles/color/dynamic": {
+    "route": "styles/color/dynamic",
+    "title": "Dynamic color schemes",
+    "file": "raw/official-en/styles/color/dynamic.md",
+    "tabs": [
+      {
+        "name": "Choosing a source",
+        "slug": "choosing-a-source",
+        "sitemap_url": "https://m3.material.io/styles/color/dynamic/choosing-a-source"
+      },
+      {
+        "name": "User-generated source",
+        "slug": "user-generated-source",
+        "sitemap_url": "https://m3.material.io/styles/color/dynamic/user-generated-source"
+      },
+      {
+        "name": "Content-based source",
+        "slug": "content-based-source",
+        "sitemap_url": "https://m3.material.io/styles/color/dynamic/content-based-source"
+      }
+    ],
+    "source_url": "https://m3.material.io/styles/color/dynamic",
+    "chunks": 28
+  },
+  "styles/color/advanced": {
+    "route": "styles/color/advanced",
+    "title": "Advanced customizations",
+    "file": "raw/official-en/styles/color/advanced.md",
+    "tabs": [
+      {
+        "name": "Overview",
+        "slug": "overview",
+        "sitemap_url": "https://m3.material.io/styles/color/advanced/overview"
+      },
+      {
+        "name": "Apply colors",
+        "slug": "apply-colors",
+        "sitemap_url": "https://m3.material.io/styles/color/advanced/apply-colors"
+      },
+      {
+        "name": "Define new colors",
+        "slug": "define-new-colors",
+        "sitemap_url": "https://m3.material.io/styles/color/advanced/define-new-colors"
+      },
+      {
+        "name": "Adjust existing colors",
+        "slug": "adjust-existing-colors",
+        "sitemap_url": "https://m3.material.io/styles/color/advanced/adjust-existing-colors"
+      }
+    ],
+    "source_url": "https://m3.material.io/styles/color/advanced",
+    "chunks": 47
+  },
+  "styles/color/resources": {
+    "route": "styles/color/resources",
+    "title": "Color resources",
+    "file": "raw/official-en/styles/color/resources.md",
+    "tabs": [
+      {
+        "name": "Tab 1",
+        "slug": "tab-1",
+        "sitemap_url": "https://m3.material.io/styles/color/resources"
+      }
+    ],
+    "source_url": "https://m3.material.io/styles/color/resources",
+    "chunks": 4
+  },
+  "styles/icons": {
+    "route": "styles/icons",
+    "title": "Icons",
+    "file": "raw/official-en/styles/icons.md",
+    "tabs": [
+      {
+        "name": "Overview",
+        "slug": "overview",
+        "sitemap_url": "https://m3.material.io/styles/icons/overview"
+      },
+      {
+        "name": "Designing icons",
+        "slug": "designing-icons",
+        "sitemap_url": "https://m3.material.io/styles/icons/designing-icons"
+      },
+      {
+        "name": "Applying icons",
+        "slug": "applying-icons",
+        "sitemap_url": "https://m3.material.io/styles/icons/applying-icons"
+      }
+    ],
+    "source_url": "https://m3.material.io/styles/icons",
+    "chunks": 132
+  },
+  "styles/shape": {
+    "route": "styles/shape",
+    "title": "Shape",
+    "file": "raw/official-en/styles/shape.md",
+    "tabs": [
+      {
+        "name": "Overview & principles",
+        "slug": "overview-principles",
+        "sitemap_url": "https://m3.material.io/styles/shape/overview-principles"
+      },
+      {
+        "name": "Corner radius scale",
+        "slug": "corner-radius-scale",
+        "sitemap_url": "https://m3.material.io/styles/shape/corner-radius-scale"
+      },
+      {
+        "name": "Shape morph",
+        "slug": "shape-morph",
+        "sitemap_url": "https://m3.material.io/styles/shape/shape-morph"
+      }
+    ],
+    "source_url": "https://m3.material.io/styles/shape",
+    "chunks": 61
+  },
+  "styles/spacing": {
+    "route": "styles/spacing",
+    "title": "Spacing",
+    "file": "raw/official-en/styles/spacing.md",
+    "tabs": [
+      {
+        "name": "Overview",
+        "slug": "overview",
+        "sitemap_url": "https://m3.material.io/styles/spacing/overview"
+      },
+      {
+        "name": "Applying spacing",
+        "slug": "applying-spacing",
+        "sitemap_url": "https://m3.material.io/styles/spacing/applying-spacing"
+      },
+      {
+        "name": "Tokens",
+        "slug": "tokens",
+        "sitemap_url": "https://m3.material.io/styles/spacing/tokens"
+      }
+    ],
+    "source_url": "https://m3.material.io/styles/spacing",
+    "chunks": 48
+  },
+  "styles/typography": {
+    "route": "styles/typography",
+    "title": "Typography",
+    "file": "raw/official-en/styles/typography.md",
+    "tabs": [
+      {
+        "name": "Overview",
+        "slug": "overview",
+        "sitemap_url": "https://m3.material.io/styles/typography/overview"
+      },
+      {
+        "name": "Fonts",
+        "slug": "fonts",
+        "sitemap_url": "https://m3.material.io/styles/typography/fonts"
+      },
+      {
+        "name": "Type scale & tokens",
+        "slug": "type-scale-tokens",
+        "sitemap_url": "https://m3.material.io/styles/typography/type-scale-tokens"
+      },
+      {
+        "name": "Applying type",
+        "slug": "applying-type",
+        "sitemap_url": "https://m3.material.io/styles/typography/applying-type"
+      },
+      {
+        "name": "Editorial treatments",
+        "slug": "editorial-treatments",
+        "sitemap_url": "https://m3.material.io/styles/typography/editorial-treatments"
+      }
+    ],
+    "source_url": "https://m3.material.io/styles/typography",
+    "chunks": 188
+  },
+  "styles/elevation": {
+    "route": "styles/elevation",
+    "title": "Elevation",
+    "file": "raw/official-en/styles/elevation.md",
+    "tabs": [
+      {
+        "name": "Overview",
+        "slug": "overview",
+        "sitemap_url": "https://m3.material.io/styles/elevation/overview"
+      },
+      {
+        "name": "Applying elevation",
+        "slug": "applying-elevation",
+        "sitemap_url": "https://m3.material.io/styles/elevation/applying-elevation"
+      },
+      {
+        "name": "Tokens",
+        "slug": "tokens",
+        "sitemap_url": "https://m3.material.io/styles/elevation/tokens"
+      }
+    ],
+    "source_url": "https://m3.material.io/styles/elevation",
+    "chunks": 52
+  },
+  "styles/motion/overview": {
+    "route": "styles/motion/overview",
+    "title": "Motion physics system",
+    "file": "raw/official-en/styles/motion/overview.md",
+    "tabs": [
+      {
+        "name": "How it works",
+        "slug": "how-it-works",
+        "sitemap_url": "https://m3.material.io/styles/motion/overview/how-it-works"
+      },
+      {
+        "name": "Specs",
+        "slug": "specs",
+        "sitemap_url": "https://m3.material.io/styles/motion/overview/specs"
+      }
+    ],
+    "source_url": "https://m3.material.io/styles/motion/overview",
+    "chunks": 44
+  },
+  "styles/motion/easing-and-duration": {
+    "route": "styles/motion/easing-and-duration",
+    "title": "Easing and duration",
+    "file": "raw/official-en/styles/motion/easing-and-duration.md",
+    "tabs": [
+      {
+        "name": "Applying easing & duration",
+        "slug": "applying-easing-duration",
+        "sitemap_url": "https://m3.material.io/styles/motion/easing-and-duration/applying-easing-duration"
+      },
+      {
+        "name": "Tokens & specs",
+        "slug": "tokens-specs",
+        "sitemap_url": "https://m3.material.io/styles/motion/easing-and-duration/tokens-specs"
+      }
+    ],
+    "source_url": "https://m3.material.io/styles/motion/easing-and-duration",
+    "chunks": 62
+  },
+  "styles/motion/transitions": {
+    "route": "styles/motion/transitions",
+    "title": "Transitions",
+    "file": "raw/official-en/styles/motion/transitions.md",
+    "tabs": [
+      {
+        "name": "Transition patterns",
+        "slug": "transition-patterns",
+        "sitemap_url": "https://m3.material.io/styles/motion/transitions/transition-patterns"
+      },
+      {
+        "name": "Applying transitions",
+        "slug": "applying-transitions",
+        "sitemap_url": "https://m3.material.io/styles/motion/transitions/applying-transitions"
+      }
+    ],
+    "source_url": "https://m3.material.io/styles/motion/transitions",
+    "chunks": 107
+  },
+  "components": {
+    "route": "components",
+    "title": "Components",
+    "file": "raw/official-en/components.md",
+    "tabs": [
+      {
+        "name": "Tab 1",
+        "slug": "tab-1",
+        "sitemap_url": "https://m3.material.io/components"
+      }
+    ],
+    "source_url": "https://m3.material.io/components",
+    "chunks": 48
+  },
+  "components/all-buttons": {
+    "route": "components/all-buttons",
+    "title": "All buttons",
+    "file": "raw/official-en/components/all-buttons.md",
+    "tabs": [
+      {
+        "name": "Tab 1",
+        "slug": "tab-1",
+        "sitemap_url": "https://m3.material.io/components/all-buttons"
+      }
+    ],
+    "source_url": "https://m3.material.io/components/all-buttons",
+    "chunks": 14
+  },
+  "components/buttons": {
+    "route": "components/buttons",
+    "title": "Buttons",
+    "file": "raw/official-en/components/buttons.md",
+    "tabs": [
+      {
+        "name": "Overview",
+        "slug": "overview",
+        "sitemap_url": "https://m3.material.io/components/buttons/overview"
+      },
+      {
+        "name": "Specs",
+        "slug": "specs",
+        "sitemap_url": "https://m3.material.io/components/buttons/specs"
+      },
+      {
+        "name": "Guidelines",
+        "slug": "guidelines",
+        "sitemap_url": "https://m3.material.io/components/buttons/guidelines"
+      },
+      {
+        "name": "Accessibility",
+        "slug": "accessibility",
+        "sitemap_url": "https://m3.material.io/components/buttons/accessibility"
+      }
+    ],
+    "source_url": "https://m3.material.io/components/buttons",
+    "chunks": 168
+  },
+  "components/button-groups": {
+    "route": "components/button-groups",
+    "title": "Button groups",
+    "file": "raw/official-en/components/button-groups.md",
+    "tabs": [
+      {
+        "name": "Overview",
+        "slug": "overview",
+        "sitemap_url": "https://m3.material.io/components/button-groups/overview"
+      },
+      {
+        "name": "Specs",
+        "slug": "specs",
+        "sitemap_url": "https://m3.material.io/components/button-groups/specs"
+      },
+      {
+        "name": "Guidelines",
+        "slug": "guidelines",
+        "sitemap_url": "https://m3.material.io/components/button-groups/guidelines"
+      },
+      {
+        "name": "Accessibility",
+        "slug": "accessibility",
+        "sitemap_url": "https://m3.material.io/components/button-groups/accessibility"
+      }
+    ],
+    "source_url": "https://m3.material.io/components/button-groups",
+    "chunks": 102
+  },
+  "components/floating-action-button": {
+    "route": "components/floating-action-button",
+    "title": "FABs",
+    "file": "raw/official-en/components/floating-action-button.md",
+    "tabs": [
+      {
+        "name": "Overview",
+        "slug": "overview",
+        "sitemap_url": "https://m3.material.io/components/floating-action-button/overview"
+      },
+      {
+        "name": "Specs",
+        "slug": "specs",
+        "sitemap_url": "https://m3.material.io/components/floating-action-button/specs"
+      },
+      {
+        "name": "Guidelines",
+        "slug": "guidelines",
+        "sitemap_url": "https://m3.material.io/components/floating-action-button/guidelines"
+      },
+      {
+        "name": "Accessibility",
+        "slug": "accessibility",
+        "sitemap_url": "https://m3.material.io/components/floating-action-button/accessibility"
+      }
+    ],
+    "source_url": "https://m3.material.io/components/floating-action-button",
+    "chunks": 107
+  },
+  "components/extended-fab": {
+    "route": "components/extended-fab",
+    "title": "Extended FABs",
+    "file": "raw/official-en/components/extended-fab.md",
+    "tabs": [
+      {
+        "name": "Overview",
+        "slug": "overview",
+        "sitemap_url": "https://m3.material.io/components/extended-fab/overview"
+      },
+      {
+        "name": "Specs",
+        "slug": "specs",
+        "sitemap_url": "https://m3.material.io/components/extended-fab/specs"
+      },
+      {
+        "name": "Guidelines",
+        "slug": "guidelines",
+        "sitemap_url": "https://m3.material.io/components/extended-fab/guidelines"
+      },
+      {
+        "name": "Accessibility",
+        "slug": "accessibility",
+        "sitemap_url": "https://m3.material.io/components/extended-fab/accessibility"
+      }
+    ],
+    "source_url": "https://m3.material.io/components/extended-fab",
+    "chunks": 126
+  },
+  "components/fab-menu": {
+    "route": "components/fab-menu",
+    "title": "FAB menu",
+    "file": "raw/official-en/components/fab-menu.md",
+    "tabs": [
+      {
+        "name": "Overview",
+        "slug": "overview",
+        "sitemap_url": "https://m3.material.io/components/fab-menu/overview"
+      },
+      {
+        "name": "Specs",
+        "slug": "specs",
+        "sitemap_url": "https://m3.material.io/components/fab-menu/specs"
+      },
+      {
+        "name": "Guidelines",
+        "slug": "guidelines",
+        "sitemap_url": "https://m3.material.io/components/fab-menu/guidelines"
+      },
+      {
+        "name": "Accessibility",
+        "slug": "accessibility",
+        "sitemap_url": "https://m3.material.io/components/fab-menu/accessibility"
+      }
+    ],
+    "source_url": "https://m3.material.io/components/fab-menu",
+    "chunks": 107
+  },
+  "components/icon-buttons": {
+    "route": "components/icon-buttons",
+    "title": "Icon buttons",
+    "file": "raw/official-en/components/icon-buttons.md",
+    "tabs": [
+      {
+        "name": "Overview",
+        "slug": "overview",
+        "sitemap_url": "https://m3.material.io/components/icon-buttons/overview"
+      },
+      {
+        "name": "Specs",
+        "slug": "specs",
+        "sitemap_url": "https://m3.material.io/components/icon-buttons/specs"
+      },
+      {
+        "name": "Guidelines",
+        "slug": "guidelines",
+        "sitemap_url": "https://m3.material.io/components/icon-buttons/guidelines"
+      },
+      {
+        "name": "Accessibility",
+        "slug": "accessibility",
+        "sitemap_url": "https://m3.material.io/components/icon-buttons/accessibility"
+      }
+    ],
+    "source_url": "https://m3.material.io/components/icon-buttons",
+    "chunks": 119
+  },
+  "components/segmented-buttons": {
+    "route": "components/segmented-buttons",
+    "title": "Segmented buttons",
+    "file": "raw/official-en/components/segmented-buttons.md",
+    "tabs": [
+      {
+        "name": "Overview",
+        "slug": "overview",
+        "sitemap_url": "https://m3.material.io/components/segmented-buttons/overview"
+      },
+      {
+        "name": "Specs",
+        "slug": "specs",
+        "sitemap_url": "https://m3.material.io/components/segmented-buttons/specs"
+      },
+      {
+        "name": "Guidelines",
+        "slug": "guidelines",
+        "sitemap_url": "https://m3.material.io/components/segmented-buttons/guidelines"
+      },
+      {
+        "name": "Accessibility",
+        "slug": "accessibility",
+        "sitemap_url": "https://m3.material.io/components/segmented-buttons/accessibility"
+      }
+    ],
+    "source_url": "https://m3.material.io/components/segmented-buttons",
+    "chunks": 87
+  },
+  "components/split-button": {
+    "route": "components/split-button",
+    "title": "Split buttons",
+    "file": "raw/official-en/components/split-button.md",
+    "tabs": [
+      {
+        "name": "Overview",
+        "slug": "overview",
+        "sitemap_url": "https://m3.material.io/components/split-button/overview"
+      },
+      {
+        "name": "Specs",
+        "slug": "specs",
+        "sitemap_url": "https://m3.material.io/components/split-button/specs"
+      },
+      {
+        "name": "Guidelines",
+        "slug": "guidelines",
+        "sitemap_url": "https://m3.material.io/components/split-button/guidelines"
+      },
+      {
+        "name": "Accessibility",
+        "slug": "accessibility",
+        "sitemap_url": "https://m3.material.io/components/split-button/accessibility"
+      }
+    ],
+    "source_url": "https://m3.material.io/components/split-button",
+    "chunks": 82
+  },
+  "components/toolbars": {
+    "route": "components/toolbars",
+    "title": "Toolbars",
+    "file": "raw/official-en/components/toolbars.md",
+    "tabs": [
+      {
+        "name": "Overview",
+        "slug": "overview",
+        "sitemap_url": "https://m3.material.io/components/toolbars/overview"
+      },
+      {
+        "name": "Specs",
+        "slug": "specs",
+        "sitemap_url": "https://m3.material.io/components/toolbars/specs"
+      },
+      {
+        "name": "Guidelines",
+        "slug": "guidelines",
+        "sitemap_url": "https://m3.material.io/components/toolbars/guidelines"
+      },
+      {
+        "name": "XR",
+        "slug": "xr",
+        "sitemap_url": "https://m3.material.io/components/toolbars/xr"
+      },
+      {
+        "name": "Accessibility",
+        "slug": "accessibility",
+        "sitemap_url": "https://m3.material.io/components/toolbars/accessibility"
+      }
+    ],
+    "source_url": "https://m3.material.io/components/toolbars",
+    "chunks": 191
+  },
+  "components/bottom-sheets": {
+    "route": "components/bottom-sheets",
+    "title": "Bottom sheets",
+    "file": "raw/official-en/components/bottom-sheets.md",
+    "tabs": [
+      {
+        "name": "Overview",
+        "slug": "overview",
+        "sitemap_url": "https://m3.material.io/components/bottom-sheets/overview"
+      },
+      {
+        "name": "Specs",
+        "slug": "specs",
+        "sitemap_url": "https://m3.material.io/components/bottom-sheets/specs"
+      },
+      {
+        "name": "Guidelines",
+        "slug": "guidelines",
+        "sitemap_url": "https://m3.material.io/components/bottom-sheets/guidelines"
+      },
+      {
+        "name": "Accessibility",
+        "slug": "accessibility",
+        "sitemap_url": "https://m3.material.io/components/bottom-sheets/accessibility"
+      }
+    ],
+    "source_url": "https://m3.material.io/components/bottom-sheets",
+    "chunks": 83
+  },
+  "components/cards": {
+    "route": "components/cards",
+    "title": "Cards",
+    "file": "raw/official-en/components/cards.md",
+    "tabs": [
+      {
+        "name": "Overview",
+        "slug": "overview",
+        "sitemap_url": "https://m3.material.io/components/cards/overview"
+      },
+      {
+        "name": "Specs",
+        "slug": "specs",
+        "sitemap_url": "https://m3.material.io/components/cards/specs"
+      },
+      {
+        "name": "Guidelines",
+        "slug": "guidelines",
+        "sitemap_url": "https://m3.material.io/components/cards/guidelines"
+      },
+      {
+        "name": "Accessibility",
+        "slug": "accessibility",
+        "sitemap_url": "https://m3.material.io/components/cards/accessibility"
+      }
+    ],
+    "source_url": "https://m3.material.io/components/cards",
+    "chunks": 145
+  },
+  "components/carousel": {
+    "route": "components/carousel",
+    "title": "Carousel",
+    "file": "raw/official-en/components/carousel.md",
+    "tabs": [
+      {
+        "name": "Overview",
+        "slug": "overview",
+        "sitemap_url": "https://m3.material.io/components/carousel/overview"
+      },
+      {
+        "name": "Specs",
+        "slug": "specs",
+        "sitemap_url": "https://m3.material.io/components/carousel/specs"
+      },
+      {
+        "name": "Guidelines",
+        "slug": "guidelines",
+        "sitemap_url": "https://m3.material.io/components/carousel/guidelines"
+      },
+      {
+        "name": "Accessibility",
+        "slug": "accessibility",
+        "sitemap_url": "https://m3.material.io/components/carousel/accessibility"
+      }
+    ],
+    "source_url": "https://m3.material.io/components/carousel",
+    "chunks": 133
+  },
+  "components/chips": {
+    "route": "components/chips",
+    "title": "Chips",
+    "file": "raw/official-en/components/chips.md",
+    "tabs": [
+      {
+        "name": "Overview",
+        "slug": "overview",
+        "sitemap_url": "https://m3.material.io/components/chips/overview"
+      },
+      {
+        "name": "Specs",
+        "slug": "specs",
+        "sitemap_url": "https://m3.material.io/components/chips/specs"
+      },
+      {
+        "name": "Guidelines",
+        "slug": "guidelines",
+        "sitemap_url": "https://m3.material.io/components/chips/guidelines"
+      },
+      {
+        "name": "Accessibility",
+        "slug": "accessibility",
+        "sitemap_url": "https://m3.material.io/components/chips/accessibility"
+      }
+    ],
+    "source_url": "https://m3.material.io/components/chips",
+    "chunks": 187
+  },
+  "components/dialogs": {
+    "route": "components/dialogs",
+    "title": "Dialogs",
+    "file": "raw/official-en/components/dialogs.md",
+    "tabs": [
+      {
+        "name": "Overview",
+        "slug": "overview",
+        "sitemap_url": "https://m3.material.io/components/dialogs/overview"
+      },
+      {
+        "name": "Specs",
+        "slug": "specs",
+        "sitemap_url": "https://m3.material.io/components/dialogs/specs"
+      },
+      {
+        "name": "Guidelines",
+        "slug": "guidelines",
+        "sitemap_url": "https://m3.material.io/components/dialogs/guidelines"
+      },
+      {
+        "name": "XR",
+        "slug": "xr",
+        "sitemap_url": "https://m3.material.io/components/dialogs/xr"
+      },
+      {
+        "name": "Accessibility",
+        "slug": "accessibility",
+        "sitemap_url": "https://m3.material.io/components/dialogs/accessibility"
+      }
+    ],
+    "source_url": "https://m3.material.io/components/dialogs",
+    "chunks": 152
+  },
+  "components/divider": {
+    "route": "components/divider",
+    "title": "Divider",
+    "file": "raw/official-en/components/divider.md",
+    "tabs": [
+      {
+        "name": "Overview",
+        "slug": "overview",
+        "sitemap_url": "https://m3.material.io/components/divider/overview"
+      },
+      {
+        "name": "Specs",
+        "slug": "specs",
+        "sitemap_url": "https://m3.material.io/components/divider/specs"
+      },
+      {
+        "name": "Guidelines",
+        "slug": "guidelines",
+        "sitemap_url": "https://m3.material.io/components/divider/guidelines"
+      },
+      {
+        "name": "Accessibility",
+        "slug": "accessibility",
+        "sitemap_url": "https://m3.material.io/components/divider/accessibility"
+      }
+    ],
+    "source_url": "https://m3.material.io/components/divider",
+    "chunks": 43
+  },
+  "components/menus": {
+    "route": "components/menus",
+    "title": "Menus",
+    "file": "raw/official-en/components/menus.md",
+    "tabs": [
+      {
+        "name": "Overview",
+        "slug": "overview",
+        "sitemap_url": "https://m3.material.io/components/menus/overview"
+      },
+      {
+        "name": "Specs",
+        "slug": "specs",
+        "sitemap_url": "https://m3.material.io/components/menus/specs"
+      },
+      {
+        "name": "Guidelines",
+        "slug": "guidelines",
+        "sitemap_url": "https://m3.material.io/components/menus/guidelines"
+      },
+      {
+        "name": "Accessibility",
+        "slug": "accessibility",
+        "sitemap_url": "https://m3.material.io/components/menus/accessibility"
+      }
+    ],
+    "source_url": "https://m3.material.io/components/menus",
+    "chunks": 149
+  },
+  "components/navigation-bar": {
+    "route": "components/navigation-bar",
+    "title": "Navigation bar",
+    "file": "raw/official-en/components/navigation-bar.md",
+    "tabs": [
+      {
+        "name": "Overview",
+        "slug": "overview",
+        "sitemap_url": "https://m3.material.io/components/navigation-bar/overview"
+      },
+      {
+        "name": "Specs",
+        "slug": "specs",
+        "sitemap_url": "https://m3.material.io/components/navigation-bar/specs"
+      },
+      {
+        "name": "Guidelines",
+        "slug": "guidelines",
+        "sitemap_url": "https://m3.material.io/components/navigation-bar/guidelines"
+      },
+      {
+        "name": "XR",
+        "slug": "xr",
+        "sitemap_url": "https://m3.material.io/components/navigation-bar/xr"
+      },
+      {
+        "name": "Accessibility",
+        "slug": "accessibility",
+        "sitemap_url": "https://m3.material.io/components/navigation-bar/accessibility"
+      }
+    ],
+    "source_url": "https://m3.material.io/components/navigation-bar",
+    "chunks": 171
+  },
+  "components/navigation-drawer": {
+    "route": "components/navigation-drawer",
+    "title": "Navigation drawer",
+    "file": "raw/official-en/components/navigation-drawer.md",
+    "tabs": [
+      {
+        "name": "Overview",
+        "slug": "overview",
+        "sitemap_url": "https://m3.material.io/components/navigation-drawer/overview"
+      },
+      {
+        "name": "Specs",
+        "slug": "specs",
+        "sitemap_url": "https://m3.material.io/components/navigation-drawer/specs"
+      },
+      {
+        "name": "Guidelines",
+        "slug": "guidelines",
+        "sitemap_url": "https://m3.material.io/components/navigation-drawer/guidelines"
+      },
+      {
+        "name": "Accessibility",
+        "slug": "accessibility",
+        "sitemap_url": "https://m3.material.io/components/navigation-drawer/accessibility"
+      }
+    ],
+    "source_url": "https://m3.material.io/components/navigation-drawer",
+    "chunks": 124
+  },
+  "components/navigation-rail": {
+    "route": "components/navigation-rail",
+    "title": "Navigation rail",
+    "file": "raw/official-en/components/navigation-rail.md",
+    "tabs": [
+      {
+        "name": "Overview",
+        "slug": "overview",
+        "sitemap_url": "https://m3.material.io/components/navigation-rail/overview"
+      },
+      {
+        "name": "Specs",
+        "slug": "specs",
+        "sitemap_url": "https://m3.material.io/components/navigation-rail/specs"
+      },
+      {
+        "name": "Guidelines",
+        "slug": "guidelines",
+        "sitemap_url": "https://m3.material.io/components/navigation-rail/guidelines"
+      },
+      {
+        "name": "XR",
+        "slug": "xr",
+        "sitemap_url": "https://m3.material.io/components/navigation-rail/xr"
+      },
+      {
+        "name": "Accessibility",
+        "slug": "accessibility",
+        "sitemap_url": "https://m3.material.io/components/navigation-rail/accessibility"
+      }
+    ],
+    "source_url": "https://m3.material.io/components/navigation-rail",
+    "chunks": 182
+  },
+  "components/loading-indicator": {
+    "route": "components/loading-indicator",
+    "title": "Loading indicator",
+    "file": "raw/official-en/components/loading-indicator.md",
+    "tabs": [
+      {
+        "name": "Overview",
+        "slug": "overview",
+        "sitemap_url": "https://m3.material.io/components/loading-indicator/overview"
+      },
+      {
+        "name": "Specs",
+        "slug": "specs",
+        "sitemap_url": "https://m3.material.io/components/loading-indicator/specs"
+      },
+      {
+        "name": "Guidelines",
+        "slug": "guidelines",
+        "sitemap_url": "https://m3.material.io/components/loading-indicator/guidelines"
+      },
+      {
+        "name": "Accessibility",
+        "slug": "accessibility",
+        "sitemap_url": "https://m3.material.io/components/loading-indicator/accessibility"
+      }
+    ],
+    "source_url": "https://m3.material.io/components/loading-indicator",
+    "chunks": 80
+  },
+  "components/progress-indicators": {
+    "route": "components/progress-indicators",
+    "title": "Progress indicators",
+    "file": "raw/official-en/components/progress-indicators.md",
+    "tabs": [
+      {
+        "name": "Overview",
+        "slug": "overview",
+        "sitemap_url": "https://m3.material.io/components/progress-indicators/overview"
+      },
+      {
+        "name": "Specs",
+        "slug": "specs",
+        "sitemap_url": "https://m3.material.io/components/progress-indicators/specs"
+      },
+      {
+        "name": "Guidelines",
+        "slug": "guidelines",
+        "sitemap_url": "https://m3.material.io/components/progress-indicators/guidelines"
+      },
+      {
+        "name": "Accessibility",
+        "slug": "accessibility",
+        "sitemap_url": "https://m3.material.io/components/progress-indicators/accessibility"
+      }
+    ],
+    "source_url": "https://m3.material.io/components/progress-indicators",
+    "chunks": 98
+  },
+  "components/radio-button": {
+    "route": "components/radio-button",
+    "title": "Radio button",
+    "file": "raw/official-en/components/radio-button.md",
+    "tabs": [
+      {
+        "name": "Overview",
+        "slug": "overview",
+        "sitemap_url": "https://m3.material.io/components/radio-button/overview"
+      },
+      {
+        "name": "Specs",
+        "slug": "specs",
+        "sitemap_url": "https://m3.material.io/components/radio-button/specs"
+      },
+      {
+        "name": "Guidelines",
+        "slug": "guidelines",
+        "sitemap_url": "https://m3.material.io/components/radio-button/guidelines"
+      },
+      {
+        "name": "Accessibility",
+        "slug": "accessibility",
+        "sitemap_url": "https://m3.material.io/components/radio-button/accessibility"
+      }
+    ],
+    "source_url": "https://m3.material.io/components/radio-button",
+    "chunks": 66
+  },
+  "components/scroll-fields": {
+    "route": "components/scroll-fields",
+    "title": "Scroll fields",
+    "file": "raw/official-en/components/scroll-fields.md",
+    "tabs": [
+      {
+        "name": "Overview",
+        "slug": "overview",
+        "sitemap_url": "https://m3.material.io/components/scroll-fields/overview"
+      },
+      {
+        "name": "Specs",
+        "slug": "specs",
+        "sitemap_url": "https://m3.material.io/components/scroll-fields/specs"
+      },
+      {
+        "name": "Guidelines",
+        "slug": "guidelines",
+        "sitemap_url": "https://m3.material.io/components/scroll-fields/guidelines"
+      },
+      {
+        "name": "Accessibility",
+        "slug": "accessibility",
+        "sitemap_url": "https://m3.material.io/components/scroll-fields/accessibility"
+      }
+    ],
+    "source_url": "https://m3.material.io/components/scroll-fields",
+    "chunks": 72
+  },
+  "components/search": {
+    "route": "components/search",
+    "title": "Search",
+    "file": "raw/official-en/components/search.md",
+    "tabs": [
+      {
+        "name": "Overview",
+        "slug": "overview",
+        "sitemap_url": "https://m3.material.io/components/search/overview"
+      },
+      {
+        "name": "Specs",
+        "slug": "specs",
+        "sitemap_url": "https://m3.material.io/components/search/specs"
+      },
+      {
+        "name": "Guidelines",
+        "slug": "guidelines",
+        "sitemap_url": "https://m3.material.io/components/search/guidelines"
+      },
+      {
+        "name": "Accessibility",
+        "slug": "accessibility",
+        "sitemap_url": "https://m3.material.io/components/search/accessibility"
+      }
+    ],
+    "source_url": "https://m3.material.io/components/search",
+    "chunks": 142
+  },
+  "components/side-sheets": {
+    "route": "components/side-sheets",
+    "title": "Side sheets",
+    "file": "raw/official-en/components/side-sheets.md",
+    "tabs": [
+      {
+        "name": "Overview",
+        "slug": "overview",
+        "sitemap_url": "https://m3.material.io/components/side-sheets/overview"
+      },
+      {
+        "name": "Specs",
+        "slug": "specs",
+        "sitemap_url": "https://m3.material.io/components/side-sheets/specs"
+      },
+      {
+        "name": "Guidelines",
+        "slug": "guidelines",
+        "sitemap_url": "https://m3.material.io/components/side-sheets/guidelines"
+      },
+      {
+        "name": "Accessibility",
+        "slug": "accessibility",
+        "sitemap_url": "https://m3.material.io/components/side-sheets/accessibility"
+      }
+    ],
+    "source_url": "https://m3.material.io/components/side-sheets",
+    "chunks": 74
+  },
+  "components/sliders": {
+    "route": "components/sliders",
+    "title": "Sliders",
+    "file": "raw/official-en/components/sliders.md",
+    "tabs": [
+      {
+        "name": "Overview",
+        "slug": "overview",
+        "sitemap_url": "https://m3.material.io/components/sliders/overview"
+      },
+      {
+        "name": "Specs",
+        "slug": "specs",
+        "sitemap_url": "https://m3.material.io/components/sliders/specs"
+      },
+      {
+        "name": "Guidelines",
+        "slug": "guidelines",
+        "sitemap_url": "https://m3.material.io/components/sliders/guidelines"
+      },
+      {
+        "name": "Accessibility",
+        "slug": "accessibility",
+        "sitemap_url": "https://m3.material.io/components/sliders/accessibility"
+      }
+    ],
+    "source_url": "https://m3.material.io/components/sliders",
+    "chunks": 109
+  },
+  "components/switch": {
+    "route": "components/switch",
+    "title": "Switch",
+    "file": "raw/official-en/components/switch.md",
+    "tabs": [
+      {
+        "name": "Overview",
+        "slug": "overview",
+        "sitemap_url": "https://m3.material.io/components/switch/overview"
+      },
+      {
+        "name": "Specs",
+        "slug": "specs",
+        "sitemap_url": "https://m3.material.io/components/switch/specs"
+      },
+      {
+        "name": "Guidelines",
+        "slug": "guidelines",
+        "sitemap_url": "https://m3.material.io/components/switch/guidelines"
+      },
+      {
+        "name": "Accessibility",
+        "slug": "accessibility",
+        "sitemap_url": "https://m3.material.io/components/switch/accessibility"
+      }
+    ],
+    "source_url": "https://m3.material.io/components/switch",
+    "chunks": 82
+  },
+  "components/text-fields": {
+    "route": "components/text-fields",
+    "title": "Text fields",
+    "file": "raw/official-en/components/text-fields.md",
+    "tabs": [
+      {
+        "name": "Overview",
+        "slug": "overview",
+        "sitemap_url": "https://m3.material.io/components/text-fields/overview"
+      },
+      {
+        "name": "Specs",
+        "slug": "specs",
+        "sitemap_url": "https://m3.material.io/components/text-fields/specs"
+      },
+      {
+        "name": "Guidelines",
+        "slug": "guidelines",
+        "sitemap_url": "https://m3.material.io/components/text-fields/guidelines"
+      },
+      {
+        "name": "Accessibility",
+        "slug": "accessibility",
+        "sitemap_url": "https://m3.material.io/components/text-fields/accessibility"
+      }
+    ],
+    "source_url": "https://m3.material.io/components/text-fields",
+    "chunks": 139
+  },
+  "components/tooltips": {
+    "route": "components/tooltips",
+    "title": "Tooltips",
+    "file": "raw/official-en/components/tooltips.md",
+    "tabs": [
+      {
+        "name": "Overview",
+        "slug": "overview",
+        "sitemap_url": "https://m3.material.io/components/tooltips/overview"
+      },
+      {
+        "name": "Specs",
+        "slug": "specs",
+        "sitemap_url": "https://m3.material.io/components/tooltips/specs"
+      },
+      {
+        "name": "Guidelines",
+        "slug": "guidelines",
+        "sitemap_url": "https://m3.material.io/components/tooltips/guidelines"
+      },
+      {
+        "name": "Accessibility",
+        "slug": "accessibility",
+        "sitemap_url": "https://m3.material.io/components/tooltips/accessibility"
+      }
+    ],
+    "source_url": "https://m3.material.io/components/tooltips",
+    "chunks": 76
+  },
+  "components/app-bars": {
+    "route": "components/app-bars",
+    "title": "App bars",
+    "file": "raw/official-en/components/app-bars.md",
+    "tabs": [
+      {
+        "name": "Overview",
+        "slug": "overview",
+        "sitemap_url": "https://m3.material.io/components/app-bars/overview"
+      },
+      {
+        "name": "Specs",
+        "slug": "specs",
+        "sitemap_url": "https://m3.material.io/components/app-bars/specs"
+      },
+      {
+        "name": "Guidelines",
+        "slug": "guidelines",
+        "sitemap_url": "https://m3.material.io/components/app-bars/guidelines"
+      },
+      {
+        "name": "XR",
+        "slug": "xr",
+        "sitemap_url": "https://m3.material.io/components/app-bars/xr"
+      },
+      {
+        "name": "Accessibility",
+        "slug": "accessibility",
+        "sitemap_url": "https://m3.material.io/components/app-bars/accessibility"
+      }
+    ],
+    "source_url": "https://m3.material.io/components/app-bars",
+    "chunks": 198
+  },
+  "components/lists": {
+    "route": "components/lists",
+    "title": "Lists",
+    "file": "raw/official-en/components/lists.md",
+    "tabs": [
+      {
+        "name": "Overview",
+        "slug": "overview",
+        "sitemap_url": "https://m3.material.io/components/lists/overview"
+      },
+      {
+        "name": "Specs",
+        "slug": "specs",
+        "sitemap_url": "https://m3.material.io/components/lists/specs"
+      },
+      {
+        "name": "Guidelines",
+        "slug": "guidelines",
+        "sitemap_url": "https://m3.material.io/components/lists/guidelines"
+      },
+      {
+        "name": "Accessibility",
+        "slug": "accessibility",
+        "sitemap_url": "https://m3.material.io/components/lists/accessibility"
+      }
+    ],
+    "source_url": "https://m3.material.io/components/lists",
+    "chunks": 205
+  },
+  "components/badges": {
+    "route": "components/badges",
+    "title": "Badges",
+    "file": "raw/official-en/components/badges.md",
+    "tabs": [
+      {
+        "name": "Overview",
+        "slug": "overview",
+        "sitemap_url": "https://m3.material.io/components/badges/overview"
+      },
+      {
+        "name": "Specs",
+        "slug": "specs",
+        "sitemap_url": "https://m3.material.io/components/badges/specs"
+      },
+      {
+        "name": "Guidelines",
+        "slug": "guidelines",
+        "sitemap_url": "https://m3.material.io/components/badges/guidelines"
+      },
+      {
+        "name": "Accessibility",
+        "slug": "accessibility",
+        "sitemap_url": "https://m3.material.io/components/badges/accessibility"
+      }
+    ],
+    "source_url": "https://m3.material.io/components/badges",
+    "chunks": 66
+  },
+  "components/tabs": {
+    "route": "components/tabs",
+    "title": "Tabs",
+    "file": "raw/official-en/components/tabs.md",
+    "tabs": [
+      {
+        "name": "Overview",
+        "slug": "overview",
+        "sitemap_url": "https://m3.material.io/components/tabs/overview"
+      },
+      {
+        "name": "Specs",
+        "slug": "specs",
+        "sitemap_url": "https://m3.material.io/components/tabs/specs"
+      },
+      {
+        "name": "Guidelines",
+        "slug": "guidelines",
+        "sitemap_url": "https://m3.material.io/components/tabs/guidelines"
+      },
+      {
+        "name": "Accessibility",
+        "slug": "accessibility",
+        "sitemap_url": "https://m3.material.io/components/tabs/accessibility"
+      }
+    ],
+    "source_url": "https://m3.material.io/components/tabs",
+    "chunks": 100
+  },
+  "components/checkbox": {
+    "route": "components/checkbox",
+    "title": "Checkbox",
+    "file": "raw/official-en/components/checkbox.md",
+    "tabs": [
+      {
+        "name": "Overview",
+        "slug": "overview",
+        "sitemap_url": "https://m3.material.io/components/checkbox/overview"
+      },
+      {
+        "name": "Specs",
+        "slug": "specs",
+        "sitemap_url": "https://m3.material.io/components/checkbox/specs"
+      },
+      {
+        "name": "Guidelines",
+        "slug": "guidelines",
+        "sitemap_url": "https://m3.material.io/components/checkbox/guidelines"
+      },
+      {
+        "name": "Accessibility",
+        "slug": "accessibility",
+        "sitemap_url": "https://m3.material.io/components/checkbox/accessibility"
+      }
+    ],
+    "source_url": "https://m3.material.io/components/checkbox",
+    "chunks": 59
+  },
+  "components/date-pickers": {
+    "route": "components/date-pickers",
+    "title": "Date pickers",
+    "file": "raw/official-en/components/date-pickers.md",
+    "tabs": [
+      {
+        "name": "Overview",
+        "slug": "overview",
+        "sitemap_url": "https://m3.material.io/components/date-pickers/overview"
+      },
+      {
+        "name": "Specs",
+        "slug": "specs",
+        "sitemap_url": "https://m3.material.io/components/date-pickers/specs"
+      },
+      {
+        "name": "Guidelines",
+        "slug": "guidelines",
+        "sitemap_url": "https://m3.material.io/components/date-pickers/guidelines"
+      },
+      {
+        "name": "Accessibility",
+        "slug": "accessibility",
+        "sitemap_url": "https://m3.material.io/components/date-pickers/accessibility"
+      }
+    ],
+    "source_url": "https://m3.material.io/components/date-pickers",
+    "chunks": 135
+  },
+  "components/time-pickers": {
+    "route": "components/time-pickers",
+    "title": "Time pickers",
+    "file": "raw/official-en/components/time-pickers.md",
+    "tabs": [
+      {
+        "name": "Overview",
+        "slug": "overview",
+        "sitemap_url": "https://m3.material.io/components/time-pickers/overview"
+      },
+      {
+        "name": "Specs",
+        "slug": "specs",
+        "sitemap_url": "https://m3.material.io/components/time-pickers/specs"
+      },
+      {
+        "name": "Guidelines",
+        "slug": "guidelines",
+        "sitemap_url": "https://m3.material.io/components/time-pickers/guidelines"
+      },
+      {
+        "name": "Accessibility",
+        "slug": "accessibility",
+        "sitemap_url": "https://m3.material.io/components/time-pickers/accessibility"
+      }
+    ],
+    "source_url": "https://m3.material.io/components/time-pickers",
+    "chunks": 169
+  },
+  "components/snackbar": {
+    "route": "components/snackbar",
+    "title": "Snackbar",
+    "file": "raw/official-en/components/snackbar.md",
+    "tabs": [
+      {
+        "name": "Overview",
+        "slug": "overview",
+        "sitemap_url": "https://m3.material.io/components/snackbar/overview"
+      },
+      {
+        "name": "Specs",
+        "slug": "specs",
+        "sitemap_url": "https://m3.material.io/components/snackbar/specs"
+      },
+      {
+        "name": "Guidelines",
+        "slug": "guidelines",
+        "sitemap_url": "https://m3.material.io/components/snackbar/guidelines"
+      },
+      {
+        "name": "Accessibility",
+        "slug": "accessibility",
+        "sitemap_url": "https://m3.material.io/components/snackbar/accessibility"
+      }
+    ],
+    "source_url": "https://m3.material.io/components/snackbar",
+    "chunks": 93
+  },
+  "blog": {
+    "route": "blog",
+    "title": "Material Design Blog",
+    "file": "raw/official-en/blog.md",
+    "tabs": [
+      {
+        "name": "Tab 1",
+        "slug": "tab-1",
+        "sitemap_url": "https://m3.material.io/blog"
+      }
+    ],
+    "source_url": "https://m3.material.io/blog",
+    "chunks": 140
+  },
+  "get-started": {
+    "route": "get-started",
+    "title": "Get started",
+    "file": "raw/official-en/get-started.md",
+    "tabs": [],
+    "source_url": "https://m3.material.io/get-started",
+    "chunks": 0
+  }
+}

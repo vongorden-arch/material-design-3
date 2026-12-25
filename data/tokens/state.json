@@ -1,0 +1,7 @@
+{
+  "hover-opacity": 0.08,
+  "focus-opacity": 0.1,
+  "pressed-opacity": 0.1,
+  "dragged-opacity": 0.16,
+  "disabled-opacity": 0.38
+}

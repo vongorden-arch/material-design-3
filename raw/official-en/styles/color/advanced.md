@@ -1,0 +1,323 @@
+# Advanced customizations
+
+> 来源：https://m3.material.io/styles/color/advanced ｜ 官方内容快照：`2026-12-17_12-20-16` ｜ 存档：官方英文原文（机器可读结构转 Markdown）
+
+Apply, define, or adjust colors to create a fine-tuned, unique color experience
+
+_Updated: 2026-12-02T18:21:46.882Z_
+
+## Overview
+
+<!-- canonical tab URL: https://m3.material.io/styles/color/advanced/overview -->
+
+From changing a component’s default color mapping to creating additional color roles, advanced customizations fall within one of three general actions: applying, defining, or adjusting colors.
+
+![Collage of purple primary color mapped to a custom volume component; a custom teal tertiary color role applied to a weather widget; a custom orange caution color; and an illustration of an avatar in yellow, red, and green color themes.](https://lh3.googleusercontent.com/aziZrU6LhRSwgerEwrXTN6F3DQlMBAf0JoSbKinpEU1NgZfa-eRRsvEokeVhI1njHwbqyK_lpFjDZEcuBhN3subY46W9SnA5YJi5k-pYWyQ7=s2048)
+
+*Advanced customizations include the ability to remap colors on components, define new colors in addition to the scheme, define custom color roles, and apply dynamic color to imagery*
+
+> 图像说明：Collage of purple primary color mapped to a custom volume component; a custom teal tertiary color role applied to a weather widget; a custom orange caution color; and an illustration of an avatar in yellow, red, and green color themes.
+
+## Apply colors
+
+You can apply colors in places or ways that aren’t provided by default.
+
+[Combine multiple color schemes](/m3/pages/advanced/apply-colors#5ceacf6b-364e-4dab-83db-299c691cb21d)
+Use multiple color schemes in the same app experience, such as a baseline scheme combined with a dynamic content-based scheme.
+
+[Map or remap colors onto UI elements](/m3/pages/advanced/apply-colors#d15f5373-c03b-4282-a309-db569975d395)
+Change a component’s default color mapping, or apply colors to your own custom components.
+
+## Define new colors
+
+You can add colors to your color scheme, extending the default color roles.
+
+[Define static colors](/m3/pages/advanced/define-new-colors#f13116d1-3023-44b9-b0b5-2ee07dc1af5f) (formerly known as custom colors)
+Add colors to a dynamic color scheme that stay static, which are useful for semantic colors.
+
+[Define custom color roles](/m3/pages/advanced/define-new-colors#baed14ce-4be8-46aa-8223-ace5d45af005)
+Create new color roles to use alongside the 26+ standard color roles.
+
+## Adjust existing colors
+
+You can control the color algorithm’s output to adjust the appearance of dynamic colors.
+
+[Define your own baseline scheme](/m3/pages/advanced/adjust-existing-colors#c6810874-a320-4684-8df6-3869887ea49c)
+You can input colors to define your own baseline scheme.
+
+[Define your own dynamic scheme](/m3/pages/advanced/adjust-existing-colors#e169ea0f-a190-4cd1-b0d4-4e3616964129)
+You can define color algorithm rules to produce your own custom dynamic scheme.
+
+[Use color fidelity](/m3/pages/advanced/adjust-existing-colors#cb49eeb4-3bbd-4521-9612-0856c27f91ef)
+You can apply color fidelity to make scheme colors better match your input colors.
+
+## Apply colors
+
+<!-- canonical tab URL: https://m3.material.io/styles/color/advanced/apply-colors -->
+
+You can apply colors in places or ways that aren’t provided by default.
+
+## Combine multiple color schemes
+
+Use multiple color schemes in the same app experience, such as a baseline scheme combined with a dynamic content-based scheme.
+
+![Smart home control screen showing media controls, light controls, and wifi and thermostat controls. Annotation 1 points to the media controls, which are colored in a teal scheme. Annotation 2 points to the remaining controls, colored in a red scheme.](https://lh3.googleusercontent.com/kauq4uQOYsCXjVugqXeNXKkIRB1QPM_jlrhcdNvEEZPg-C7UycRoM1xs_nMlXpdjvEHvD4ypF6iM28PcHd60XtST1kr95IGNgW6QLS0VZUSd=s1352)
+
+*This smart home control screen combines two color schemes: A teal content-based color scheme from the local album art, applied to media controls A red user-generated color scheme from the user's wallpaper, applied to the rest of the UI*
+
+> 图像说明：Smart home control screen showing media controls, light controls, and wifi and thermostat controls. Annotation 1 points to the media controls, which are colored in a teal scheme. Annotation 2 points to the remaining controls, colored in a red scheme.
+
+### Why
+
+If your app features content-rich moments, such as a media player, it can enhance a person’s experience by applying local color based on that content.
+
+### How
+
+- Start from a [baseline](/m3/pages/static/baseline/33b8?edit=true) or [user-generated dynamic](/m3/pages/dynamic/user-generated-source/8dbf?edit=true) scheme to create a consistent color foundation in your app.
+- On top of this foundation, [map content-based color roles to contained spaces](/m3/pages/dynamic/content-based-source/8dbf?edit=true) to emphasize or celebrate content. For example, a music app might derive color from a specific album’s artwork to build upon the personal connection to a music library.
+
+### Best practices
+
+- **Consider where content exists in the UI and where content-based color can enhance a person’s experience:** Your existing app structure can suggest contained areas for content-based color to live.
+- **Build hierarchy & direct attention:** When many types of information and actions share a screen, use content-based color to add hierarchy and draw attention to the content.
+- **Link and associate content on a screen:** In lists and collections of repeated items that benefit from differentiation, content-based color can help associate related elements. This helps people quickly distinguish and pair related information, such as a list item and its associated action.
+- **Immerse users in content color:** Full-screen content-based color moments can orient a person within a content-driven experience, such as a media control or a purchase flow.
+- **Pair content-based color with its source content:** Keep the source for content-based color visible on a screen using the content color. This way people are shown where a content-based color originates. Avoid applying content-based color in spaces where the content itself isn’t visible.
+- **Limit the number of color source types per screen:** Limit a screen to two color schemes from different source types. Too many color schemes on the same screen may lead to confusion and visual disarray. For example, a baseline or user-generated color scheme can be combined with one type of on-screen content, such as album art.
+- **Don’t replace semantic colors:** Use caution when applying content-based color in places where a semantic color or conventional color meaning is important for usability. For example, a common red error message or a common green positive action shouldn’t be replaced with dynamic content-based color because it may interfere with someone’s understanding.
+
+![Photo options screen in a red theme. Photo editing controls are displayed underneath the photo, and are colored in a teal scheme sourced from the photo.](https://lh3.googleusercontent.com/A40kRw7I-TeKw1KtWcKToIVNwooUGWCgzoxJoT4ZWOSBhF-_wh2IPbL1m5Dicpw6VbSwLVrLcvK7D5mtzkOo_vJYHuUC1ehz0s8d10HUW5xKfQ=s656)
+
+*When many types of information and actions share a screen, use content-based color to add hierarchy and draw attention to the content. This screen uses a content-based scheme sourced from the photo to draw attention to the photo editing controls.*
+
+> 图像说明：Photo options screen in a red theme. Photo editing controls are displayed underneath the photo, and are colored in a teal scheme sourced from the photo.
+
+![A feed of cards listing different activities. The first card shows an image of a yellow tape cassette, and its UI is colored in a yellow scheme. The second card shows an image of a green plant, and its UI is colored in a green scheme.](https://lh3.googleusercontent.com/D_8lZGxoCMpUFrgPySp4d8ouR0JIgVUT9k3roHIJpOaWD4whdYqtSuPpRc27GcCrHKt3r5ggFQKuG5KRD9Yl5FTmWTUhkIIhoHyAF4HBkfo=s656)
+
+*In lists and collections of repeated items that benefit from differentiation, content-based color can help associate related elements. This helps people quickly distinguish and pair related information, such as a list item and its associated action. In this list of activities, each card is colored with a scheme sourced from its main image.*
+
+> 图像说明：A feed of cards listing different activities. The first card shows an image of a yellow tape cassette, and its UI is colored in a yellow scheme. The second card shows an image of a green plant, and its UI is colored in a green scheme.
+
+![Media control screen where a podcast called Early Aughts is playing. The screen displays a teal colored album art for the podcast. The entire screen is colored in a teal scheme.](https://lh3.googleusercontent.com/wsLCRHWZM62p8wXNMdqD90A_5pBEGXwRZV1KJyE2DEMGQHYIn6OcstdOsqFFx7dtX34zQKMArz1fdR3EKr7HInpUGjILr-IIxZ94CYclYEM=s656)
+
+*Full-screen content-based color moments can orient users within a content-driven experience, such as a media control or a purchase flow. This media control screen is colored entirely in a scheme sourced from the in-context album art.*
+
+> 图像说明：Media control screen where a podcast called Early Aughts is playing. The screen displays a teal colored album art for the podcast. The entire screen is colored in a teal scheme.
+
+## Map or remap colors on UI elements
+
+You can change a component’s default color mapping, or apply colors to your own custom components.
+
+![A custom volume slider component next to a design software UI palette displaying a list of color roles. The primary color role is linked to the mute button on the volume slider.](https://lh3.googleusercontent.com/zocffjKOdhaNjW4FgDHh3bv4_xMn8_CVx6QRSRz3izOYPzhuvYUAUAKH3Pzda1Z4msqPIUxS3MdmnIG5S6_E9NQopZ-WXZu-gTyV3WLr6CM5XQ=s1352)
+
+*Colors can be remapped on existing Material components, or can be mapped as desired to custom-built components, such as this unique volume slider*
+
+> 图像说明：A custom volume slider component next to a design software UI palette displaying a list of color roles. The primary color role is linked to the mute button on the volume slider.
+
+### Why
+
+You want to map colors to a custom-built component or change a Material component’s default color mapping to improve its function, such as visual contrast, or style.
+
+### How
+
+Choose an appropriate color role based on how the color is used and how well the role supports your intended design expression.
+
+#### Design
+
+- In Figma, select the component or element you want to remap so that you see its colors in the **Design** panel on the right of the screen
+- To remap a color, hover on the color row in the **Design** panel and select the **Style** icon (four dots). This opens a selection dialog.
+- Search for your theme name to see the available color roles
+- Select the color role that most closely matches that color's use case in the component. For example, the background color of a component could be replaced with the **surface** color role, and the color for text or icons could be **on surface**. [See color roles](/m3/pages/color-roles) for more information on what color to use where.
+- Select **Use style** to apply that color to the selected objects
+- Repeat until all colors in the component have been replaced with color roles from your scheme
+
+### Best practices
+
+- Make sure to use color roles that support Material's contrast requirements for the component. Any color roles starting with "on-" are guaranteed to have sufficient contrast with the corresponding color role. Other color role pairs may not meet the 4.5:1 (small text) and 3:1 (large text) Material contrast requirements.
+- If you’re applying a dynamic scheme, test how the color on the component appears under different themes (such as light and dark; red, yellow, green, and blue) to ensure it looks as desired in dynamic color
+- Always apply color roles rather than static values or tonal palette values, as these colors will break with light and dark themes, contrast control, and other features. If the color in a role does not meet your needs, you can define new colors or adjust existing colors.
+
+## Define new colors
+
+<!-- canonical tab URL: https://m3.material.io/styles/color/advanced/define-new-colors -->
+
+You can add colors to your scheme to extend the color roles provided by Material out of the box.
+
+## Define static colors
+
+*Formerly known as custom colors*
+
+You can define additional colors in your scheme that stay static even when other colors dynamically change. When you input a desired reference color, Material will return four derived color roles that align with the design of existing roles in the color scheme.
+
+![Diagram showing (1) a green circle, with an arrow leading from it to (2) a set of 4 color chips named Success, On Success, Success Container, and On Success Container. Below (3 and 4), the green Success colors are applied to a home control UI.](https://lh3.googleusercontent.com/TUg_pQggL97mvAYdequSZV43wQc8p7wkg0rqR6S6AdFowJ5tkX-ADEcawaHXjJ3U1rTGii48HYGDry8R31GVIPrFgcoRUQ7fCQjaMbBQAijG=s1352)
+
+*In this example, a static green color called Success is defined in addition to the scheme, and applied to a UI to indicate a success state: Green source color used to generate color values for four new color roles A set of new Success color roles derived from the source color On success container color applied to the label text Success container color applied to a card container*
+
+> 图像说明：Diagram showing (1) a green circle, with an arrow leading from it to (2) a set of 4 color chips named Success, On Success, Success Container, and On Success Container. Below (3 and 4), the green Success colors are applied to a home control UI.
+
+### Why
+
+You may need to apply static colors in your app for brand expression or to communicate semantic meaning, like a green success state. By defining these colors using the Material system, they'll work with existing Material colors and support features like dynamic color and user-controlled contrast.
+
+### How
+
+Use the Material Theme Builder to input a custom color. Material will return four color roles derived from that reference color. The main color, on-main color, container color, and on-container color all follow the conventions of the accent colors in the main scheme, and can be applied to your UI according to the same relationships. [See map or remap colors on UI elements](/m3/pages/advanced/apply-colors#d15f5373-c03b-4282-a309-db569975d395) for more information.
+
+### Best practices
+
+- If the colors provided back from your input color appear differently than expected, you can enable or disable color fidelity. [Color fidelity](/m3/pages/advanced/adjust-existing-colors#cb49eeb4-3bbd-4521-9612-0856c27f91ef) is a feature that adjusts color tones to match that of your input color.
+- Material provides the red **Error** color out of the box as an example of a static color, so you don't need to define your own static color for a semantic red color.
+- If you're using static colors in a dynamic scheme, you can choose to [harmonize your static colors](/m3/pages/advanced/adjust-existing-colors#1cc12e43-237b-45b9-8fe0-9a3549c1f61e) to the scheme’s primary color. This will shift your static colors’ hues slightly warmer or cooler for a more harmonious overall appearance, while retaining the semantic meaning associated with the colors’ hue range.
+
+![Green card in a home control UI shown under 3 different color schemes: purple, red, and yellow. In each scheme, the green card color appears slightly shifted to look more harmonious with the overall color.](https://lh3.googleusercontent.com/_N9F7Pgb0V7OCjYL1rn9jOLoeU_Jvu5cci3foeRoaA8GwG-wvGN2FYLwxkH8DOPqC-ThV6FKkeuJNf7JhXSMQ0ZARWmk93apamHe29m_xvq8=s1004)
+
+*Static colors can be harmonized with dynamic color to appear harmonious with the overall color scheme*
+
+> 图像说明：Green card in a home control UI shown under 3 different color schemes: purple, red, and yellow. In each scheme, the green card color appears slightly shifted to look more harmonious with the overall color.
+
+![Transit app UI with orange, green, and red color-coded subway lines and icons. The same screen is shown under a purple, red, and yellow scheme. In each screen, the subway line colors appear the same.](https://lh3.googleusercontent.com/jM6huI_YVhfgPGowgoKUMES-34gZst4OhC3AGJL-pK3Kg90tMF6Hy9lPdgWu4szRTDtJKu7Z1KqPcRBACYVEccLArE4A_Joqtjr2z0O2lxf-3A=s1004)
+
+*Colors can stay completely static and forgo harmonization if their values are tied to literal sources, such as brand colors or real-world signage*
+
+> 图像说明：Transit app UI with orange, green, and red color-coded subway lines and icons. The same screen is shown under a purple, red, and yellow scheme. In each screen, the subway line colors appear the same.
+
+## Define custom color roles
+
+You can define custom color roles in addition to those already existing in the color scheme. By defining these roles the same way Material does (specifying a reference palette, starting tones, and contrast requirements), these roles can achieve colors more specific to your needs while working seamlessly with features such as user-controlled contrast.
+
+![(1) a palette of Primary color chips in tones labeled 0 to 100, with tone 50 circled. (2) The chosen color against the primary container color, with 3:1 labeled on the border. (3) The chosen color applied to a large weather icon in a weather widget.](https://lh3.googleusercontent.com/lnLAw6vBznHwUSTCyQ5b_slsvtND77eRnu5U12uMSKeY1JyDdJ88DS6F0oPkO-konoNoWfIx8goxu69MYy_y_DRPK-fSlu8oFG5xD4JqMSUWfg=s1352)
+
+*Example of creating a custom color role: The primary tonal palette, with tone 50 specified as the primary graphic default value Color swatch showing an accessible 3:1 contrast between primary graphic and p rimary container The primary graphic color role is applied in a weather widget against the primary container*
+
+> 图像说明：(1) a palette of Primary color chips in tones labeled 0 to 100, with tone 50 circled. (2) The chosen color against the primary container color, with 3:1 labeled on the border. (3) The chosen color applied to a large weather icon in a weather widget.
+
+### Why
+
+You may need to define your own custom color roles if the scheme’s existing colors or additional static colors don’t meet your product’s needs. In particular, you should create them within the Material system to respect dynamic colors and unlock other features like user-controlled contrast.
+
+### How
+
+Abstract your new color into a color role by specifying the following criteria:
+
+- **Palettes and reference tones:** For each color role, you must assign its value from a Material palette (primary, secondary, tertiary, neutral, neutralVariant, error) and a reference tone (for example: primary70, primary80, primary90…) for both light and dark themes
+- **Color pairings:** You must specify any visual relationships in your design, such as color pairs that are used together as foreground and background, or which should retain a tone delta between them, such as difference in lightness or darkness
+- **Contrast:** Confirm that custom foreground and background color pairings meet [Material's contrast minimums](/m3/pages/designing/color-contrast#b248ecd2-9abd-4877-8f5e-ebfbb87e2048)
+
+Once the above criteria are known, you can define the new color roles in your own dynamic color object. For each color role, you may then call [Material Color Utilities](https://github.com/material-foundation/material-color-utilities) (MCU) to generate the color value dynamically, according to different conditions such as user theming or contrast level.
+
+### Best practices
+
+Defining custom color roles should be considered only if you can't achieve your desired colors with other Material color solutions.
+
+## Adjust existing colors
+
+<!-- canonical tab URL: https://m3.material.io/styles/color/advanced/adjust-existing-colors -->
+
+You can control the color algorithm’s output to adjust the appearance of colors within the roles provided by default.
+
+## Define your own baseline scheme
+
+You can input colors to define your own baseline scheme.
+
+### Why
+
+You may want to define your own baseline scheme so your app’s colors stay static, such as to reflect your brand colors. By providing your own custom input colors for the primary, secondary, tertiary, and neutral colors in the scheme, Material will provide back the scheme’s regular color roles with values derived from your reference colors.
+
+![Above, a logo of 2 trees featuring dark green, orange, and pale blue colors. Below, each of those colors is show as a circle, with an arrow pointing to a set of chips showing color roles produced from the original color.](https://lh3.googleusercontent.com/SdeiIsaYLzRY8LrBbvnjEkQ2ksblObW77MAOjAm3JF95iJIUP1rFXgWVwif-Plmg_XqfvLmpBXW2IqVSe5QSmo_ycWhVZtgAMyvOcqS1DR44=s1352)
+
+*You can input your own colors to produce a static baseline scheme. In this example, colors from the logo are inputted to produce primary, secondary, and tertiary colors.*
+
+> 图像说明：Above, a logo of 2 trees featuring dark green, orange, and pale blue colors. Below, each of those colors is show as a circle, with an arrow pointing to a set of chips showing color roles produced from the original color.
+
+### How
+
+Using the Material Theme Builder, input your own colors for primary, secondary, tertiary, neutral, and neutral variant. The theme builder will generate a color scheme with values based on your inputs, and the given color roles can be used in the same manner as those from any other Material scheme.
+
+### Best practices
+
+- Conventionally, primary and tertiary colors are the most visually prominent in the scheme, with tertiary appearing complementary to primary by changing its hue. Secondary, neutral variant, and neutral colors match primary in hue, but are progressively less chromatic in that order. Input your colors into the appropriate category to maintain similar relationships as designed by Material, and ensure expected and visually pleasing results when those colors are mapped to components.
+- If the colors provided back from your input color appear differently than expected, you can enable or disable [color fidelity](/m3/pages/advanced/adjust-existing-colors#cb49eeb4-3bbd-4521-9612-0856c27f91ef). Color fidelity is a feature that adjusts colors’ tones to match that of your input color.
+- If the 26+ standard color roles don't meet your needs, you may need to [define custom color roles](/m3/pages/advanced/define-new-colors#baed14ce-4be8-46aa-8223-ace5d45af005).
+
+## Define your own dynamic scheme
+
+You can define color algorithm rules to produce your own dynamic scheme.
+
+### Why
+
+Control the appearance of your app’s colors while respecting dynamic color. For example, you may want your app to match a person's wallpaper theme, but appear more vibrant than the default dynamic theme colors.
+
+![Thumbnail of a red floral wallpaper with 2 arrows leading out of it. 1 leads to a set of red colors chips produced from the wallpaper. 2 points to another set of red color chips, which appear more vibrant than the first.](https://lh3.googleusercontent.com/BuU4qCz8ZoclgO-pB0Ibxz_Rew0j5nttLmw0DlpXgVBl-jWiAv79oo2YdLTjEeieh-HDk93X15tfArl-G8XUW7YGXGZgrkKCEdp8J2J5rwip=s1352)
+
+*You can define your own dynamic scheme to reflect a person's wallpaper but control other aspects such as the colors' vibrancy: Colors produced dynamically from a red wallpaper following default specs Colors produced dynamically from the same wallpaper following custom-defined specs*
+
+> 图像说明：Thumbnail of a red floral wallpaper with 2 arrows leading out of it. 1 leads to a set of red colors chips produced from the wallpaper. 2 points to another set of red color chips, which appear more vibrant than the first.
+
+### How
+
+- Material generates the color scheme by following hue and chroma values specified for each group of colors: primary, secondary, tertiary, neutral, and neutral variant. For more information, [see how the system works](/m3/pages/color/how-the-system-works). To adjust the appearance of these colors and produce your own dynamic scheme, you must provide your own hue and chroma values for each of these color groups.
+- Once these values are known, you may define your own scheme variant and call Material Color Utilities (MCU) to dynamically generate the scheme and provide color values for each role in the scheme.
+
+### Best practices
+
+- Defining custom color roles should be considered only if you can't achieve your desired colors with other Material color solutions.
+- If the colors provided back from your input color appear differently than intended, you can enable or disable [color fidelity](/m3/pages/advanced/adjust-existing-colors#cb49eeb4-3bbd-4521-9612-0856c27f91ef). Color fidelity is a feature that adjusts colors’ tones to match that of your input color.
+- If the color roles provided by Material out of the box don't meet your needs, you may need to [define custom color roles](/m3/pages/advanced/define-new-colors#baed14ce-4be8-46aa-8223-ace5d45af005) for greater control over their appearance.
+
+## Use color fidelity
+
+You can apply color fidelity to make scheme colors better match your input colors.
+
+### Why
+
+Material scheme colors are mapped to tones (lightness or darkness) to achieve visually accessible color pairings with sufficient contrast between foreground and background elements. In some cases, these tones can prevent colors from appearing as intended, such as when a color is too light to appear vibrant. Color fidelity is a feature that adjusts tones in these cases to produce the intended visual results without harming visual contrast.
+
+![Above, a dark purple circle with an arrow labeled 1 pointing to a set of color chips, whose colors appear similarly dark. Below, a dark purple circle with an arrow labeled 2 pointing to a set of color chips, whose colors appear lighter.](https://lh3.googleusercontent.com/T8vpC3y_fbf7Pay0S9imsOB1mXaXfB5Tm5c8kut_Y7JWDmSF3jRg3yg611lrAkrVPIh9X82UkmtHTVbpWCIfv7lAUiL6yzkS9IfVKpnMZdVW=s1352)
+
+*Color fidelity adjusts tones in color roles to produce the closest match to your input color. In this example, colors are produced from a dark purple input with and without color fidelity: Color roles produced with color fidelity Color roles produced without color fidelity*
+
+> 图像说明：Above, a dark purple circle with an arrow labeled 1 pointing to a set of color chips, whose colors appear similarly dark. Below, a dark purple circle with an arrow labeled 2 pointing to a set of color chips, whose colors appear lighter.
+
+### How
+
+- In the Material Theme Builder, you can toggle the **match color** option on your input color to enable or disable fidelity. By default, fidelity is enabled when you use the theme builder to [create a custom baseline scheme](/m3/pages/advanced/adjust-existing-colors#c6810874-a320-4684-8df6-3869887ea49c) or [define static colors](/m3/pages/advanced/define-new-colors#f13116d1-3023-44b9-b0b5-2ee07dc1af5f).
+- In code, you can flag color roles in your scheme with a boolean which will enable or disable fidelity for those colors
+
+### Best practices
+
+- When producing a custom baseline scheme or defining static colors, you may wish to toggle fidelity on and off to determine which setting better suits your desired design
+- Because color fidelity adjusts tones (lightness or darkness of colors) to ensure accessible contrast, remember to pair appropriate color roles together, such as a background color with its corresponding foreground “on” color
+
+## Harmonize colors
+
+In dynamic schemes, you can automatically adjust the hue of static colors so they look better alongside the scheme’s primary color.
+
+### Why
+
+Static colors may visually clash with a  scheme’s dynamically changing colors. To improve visual harmony, Material provides an optional harmonize function that slightly adjusts static colors to look better in dynamic schemes.
+
+Colors that are closer in hue appear more pleasing together than colors with hues farther apart. Based on this principle, harmonization adjusts the hue of static colors, making them closer to the hue of the scheme’s primary color.
+
+![Diagram comparing static colors in an app to harmonized static colors.](https://lh3.googleusercontent.com/MoHS_9dGZlj0nYjDyfYom7CGfXmZjHEVQl0DJbrItx9RvDcS9-kO6bID6tdWiD4vVbpXOz-sbyktjNRqPmcds5mA0f3ixAt_21oSsHyhlO8=s1352)
+
+*In this example, the color scheme has: Green as the primary color Static blue Static orange When harmonized, those static colors change hue, moving closer to the primary color on the color wheel. The resulting colors appear more visually pleasing together because they are closer in hue.*
+
+> 图像说明：Diagram comparing static colors in an app to harmonized static colors.
+
+To preserve the semantic meaning of static colors, such as a red to communicate errors, harmonization limits the amount that a color’s hue can change. Harmonized colors will become warmer or cooler in hue without appearing like another type of color.
+
+![Diagram showing the limited range of harmonized hues.](https://lh3.googleusercontent.com/oSsAnGSktJyYTcT2qRatodx6wf9Herjii0An56VRfwmq3Dp2QEXwylpNQ2ZOleXmuSywnnWfbK8iIsMbVb5zK4LULgk2z_WOv4SkujY8oRst=s1352)
+
+*To preserve the semantic meaning of colors, harmonization limits the amount that a color’s hue can change. For example, a red color (1) can become cooler (2) or warmer (3) in hue, but will not appear purple or orange.*
+
+> 图像说明：Diagram showing the limited range of harmonized hues.
+
+### How
+
+- In the Material Theme Builder, you can toggle harmonization on and off within the overflow menu for each static color you've added to the scheme
+- In code, use the **blend** function from [Material Color Utilities](https://github.com/material-foundation/material-color-utilities) to harmonize colors
+
+### Best practices
+
+- Harmonization will adjust a static color differently depending on the scheme’s primary color, so check the results under a variety of schemes to see the range of how they can appear in dynamic color
+- Don’t harmonize colors whose appearance should stay absolutely consistent, such as brand colors

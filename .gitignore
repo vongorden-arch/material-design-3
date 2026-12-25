@@ -1,0 +1,11 @@
+# Per-user / downloaded artifacts
+raw/_work/
+assets/images/
+assets/videos/
+assets/*.tmp
+*.part
+.DS_Store
+Thumbs.db
+*.pyc
+__pycache__/
+.venv/

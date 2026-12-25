@@ -1,0 +1,42 @@
+{
+  "none": {
+    "css": "0rem",
+    "dp": 0.0
+  },
+  "extra-small": {
+    "css": "0.25rem",
+    "dp": 4.0
+  },
+  "small": {
+    "css": "0.5rem",
+    "dp": 8.0
+  },
+  "medium": {
+    "css": "0.75rem",
+    "dp": 12.0
+  },
+  "large": {
+    "css": "1rem",
+    "dp": 16.0
+  },
+  "large-increased": {
+    "css": "1.25rem",
+    "dp": 20.0
+  },
+  "extra-large": {
+    "css": "1.75rem",
+    "dp": 28.0
+  },
+  "extra-large-increased": {
+    "css": "2rem",
+    "dp": 32.0
+  },
+  "extra-extra-large": {
+    "css": "3rem",
+    "dp": 48.0
+  },
+  "full": {
+    "css": "9999px",
+    "dp": null
+  }
+}

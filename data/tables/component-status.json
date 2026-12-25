@@ -1,0 +1,1610 @@
+{
+  "components/chips": {
+    "displayName": "Chips",
+    "definition": "Chips help people enter information, make selections, filter content, or trigger actions",
+    "connections": [
+      {
+        "displayName": "Web: Expressive",
+        "resourceType": "LIT_IMPLEMENTATION",
+        "status": "UNAVAILABLE",
+        "resourceUrl": null
+      },
+      {
+        "displayName": "Jetpack Compose: Expressive - Elevated filter chip",
+        "resourceType": "JETPACK_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://developer.android.com/reference/kotlin/androidx/compose/material3/ElevatedFilterChip.composable?hl=en#ElevatedFilterChip%28kotlin.Boolean,kotlin.Function0,kotlin.Function0,androidx.compose.material3.ChipShapes,androidx.compose.ui.Modifier,kotlin.Boolean,kotlin.Function0,kotlin.Function0,androidx.compose.material3.SelectableChipColors,androidx.compose.material3.SelectableChipElevation,androidx.compose.foundation.BorderStroke,androidx.compose.foundation.layout.Arrangement.Horizontal,androidx.compose.foundation.layout.PaddingValues,androidx.compose.foundation.interaction.MutableInteractionSource%29"
+      },
+      {
+        "displayName": "Jetpack Compose: Expressive - Input chip",
+        "resourceType": "JETPACK_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://developer.android.com/reference/kotlin/androidx/compose/material3/InputChip.composable?hl=en#InputChip%28kotlin.Boolean,kotlin.Function0,kotlin.Function0,androidx.compose.material3.ChipShapes,androidx.compose.ui.Modifier,kotlin.Boolean,kotlin.Function0,kotlin.Function0,kotlin.Function0,androidx.compose.material3.SelectableChipColors,androidx.compose.material3.SelectableChipElevation,androidx.compose.foundation.BorderStroke,androidx.compose.foundation.layout.Arrangement.Horizontal,androidx.compose.foundation.layout.PaddingValues,androidx.compose.foundation.interaction.MutableInteractionSource%29"
+      },
+      {
+        "displayName": "Jetpack Compose: Expressive - Filter chip",
+        "resourceType": "JETPACK_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://developer.android.com/reference/kotlin/androidx/compose/material3/FilterChip.composable?hl=en#FilterChip%28kotlin.Boolean,kotlin.Function0,kotlin.Function0,androidx.compose.material3.ChipShapes,androidx.compose.ui.Modifier,kotlin.Boolean,kotlin.Function0,kotlin.Function0,androidx.compose.material3.SelectableChipColors,androidx.compose.material3.SelectableChipElevation,androidx.compose.foundation.BorderStroke,androidx.compose.foundation.layout.Arrangement.Horizontal,androidx.compose.foundation.layout.PaddingValues,androidx.compose.foundation.interaction.MutableInteractionSource%29"
+      },
+      {
+        "displayName": "Android Views (MDC-Android): Expressive",
+        "resourceType": "ANDROID_IMPLEMENTATION",
+        "status": "UNAVAILABLE",
+        "resourceUrl": null
+      },
+      {
+        "displayName": "Android Views (MDC-Android)",
+        "resourceType": "ANDROID_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://github.com/material-components/material-components-android/blob/master/docs/components/Chip.md"
+      },
+      {
+        "displayName": "Web",
+        "resourceType": "LIT_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://github.com/material-components/material-web/blob/main/docs/components/chip.md"
+      },
+      {
+        "displayName": "Flutter",
+        "resourceType": "FLUTTER_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://api.flutter.dev/flutter/material/Chip-class.html"
+      },
+      {
+        "displayName": "Jetpack Compose",
+        "resourceType": "JETPACK_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://developer.android.com/develop/ui/compose/components/chip"
+      },
+      {
+        "displayName": "Design Kit (Figma)",
+        "resourceType": "FIGMA",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://www.figma.com/community/file/1035203688168086460"
+      }
+    ]
+  },
+  "components/switch": {
+    "displayName": "Switch",
+    "definition": "Switches toggle the selection of an item on and off",
+    "connections": [
+      {
+        "displayName": "Android Views (MDC-Android)",
+        "resourceType": "ANDROID_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://github.com/material-components/material-components-android/blob/master/docs/components/Switch.md"
+      },
+      {
+        "displayName": "Web",
+        "resourceType": "LIT_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://github.com/material-components/material-web/blob/main/docs/components/switch.md"
+      },
+      {
+        "displayName": "Jetpack Compose",
+        "resourceType": "JETPACK_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://developer.android.com/develop/ui/compose/components/switch"
+      },
+      {
+        "displayName": "Flutter",
+        "resourceType": "FLUTTER_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://api.flutter.dev/flutter/material/ThemeData/useMaterial3.html"
+      },
+      {
+        "displayName": "Design Kit (Figma)",
+        "resourceType": "FIGMA",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://www.figma.com/community/file/1035203688168086460"
+      }
+    ]
+  },
+  "components/lists": {
+    "displayName": "Lists",
+    "definition": "Lists are continuous, vertical indexes of text and images",
+    "connections": [
+      {
+        "displayName": "Android Views (MDC-Android): Expressive",
+        "resourceType": "ANDROID_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://github.com/material-components/material-components-android/blob/master/docs/components/List.md#m3-expressive"
+      },
+      {
+        "displayName": "Android Views (MDC-Android)",
+        "resourceType": "ANDROID_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://developer.android.com/develop/ui/views/layout/recyclerview"
+      },
+      {
+        "displayName": "Jetpack Compose: Expressive",
+        "resourceType": "JETPACK_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://developer.android.com/reference/kotlin/androidx/compose/material3/package-summary#ListItem%28kotlin.Function0,androidx.compose.ui.Modifier,kotlin.Function0,kotlin.Function0,kotlin.Function0,kotlin.Function0,androidx.compose.material3.ListItemColors,androidx.compose.ui.unit.Dp,androidx.compose.ui.unit.Dp%29"
+      },
+      {
+        "displayName": "Web: Expressive",
+        "resourceType": "WIZ_IMPLEMENTATION",
+        "status": "UNAVAILABLE",
+        "resourceUrl": null
+      },
+      {
+        "displayName": "Web",
+        "resourceType": "WIZ_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://github.com/material-components/material-web/blob/main/docs/components/list.md"
+      },
+      {
+        "displayName": "Jetpack Compose",
+        "resourceType": "JETPACK_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://developer.android.com/develop/ui/compose/lists"
+      },
+      {
+        "displayName": "Flutter",
+        "resourceType": "FLUTTER_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://api.flutter.dev/flutter/material/ListTile-class.html"
+      },
+      {
+        "displayName": "Design Kit (Figma)",
+        "resourceType": "FIGMA",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://www.figma.com/community/file/1035203688168086460"
+      }
+    ]
+  },
+  "components/date-pickers": {
+    "displayName": "Date pickers",
+    "definition": "Date pickers let people select a date, or a range of dates",
+    "connections": [
+      {
+        "displayName": "Android Views (MDC-Android)",
+        "resourceType": "ANDROID_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://github.com/material-components/material-components-android/blob/master/docs/components/DatePicker.md"
+      },
+      {
+        "displayName": "Web",
+        "resourceType": "LIT_IMPLEMENTATION",
+        "status": "UNAVAILABLE",
+        "resourceUrl": null
+      },
+      {
+        "displayName": "Flutter",
+        "resourceType": "FLUTTER_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://api.flutter.dev/flutter/material/DatePickerDialog-class.html"
+      },
+      {
+        "displayName": "Jetpack Compose",
+        "resourceType": "JETPACK_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://developer.android.com/develop/ui/compose/components/datepickers"
+      },
+      {
+        "displayName": "Design Kit (Figma)",
+        "resourceType": "FIGMA",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://www.figma.com/community/file/1035203688168086460"
+      }
+    ]
+  },
+  "components/dialogs": {
+    "displayName": "Dialogs",
+    "definition": "Dialogs provide important prompts in a user flow",
+    "connections": [
+      {
+        "displayName": "Android Views (MDC-Android)",
+        "resourceType": "ANDROID_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://github.com/material-components/material-components-android/blob/master/docs/components/Dialog.md"
+      },
+      {
+        "displayName": "Web",
+        "resourceType": "LIT_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://github.com/material-components/material-web/blob/main/docs/components/dialog.md"
+      },
+      {
+        "displayName": "Jetpack Compose",
+        "resourceType": "JETPACK_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://developer.android.com/develop/ui/compose/components/dialog"
+      },
+      {
+        "displayName": "Design Kit (Figma)",
+        "resourceType": "FIGMA",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://www.figma.com/community/file/1035203688168086460"
+      },
+      {
+        "displayName": "Flutter",
+        "resourceType": "FLUTTER_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://api.flutter.dev/flutter/material/ThemeData/useMaterial3.html"
+      }
+    ]
+  },
+  "components/text-fields": {
+    "displayName": "Text fields",
+    "definition": "Text fields let users enter text into a UI",
+    "connections": [
+      {
+        "displayName": "Jetpack Compose: Expressive",
+        "resourceType": "JETPACK_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://developer.android.com/reference/kotlin/androidx/compose/material3/TextField.composable"
+      },
+      {
+        "displayName": "Jetpack Compose",
+        "resourceType": "JETPACK_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://developer.android.com/reference/kotlin/androidx/compose/material3/TextField.composable"
+      },
+      {
+        "displayName": "Web: Expressive",
+        "resourceType": "LIT_IMPLEMENTATION",
+        "status": "UNAVAILABLE",
+        "resourceUrl": null
+      },
+      {
+        "displayName": "Android Views (MDC-Android): Expressive",
+        "resourceType": "ANDROID_IMPLEMENTATION",
+        "status": "UNAVAILABLE",
+        "resourceUrl": null
+      },
+      {
+        "displayName": "Android Views (MDC-Android)",
+        "resourceType": "ANDROID_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://github.com/material-components/material-components-android/blob/master/docs/components/TextField.md"
+      },
+      {
+        "displayName": "Web",
+        "resourceType": "LIT_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://github.com/material-components/material-web/blob/main/docs/components/text-field.md"
+      },
+      {
+        "displayName": "Flutter",
+        "resourceType": "FLUTTER_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://api.flutter.dev/flutter/material/ThemeData/useMaterial3.html"
+      },
+      {
+        "displayName": "Design Kit (Figma)",
+        "resourceType": "FIGMA",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://www.figma.com/community/file/1035203688168086460"
+      }
+    ]
+  },
+  "components/menus": {
+    "displayName": "Menus",
+    "definition": "Menus display a list of choices on a temporary surface",
+    "connections": [
+      {
+        "displayName": "Android Views (MDC-Android): Expressive",
+        "resourceType": "ANDROID_IMPLEMENTATION",
+        "status": "UNAVAILABLE",
+        "resourceUrl": null
+      },
+      {
+        "displayName": "Android Views (MDC-Android)",
+        "resourceType": "ANDROID_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://github.com/material-components/material-components-android/blob/master/docs/components/Menu.md"
+      },
+      {
+        "displayName": "Jetpack Compose: Expressive",
+        "resourceType": "JETPACK_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://developer.android.com/reference/kotlin/androidx/compose/material3/package-summary#DropdownMenuGroup%28androidx.compose.material3.MenuGroupShapes,androidx.compose.ui.Modifier,androidx.compose.ui.graphics.Color,androidx.compose.ui.unit.Dp,androidx.compose.ui.unit.Dp,androidx.compose.foundation.BorderStroke,androidx.compose.foundation.layout.PaddingValues,androidx.compose.foundation.interaction.MutableInteractionSource,kotlin.Function1%29"
+      },
+      {
+        "displayName": "Web",
+        "resourceType": "LIT_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://github.com/material-components/material-web/blob/main/docs/components/menu.md"
+      },
+      {
+        "displayName": "Web: Expressive",
+        "resourceType": "WIZ_IMPLEMENTATION",
+        "status": "UNAVAILABLE",
+        "resourceUrl": null
+      },
+      {
+        "displayName": "Design Kit (Figma)",
+        "resourceType": "FIGMA",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://www.figma.com/community/file/1035203688168086460"
+      },
+      {
+        "displayName": "Jetpack Compose",
+        "resourceType": "JETPACK_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://developer.android.com/develop/ui/compose/components/menu"
+      },
+      {
+        "displayName": "Flutter",
+        "resourceType": "FLUTTER_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://api.flutter.dev/flutter/material/ThemeData/useMaterial3.html"
+      }
+    ]
+  },
+  "components/radio-button": {
+    "displayName": "Radio button",
+    "definition": "Radio buttons let people select one option from a set of options",
+    "connections": [
+      {
+        "displayName": "Android Views (MDC-Android)",
+        "resourceType": "ANDROID_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://github.com/material-components/material-components-android/blob/master/docs/components/RadioButton.md"
+      },
+      {
+        "displayName": "Web",
+        "resourceType": "LIT_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://github.com/material-components/material-web/blob/main/docs/components/radio.md"
+      },
+      {
+        "displayName": "Jetpack Compose",
+        "resourceType": "JETPACK_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://developer.android.com/develop/ui/compose/components/radio-button"
+      },
+      {
+        "displayName": "Flutter",
+        "resourceType": "FLUTTER_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://api.flutter.dev/flutter/material/ThemeData/useMaterial3.html"
+      },
+      {
+        "displayName": "Design Kit (Figma)",
+        "resourceType": "FIGMA",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://www.figma.com/community/file/1035203688168086460"
+      }
+    ]
+  },
+  "components/loading-indicator": {
+    "displayName": "Loading indicator",
+    "definition": "Loading indicators show the progress of a process for a short wait time",
+    "connections": [
+      {
+        "displayName": "Android Views (MDC-Android): Expressive",
+        "resourceType": "ANDROID_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://github.com/material-components/material-components-android/blob/master/docs/components/LoadingIndicator.md"
+      },
+      {
+        "displayName": "Web: Expressive",
+        "resourceType": "LIT_IMPLEMENTATION",
+        "status": "UNAVAILABLE",
+        "resourceUrl": null
+      },
+      {
+        "displayName": "Jetpack Compose: Expressive",
+        "resourceType": "JETPACK_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://developer.android.com/reference/kotlin/androidx/compose/material3/package-summary#LoadingIndicator(androidx.compose.ui.Modifier,androidx.compose.ui.graphics.Color,kotlin.collections.List)"
+      },
+      {
+        "displayName": "Design Kit (Figma)",
+        "resourceType": "FIGMA",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://www.figma.com/community/file/1035203688168086460"
+      }
+    ]
+  },
+  "components/tooltips": {
+    "displayName": "Tooltips",
+    "definition": "Tooltips display brief labels or messages",
+    "connections": [
+      {
+        "displayName": "Android Views (MDC-Android)",
+        "resourceType": "ANDROID_IMPLEMENTATION",
+        "status": "UNAVAILABLE",
+        "resourceUrl": null
+      },
+      {
+        "displayName": "Design Kit (Figma)",
+        "resourceType": "FIGMA",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://www.figma.com/community/file/1035203688168086460"
+      },
+      {
+        "displayName": "Jetpack Compose",
+        "resourceType": "JETPACK_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://developer.android.com/develop/ui/compose/components/tooltip"
+      },
+      {
+        "displayName": "Flutter",
+        "resourceType": "FLUTTER_IMPLEMENTATION",
+        "status": "UNAVAILABLE",
+        "resourceUrl": null
+      },
+      {
+        "displayName": "Web",
+        "resourceType": "LIT_IMPLEMENTATION",
+        "status": "UNAVAILABLE",
+        "resourceUrl": null
+      }
+    ]
+  },
+  "components/snackbar": {
+    "displayName": "Snackbar",
+    "definition": "Snackbars show short updates about app processes at the bottom of the screen",
+    "connections": [
+      {
+        "displayName": "Android Views (MDC-Android)",
+        "resourceType": "ANDROID_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://github.com/material-components/material-components-android/blob/master/docs/components/Snackbar.md"
+      },
+      {
+        "displayName": "Web",
+        "resourceType": "LIT_IMPLEMENTATION",
+        "status": "UNAVAILABLE",
+        "resourceUrl": null
+      },
+      {
+        "displayName": "Jetpack Compose",
+        "resourceType": "JETPACK_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://developer.android.com/develop/ui/compose/components/snackbar"
+      },
+      {
+        "displayName": "Flutter",
+        "resourceType": "FLUTTER_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://api.flutter.dev/flutter/material/SnackBar-class.html"
+      },
+      {
+        "displayName": "Design Kit (Figma)",
+        "resourceType": "FIGMA",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://www.figma.com/community/file/1035203688168086460"
+      }
+    ]
+  },
+  "components/toolbars": {
+    "displayName": "Toolbars",
+    "definition": "Toolbars display frequently used actions relevant to the current page",
+    "connections": [
+      {
+        "displayName": "Jetpack Compose - Bottom app bar",
+        "resourceType": "JETPACK_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://developer.android.com/develop/ui/compose/components/app-bars#bottom"
+      },
+      {
+        "displayName": "Web",
+        "resourceType": "LIT_IMPLEMENTATION",
+        "status": "UNAVAILABLE",
+        "resourceUrl": null
+      },
+      {
+        "displayName": "Android Views (MDC-Android): Expressive - Docked toolbar",
+        "resourceType": "ANDROID_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://github.com/material-components/material-components-android/blob/master/docs/components/DockedToolbar.md"
+      },
+      {
+        "displayName": "Jetpack Compose: Expressive - Floating toolbar",
+        "resourceType": "JETPACK_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://developer.android.com/reference/kotlin/androidx/compose/material3/HorizontalFloatingToolbar.composable"
+      },
+      {
+        "displayName": "Android Views (MDC-Android) - Bottom app bar",
+        "resourceType": "ANDROID_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://github.com/material-components/material-components-android/blob/master/docs/components/BottomAppBar.md"
+      },
+      {
+        "displayName": "Flutter - Bottom app bar",
+        "resourceType": "FLUTTER_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://api.flutter.dev/flutter/material/BottomAppBar-class.html"
+      },
+      {
+        "displayName": "Android Views (MDC-Android): Expressive - Floating toolbar",
+        "resourceType": "ANDROID_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://github.com/material-components/material-components-android/blob/master/docs/components/FloatingToolbar.md"
+      },
+      {
+        "displayName": "Jetpack Compose: Expressive - Docked toolbar",
+        "resourceType": "JETPACK_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://developer.android.com/reference/kotlin/androidx/compose/material3/FlexibleBottomAppBar.composable"
+      },
+      {
+        "displayName": "Design Kit (Figma)",
+        "resourceType": "FIGMA",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://www.figma.com/community/file/1035203688168086460"
+      }
+    ]
+  },
+  "components/tabs": {
+    "displayName": "Tabs",
+    "definition": "Tabs organize content across different screens and views",
+    "connections": [
+      {
+        "displayName": "Android Views (MDC-Android)",
+        "resourceType": "ANDROID_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://github.com/material-components/material-components-android/blob/master/docs/components/Tabs.md"
+      },
+      {
+        "displayName": "Jetpack Compose",
+        "resourceType": "JETPACK_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://developer.android.com/develop/ui/compose/components/tabs"
+      },
+      {
+        "displayName": "Flutter",
+        "resourceType": "FLUTTER_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://api.flutter.dev/flutter/material/TabBar-class.html"
+      },
+      {
+        "displayName": "Web",
+        "resourceType": "LIT_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://github.com/material-components/material-web/blob/main/docs/components/tabs.md"
+      },
+      {
+        "displayName": "Design Kit (Figma)",
+        "resourceType": "FIGMA",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://www.figma.com/community/file/1035203688168086460"
+      }
+    ]
+  },
+  "components/split-button": {
+    "displayName": "Split buttons",
+    "definition": "Split buttons open a menu to give people more options related to an action",
+    "connections": [
+      {
+        "displayName": "Android Views (MDC-Android): Expressive",
+        "resourceType": "ANDROID_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://github.com/material-components/material-components-android/blob/master/docs/components/Button.md#split-button"
+      },
+      {
+        "displayName": "Design Kit (Figma)",
+        "resourceType": "FIGMA",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://www.figma.com/community/file/1035203688168086460"
+      },
+      {
+        "displayName": "Web: Expressive",
+        "resourceType": "LIT_IMPLEMENTATION",
+        "status": "UNAVAILABLE",
+        "resourceUrl": null
+      },
+      {
+        "displayName": "Jetpack Compose: Expressive",
+        "resourceType": "JETPACK_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://developer.android.com/reference/kotlin/androidx/compose/material3/package-summary#SplitButtonLayout(kotlin.Function0,kotlin.Function0,androidx.compose.ui.Modifier,androidx.compose.ui.unit.Dp)"
+      }
+    ]
+  },
+  "components/progress-indicators": {
+    "displayName": "Progress indicators",
+    "definition": "Progress indicators show the status of a process in real time",
+    "connections": [
+      {
+        "displayName": "Android Views (MDC-Android): Expressive",
+        "resourceType": "ANDROID_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://github.com/material-components/material-components-android/blob/master/docs/components/ProgressIndicator.md"
+      },
+      {
+        "displayName": "Android Views (MDC-Android)",
+        "resourceType": "ANDROID_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://github.com/material-components/material-components-android/blob/master/docs/components/ProgressIndicator.md"
+      },
+      {
+        "displayName": "Jetpack Compose: Expressive",
+        "resourceType": "JETPACK_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://developer.android.com/reference/kotlin/androidx/compose/material3/package-summary#LinearWavyProgressIndicator(androidx.compose.ui.Modifier,androidx.compose.ui.graphics.Color,androidx.compose.ui.graphics.Color,androidx.compose.ui.graphics.drawscope.Stroke,androidx.compose.ui.graphics.drawscope.Stroke,androidx.compose.ui.unit.Dp,kotlin.Float,androidx.compose.ui.unit.Dp,androidx.compose.ui.unit.Dp)"
+      },
+      {
+        "displayName": "Web: Expressive",
+        "resourceType": "LIT_IMPLEMENTATION",
+        "status": "UNAVAILABLE",
+        "resourceUrl": null
+      },
+      {
+        "displayName": "Web",
+        "resourceType": "LIT_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://github.com/material-components/material-web/blob/main/docs/components/progress.md"
+      },
+      {
+        "displayName": "Jetpack Compose",
+        "resourceType": "JETPACK_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://developer.android.com/develop/ui/compose/components/progress"
+      },
+      {
+        "displayName": "Flutter",
+        "resourceType": "FLUTTER_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://api.flutter.dev/flutter/material/ThemeData/useMaterial3.html"
+      },
+      {
+        "displayName": "Design Kit (Figma)",
+        "resourceType": "FIGMA",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://www.figma.com/community/file/1035203688168086460"
+      }
+    ]
+  },
+  "components/search": {
+    "displayName": "Search",
+    "definition": "Search lets people enter a keyword or phrase to get relevant information",
+    "connections": [
+      {
+        "displayName": "Android Views (MDC-Android): Expressive",
+        "resourceType": "ANDROID_IMPLEMENTATION",
+        "status": "UNAVAILABLE",
+        "resourceUrl": null
+      },
+      {
+        "displayName": "Android Views (MDC-Android)",
+        "resourceType": "ANDROID_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://github.com/material-components/material-components-android/blob/master/docs/components/Search.md"
+      },
+      {
+        "displayName": "Flutter",
+        "resourceType": "FLUTTER_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://api.flutter.dev/flutter/material/SearchBar-class.html"
+      },
+      {
+        "displayName": "Jetpack Compose: Expressive",
+        "resourceType": "JETPACK_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://developer.android.com/reference/kotlin/androidx/compose/material3/package-summary#SearchBar(androidx.compose.material3.SearchBarState,kotlin.Function0,androidx.compose.ui.Modifier,androidx.compose.ui.graphics.Shape,androidx.compose.material3.SearchBarColors,androidx.compose.ui.unit.Dp,androidx.compose.ui.unit.Dp)"
+      },
+      {
+        "displayName": "Web: Expressive",
+        "resourceType": "LIT_IMPLEMENTATION",
+        "status": "UNAVAILABLE",
+        "resourceUrl": null
+      },
+      {
+        "displayName": "Jetpack Compose",
+        "resourceType": "JETPACK_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://developer.android.com/develop/ui/compose/components/search-bar"
+      },
+      {
+        "displayName": "Web",
+        "resourceType": "LIT_IMPLEMENTATION",
+        "status": "UNAVAILABLE",
+        "resourceUrl": null
+      },
+      {
+        "displayName": "Design Kit (Figma)",
+        "resourceType": "FIGMA",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://www.figma.com/community/file/1035203688168086460"
+      }
+    ]
+  },
+  "components/icon-buttons": {
+    "displayName": "Icon buttons",
+    "definition": "Icon buttons help people take actions with a single tap",
+    "connections": [
+      {
+        "displayName": "Android Views (MDC-Android): Expressive",
+        "resourceType": "ANDROID_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://github.com/material-components/material-components-android/blob/master/docs/components/Button.md#icon-button"
+      },
+      {
+        "displayName": "Android Views (MDC-Android)",
+        "resourceType": "ANDROID_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://github.com/material-components/material-components-android/blob/master/docs/components/Button.md#icon-button"
+      },
+      {
+        "displayName": "Jetpack Compose",
+        "resourceType": "JETPACK_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://developer.android.com/develop/ui/compose/components/icon-button"
+      },
+      {
+        "displayName": "Web: Expressive",
+        "resourceType": "LIT_IMPLEMENTATION",
+        "status": "UNAVAILABLE",
+        "resourceUrl": null
+      },
+      {
+        "displayName": "Jetpack Compose: Expressive",
+        "resourceType": "JETPACK_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://developer.android.com/reference/kotlin/androidx/compose/material3/package-summary#IconButton(kotlin.Function0,androidx.compose.ui.Modifier,kotlin.Boolean,androidx.compose.material3.IconButtonColors,androidx.compose.foundation.interaction.MutableInteractionSource,androidx.compose.ui.graphics.Shape,kotlin.Function0)"
+      },
+      {
+        "displayName": "Web",
+        "resourceType": "LIT_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://github.com/material-components/material-web/blob/main/docs/components/icon-button.md"
+      },
+      {
+        "displayName": "Flutter",
+        "resourceType": "FLUTTER_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://api.flutter.dev/flutter/material/IconButton-class.html"
+      },
+      {
+        "displayName": "Design Kit (Figma)",
+        "resourceType": "FIGMA",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://www.figma.com/community/file/1035203688168086460"
+      }
+    ]
+  },
+  "components/carousel": {
+    "displayName": "Carousel",
+    "definition": "Carousels show a collection of items that can be scrolled on and off the screen",
+    "connections": [
+      {
+        "displayName": "Android Views (MDC-Android)",
+        "resourceType": "ANDROID_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://github.com/material-components/material-components-android/blob/master/docs/components/Carousel.md"
+      },
+      {
+        "displayName": "Flutter",
+        "resourceType": "FLUTTER_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://api.flutter.dev/flutter/material/CarouselView-class.html"
+      },
+      {
+        "displayName": "Design Kit (Figma)",
+        "resourceType": "FIGMA",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://www.figma.com/community/file/1035203688168086460"
+      },
+      {
+        "displayName": "Jetpack Compose",
+        "resourceType": "JETPACK_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://developer.android.com/develop/ui/compose/components/carousel"
+      },
+      {
+        "displayName": "Web",
+        "resourceType": "LIT_IMPLEMENTATION",
+        "status": "UNAVAILABLE",
+        "resourceUrl": null
+      }
+    ]
+  },
+  "components/app-bars": {
+    "displayName": "App bars",
+    "definition": "App bars are placed at the top of the screen to help people navigate through a product.",
+    "connections": [
+      {
+        "displayName": "Android Views (MDC-Android): Expressive",
+        "resourceType": "ANDROID_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://github.com/material-components/material-components-android/blob/master/docs/components/TopAppBar.md"
+      },
+      {
+        "displayName": "Android Views (MDC-Android)",
+        "resourceType": "ANDROID_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://github.com/material-components/material-components-android/blob/master/docs/components/TopAppBar.md"
+      },
+      {
+        "displayName": "Web",
+        "resourceType": "LIT_IMPLEMENTATION",
+        "status": "UNAVAILABLE",
+        "resourceUrl": null
+      },
+      {
+        "displayName": "Jetpack Compose: Expressive",
+        "resourceType": "JETPACK_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://developer.android.com/reference/kotlin/androidx/compose/material3/package-summary#AppBarRow(kotlin.Function1,androidx.compose.ui.Modifier,kotlin.Function1)"
+      },
+      {
+        "displayName": "Jetpack Compose",
+        "resourceType": "JETPACK_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://developer.android.com/develop/ui/compose/components/app-bars?hl=en"
+      },
+      {
+        "displayName": "Web: Expressive",
+        "resourceType": "LIT_IMPLEMENTATION",
+        "status": "UNAVAILABLE",
+        "resourceUrl": null
+      },
+      {
+        "displayName": "Flutter",
+        "resourceType": "FLUTTER_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://api.flutter.dev/flutter/material/AppBar-class.html"
+      },
+      {
+        "displayName": "Design Kit (Figma)",
+        "resourceType": "FIGMA",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://www.figma.com/community/file/1035203688168086460"
+      }
+    ]
+  },
+  "components/navigation-bar": {
+    "displayName": "Navigation bar",
+    "definition": "Navigation bars let people switch between UI views on smaller devices",
+    "connections": [
+      {
+        "displayName": "Android Views (MDC-Android): Expressive",
+        "resourceType": "ANDROID_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://github.com/material-components/material-components-android/blob/master/docs/components/BottomNavigation.md"
+      },
+      {
+        "displayName": "Android Views (MDC-Android)",
+        "resourceType": "ANDROID_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://github.com/material-components/material-components-android/blob/master/docs/components/BottomNavigation.md"
+      },
+      {
+        "displayName": "Jetpack Compose",
+        "resourceType": "JETPACK_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://developer.android.com/develop/ui/compose/components/navigation-bar"
+      },
+      {
+        "displayName": "Web: Expressive",
+        "resourceType": "LIT_IMPLEMENTATION",
+        "status": "UNAVAILABLE",
+        "resourceUrl": null
+      },
+      {
+        "displayName": "Web",
+        "resourceType": "LIT_IMPLEMENTATION",
+        "status": "UNAVAILABLE",
+        "resourceUrl": null
+      },
+      {
+        "displayName": "Jetpack Compose: Expressive",
+        "resourceType": "JETPACK_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://developer.android.com/reference/kotlin/androidx/compose/material3/package-summary#NavigationBar(androidx.compose.ui.Modifier,androidx.compose.ui.graphics.Color,androidx.compose.ui.graphics.Color,androidx.compose.ui.unit.Dp,androidx.compose.foundation.layout.WindowInsets,kotlin.Function1)"
+      },
+      {
+        "displayName": "Flutter",
+        "resourceType": "FLUTTER_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://api.flutter.dev/flutter/material/NavigationBar-class.html"
+      },
+      {
+        "displayName": "Design Kit (Figma)",
+        "resourceType": "FIGMA",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://www.figma.com/community/file/1035203688168086460"
+      }
+    ]
+  },
+  "components/floating-action-button": {
+    "displayName": "Floating action buttons (FABs)",
+    "definition": "Floating action buttons (FABs) help people take primary actions",
+    "connections": [
+      {
+        "displayName": "Android Views (MDC-Android): Expressive",
+        "resourceType": "ANDROID_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://github.com/material-components/material-components-android/blob/master/docs/components/FloatingActionButton.md"
+      },
+      {
+        "displayName": "Android Views (MDC-Android)",
+        "resourceType": "ANDROID_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://github.com/material-components/material-components-android/blob/master/docs/components/FloatingActionButton.md"
+      },
+      {
+        "displayName": "Flutter",
+        "resourceType": "FLUTTER_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://api.flutter.dev/flutter/material/FloatingActionButton-class.html"
+      },
+      {
+        "displayName": "Web: Expressive",
+        "resourceType": "LIT_IMPLEMENTATION",
+        "status": "UNAVAILABLE",
+        "resourceUrl": null
+      },
+      {
+        "displayName": "Jetpack Compose: Expressive",
+        "resourceType": "JETPACK_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://developer.android.com/reference/kotlin/androidx/compose/material3/package-summary#FloatingActionButton(kotlin.Function0,androidx.compose.ui.Modifier,androidx.compose.ui.graphics.Shape,androidx.compose.ui.graphics.Color,androidx.compose.ui.graphics.Color,androidx.compose.material3.FloatingActionButtonElevation,androidx.compose.foundation.interaction.MutableInteractionSource,kotlin.Function0)"
+      },
+      {
+        "displayName": "Web",
+        "resourceType": "LIT_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://github.com/material-components/material-web/blob/main/docs/components/fab.md"
+      },
+      {
+        "displayName": "Jetpack Compose",
+        "resourceType": "JETPACK_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://developer.android.com/develop/ui/compose/components/fab"
+      },
+      {
+        "displayName": "Design Kit (Figma)",
+        "resourceType": "FIGMA",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://www.figma.com/community/file/1035203688168086460"
+      }
+    ]
+  },
+  "components/cards": {
+    "displayName": "Cards",
+    "definition": "Cards display content and actions about a single subject",
+    "connections": [
+      {
+        "displayName": "Flutter",
+        "resourceType": "FLUTTER_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://api.flutter.dev/flutter/material/Card-class.html"
+      },
+      {
+        "displayName": "Android Views (MDC-Android)",
+        "resourceType": "ANDROID_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://github.com/material-components/material-components-android/blob/master/docs/components/Card.md"
+      },
+      {
+        "displayName": "Design Kit (Figma)",
+        "resourceType": "FIGMA",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://www.figma.com/community/file/1035203688168086460"
+      },
+      {
+        "displayName": "Web",
+        "resourceType": "LIT_IMPLEMENTATION",
+        "status": "UNAVAILABLE",
+        "resourceUrl": null
+      },
+      {
+        "displayName": "Jetpack Compose",
+        "resourceType": "JETPACK_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://developer.android.com/develop/ui/compose/components/card"
+      }
+    ]
+  },
+  "components/buttons": {
+    "displayName": "Buttons",
+    "definition": "Buttons prompt most actions in a UI.",
+    "connections": [
+      {
+        "displayName": "Android Views (MDC-Android)",
+        "resourceType": "ANDROID_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://github.com/material-components/material-components-android/blob/master/docs/components/Button.md"
+      },
+      {
+        "displayName": "Android Views (MDC-Android): Expressive",
+        "resourceType": "ANDROID_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://github.com/material-components/material-components-android/blob/master/docs/components/Button.md"
+      },
+      {
+        "displayName": "Jetpack Compose: Expressive",
+        "resourceType": "JETPACK_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://developer.android.com/reference/kotlin/androidx/compose/material3/package-summary#Button(kotlin.Function0,androidx.compose.ui.Modifier,kotlin.Boolean,androidx.compose.ui.graphics.Shape,androidx.compose.material3.ButtonColors,androidx.compose.material3.ButtonElevation,androidx.compose.foundation.BorderStroke,androidx.compose.foundation.layout.PaddingValues,androidx.compose.foundation.interaction.MutableInteractionSource,kotlin.Function1)"
+      },
+      {
+        "displayName": "Web: Expressive",
+        "resourceType": "LIT_IMPLEMENTATION",
+        "status": "UNAVAILABLE",
+        "resourceUrl": null
+      },
+      {
+        "displayName": "Web",
+        "resourceType": "LIT_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://github.com/material-components/material-web/blob/main/docs/components/button.md"
+      },
+      {
+        "displayName": "Jetpack Compose",
+        "resourceType": "JETPACK_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://developer.android.com/develop/ui/compose/components/button"
+      },
+      {
+        "displayName": "Design Kit (Figma)",
+        "resourceType": "FIGMA",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://www.figma.com/community/file/1035203688168086460"
+      },
+      {
+        "displayName": "Flutter",
+        "resourceType": "FLUTTER_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://api.flutter.dev/flutter/material/ThemeData/useMaterial3.html"
+      }
+    ]
+  },
+  "components/bottom-sheets": {
+    "displayName": "Bottom sheets",
+    "definition": "Bottom sheets show secondary content anchored to the bottom of the screen",
+    "connections": [
+      {
+        "displayName": "Android Views (MDC-Android)",
+        "resourceType": "ANDROID_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://github.com/material-components/material-components-android/blob/master/docs/components/BottomSheet.md"
+      },
+      {
+        "displayName": "Design Kit (Figma)",
+        "resourceType": "FIGMA",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://www.figma.com/community/file/1035203688168086460"
+      },
+      {
+        "displayName": "Web",
+        "resourceType": "LIT_IMPLEMENTATION",
+        "status": "UNAVAILABLE",
+        "resourceUrl": null
+      },
+      {
+        "displayName": "Flutter",
+        "resourceType": "FLUTTER_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://api.flutter.dev/flutter/material/BottomSheet-class.html"
+      },
+      {
+        "displayName": "Jetpack Compose",
+        "resourceType": "JETPACK_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://developer.android.com/develop/ui/compose/components/bottom-sheets"
+      }
+    ]
+  },
+  "components/scroll-fields": {
+    "displayName": "Scroll fields",
+    "definition": "Scroll fields select different units of measurement",
+    "connections": [
+      {
+        "displayName": "Design Kit (Figma)",
+        "resourceType": "FIGMA",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://www.figma.com/community/file/1035203688168086460/material-3-design-kit"
+      },
+      {
+        "displayName": "Wiz: Expressive",
+        "resourceType": "WIZ_IMPLEMENTATION",
+        "status": "UNAVAILABLE",
+        "resourceUrl": null
+      },
+      {
+        "displayName": "Jetpack Compose: Expressive",
+        "resourceType": "JETPACK_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://developer.android.com/reference/kotlin/androidx/compose/material3/ScrollField.composable"
+      },
+      {
+        "displayName": "Android Views: Expressive",
+        "resourceType": "ANDROID_IMPLEMENTATION",
+        "status": "UNAVAILABLE",
+        "resourceUrl": null
+      }
+    ]
+  },
+  "components/side-sheets": {
+    "displayName": "Side sheets",
+    "definition": "Side sheets show secondary content anchored to the side of the screen",
+    "connections": [
+      {
+        "displayName": "Android Views (MDC-Android)",
+        "resourceType": "ANDROID_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://github.com/material-components/material-components-android/blob/master/docs/components/SideSheet.md"
+      },
+      {
+        "displayName": "Design Kit (Figma)",
+        "resourceType": "FIGMA",
+        "status": "AVAILABLE",
+        "resourceUrl": "http://goo.gle/m3-design-kit"
+      },
+      {
+        "displayName": "Web",
+        "resourceType": "LIT_IMPLEMENTATION",
+        "status": "UNAVAILABLE",
+        "resourceUrl": null
+      },
+      {
+        "displayName": "Jetpack Compose",
+        "resourceType": "JETPACK_IMPLEMENTATION",
+        "status": "UNAVAILABLE",
+        "resourceUrl": null
+      },
+      {
+        "displayName": "Flutter",
+        "resourceType": "FLUTTER_IMPLEMENTATION",
+        "status": "UNAVAILABLE",
+        "resourceUrl": null
+      }
+    ]
+  },
+  "components/checkbox": {
+    "displayName": "Checkbox",
+    "definition": "Checkboxes let users select one or more items from a list, or turn an item on or off",
+    "connections": [
+      {
+        "displayName": "Android Views (MDC-Android)",
+        "resourceType": "ANDROID_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://github.com/material-components/material-components-android/blob/master/docs/components/Checkbox.md"
+      },
+      {
+        "displayName": "Web",
+        "resourceType": "LIT_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://github.com/material-components/material-web/blob/main/docs/components/checkbox.md"
+      },
+      {
+        "displayName": "Jetpack Compose",
+        "resourceType": "JETPACK_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://developer.android.com/develop/ui/compose/components/checkbox"
+      },
+      {
+        "displayName": "Flutter",
+        "resourceType": "FLUTTER_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://api.flutter.dev/flutter/material/Checkbox-class.html"
+      },
+      {
+        "displayName": "Design Kit (Figma)",
+        "resourceType": "FIGMA",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://www.figma.com/community/file/1035203688168086460"
+      }
+    ]
+  },
+  "components/sliders": {
+    "displayName": "Sliders",
+    "definition": "Sliders allow users to make selections from a range of values",
+    "connections": [
+      {
+        "displayName": "Android Views (MDC-Android): Expressive",
+        "resourceType": "ANDROID_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://github.com/material-components/material-components-android/blob/master/docs/components/Slider.md"
+      },
+      {
+        "displayName": "Android Views (MDC-Android)",
+        "resourceType": "ANDROID_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://github.com/material-components/material-components-android/blob/master/docs/components/Slider.md"
+      },
+      {
+        "displayName": "Jetpack Compose: Expressive",
+        "resourceType": "JETPACK_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://developer.android.com/reference/kotlin/androidx/compose/material3/package-summary#Slider(androidx.compose.material3.SliderState,androidx.compose.ui.Modifier,kotlin.Boolean,androidx.compose.material3.SliderColors,androidx.compose.foundation.interaction.MutableInteractionSource,kotlin.Function1,kotlin.Function1)"
+      },
+      {
+        "displayName": "Web: Expressive",
+        "resourceType": "LIT_IMPLEMENTATION",
+        "status": "UNAVAILABLE",
+        "resourceUrl": null
+      },
+      {
+        "displayName": "Web",
+        "resourceType": "LIT_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://github.com/material-components/material-web/blob/main/docs/components/slider.md"
+      },
+      {
+        "displayName": "Jetpack Compose",
+        "resourceType": "JETPACK_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://developer.android.com/develop/ui/compose/components/slider"
+      },
+      {
+        "displayName": "Flutter",
+        "resourceType": "FLUTTER_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://api.flutter.dev/flutter/material/Slider-class.html"
+      },
+      {
+        "displayName": "Design Kit (Figma)",
+        "resourceType": "FIGMA",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://www.figma.com/community/file/1035203688168086460"
+      }
+    ]
+  },
+  "components/time-pickers": {
+    "displayName": "Time pickers",
+    "definition": "Time pickers help people select and set a specific time",
+    "connections": [
+      {
+        "displayName": "Web: Expressive",
+        "resourceType": "LIT_IMPLEMENTATION",
+        "status": "UNAVAILABLE",
+        "resourceUrl": null
+      },
+      {
+        "displayName": "Web",
+        "resourceType": "LIT_IMPLEMENTATION",
+        "status": "UNAVAILABLE",
+        "resourceUrl": null
+      },
+      {
+        "displayName": "Flutter",
+        "resourceType": "FLUTTER_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://api.flutter.dev/flutter/material/TimePickerDialog-class.html"
+      },
+      {
+        "displayName": "Design Kit (Figma)",
+        "resourceType": "FIGMA",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://www.figma.com/community/file/1035203688168086460"
+      },
+      {
+        "displayName": "Android Views (MDC-Android)",
+        "resourceType": "ANDROID_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://github.com/material-components/material-components-android/blob/master/docs/components/TimePicker.md"
+      },
+      {
+        "displayName": "Jetpack Compose: Expressive",
+        "resourceType": "JETPACK_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://developer.android.com/reference/kotlin/androidx/compose/material3/VibrantTimePickerDialog.composable"
+      },
+      {
+        "displayName": "Android Views (MDC-Android): Expressive",
+        "resourceType": "ANDROID_IMPLEMENTATION",
+        "status": "UNAVAILABLE",
+        "resourceUrl": null
+      },
+      {
+        "displayName": "Jetpack Compose",
+        "resourceType": "JETPACK_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://developer.android.com/develop/ui/compose/components/time-pickers"
+      }
+    ]
+  },
+  "components/navigation-drawer": {
+    "displayName": "Navigation drawer",
+    "definition": "Navigation drawers let people switch between UI views on larger devices",
+    "connections": [
+      {
+        "displayName": "Android Views (MDC-Android)",
+        "resourceType": "ANDROID_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://github.com/material-components/material-components-android/blob/master/docs/components/NavigationDrawer.md"
+      },
+      {
+        "displayName": "Web",
+        "resourceType": "LIT_IMPLEMENTATION",
+        "status": "UNAVAILABLE",
+        "resourceUrl": null
+      },
+      {
+        "displayName": "Jetpack Compose",
+        "resourceType": "JETPACK_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://developer.android.com/develop/ui/compose/components/drawer"
+      },
+      {
+        "displayName": "Flutter",
+        "resourceType": "FLUTTER_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://api.flutter.dev/flutter/material/NavigationDrawer-class.html"
+      },
+      {
+        "displayName": "Design Kit (Figma)",
+        "resourceType": "FIGMA",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://www.figma.com/community/file/1035203688168086460"
+      }
+    ]
+  },
+  "components/navigation-rail": {
+    "displayName": "Navigation rail",
+    "definition": "Navigation rails let people switch between UI views on mid-sized devices",
+    "connections": [
+      {
+        "displayName": "Android Views (MDC-Android): Expressive",
+        "resourceType": "ANDROID_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://github.com/material-components/material-components-android/blob/master/docs/components/NavigationRail.md"
+      },
+      {
+        "displayName": "Android Views (MDC-Android)",
+        "resourceType": "ANDROID_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://github.com/material-components/material-components-android/blob/master/docs/components/NavigationRail.md"
+      },
+      {
+        "displayName": "Jetpack Compose",
+        "resourceType": "JETPACK_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://developer.android.com/develop/ui/compose/components/navigation-rail"
+      },
+      {
+        "displayName": "Web",
+        "resourceType": "LIT_IMPLEMENTATION",
+        "status": "UNAVAILABLE",
+        "resourceUrl": null
+      },
+      {
+        "displayName": "Web: Expressive",
+        "resourceType": "LIT_IMPLEMENTATION",
+        "status": "UNAVAILABLE",
+        "resourceUrl": null
+      },
+      {
+        "displayName": "Jetpack Compose: Expressive",
+        "resourceType": "JETPACK_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://developer.android.com/reference/kotlin/androidx/compose/material3/package-summary#NavigationRail(androidx.compose.ui.Modifier,androidx.compose.ui.graphics.Color,androidx.compose.ui.graphics.Color,kotlin.Function1,androidx.compose.foundation.layout.WindowInsets,kotlin.Function1)"
+      },
+      {
+        "displayName": "Flutter",
+        "resourceType": "FLUTTER_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://api.flutter.dev/flutter/material/NavigationRail-class.html"
+      },
+      {
+        "displayName": "Design Kit (Figma)",
+        "resourceType": "FIGMA",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://www.figma.com/community/file/1035203688168086460"
+      }
+    ]
+  },
+  "components/extended-fab": {
+    "displayName": "Extended FABs",
+    "definition": "Extended floating action buttons (extended FABs) help people take primary actions",
+    "connections": [
+      {
+        "displayName": "Android Views (MDC-Android): Expressive",
+        "resourceType": "ANDROID_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://github.com/material-components/material-components-android/blob/master/docs/components/FloatingActionButton.md#extended-fabs"
+      },
+      {
+        "displayName": "Android Views (MDC-Android)",
+        "resourceType": "ANDROID_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://github.com/material-components/material-components-android/blob/master/docs/components/FloatingActionButton.md#extended-fabs"
+      },
+      {
+        "displayName": "Flutter",
+        "resourceType": "FLUTTER_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://api.flutter.dev/flutter/material/FloatingActionButton-class.html"
+      },
+      {
+        "displayName": "Jetpack Compose",
+        "resourceType": "JETPACK_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://developer.android.com/develop/ui/compose/components/fab?hl=en#extended"
+      },
+      {
+        "displayName": "Jetpack Compose: Expressive",
+        "resourceType": "JETPACK_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://developer.android.com/reference/kotlin/androidx/compose/material3/package-summary#ExtendedFloatingActionButton(kotlin.Function0,androidx.compose.ui.Modifier,androidx.compose.ui.graphics.Shape,androidx.compose.ui.graphics.Color,androidx.compose.ui.graphics.Color,androidx.compose.material3.FloatingActionButtonElevation,androidx.compose.foundation.interaction.MutableInteractionSource,kotlin.Function1)"
+      },
+      {
+        "displayName": "Web: Expressive",
+        "resourceType": "LIT_IMPLEMENTATION",
+        "status": "UNAVAILABLE",
+        "resourceUrl": null
+      },
+      {
+        "displayName": "Web",
+        "resourceType": "LIT_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://github.com/material-components/material-web/blob/main/docs/components/fab.md"
+      },
+      {
+        "displayName": "Design Kit (Figma)",
+        "resourceType": "FIGMA",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://www.figma.com/community/file/1035203688168086460"
+      }
+    ]
+  },
+  "components/segmented-buttons": {
+    "displayName": "Segmented buttons",
+    "definition": "Segmented buttons help people select options, switch views, or sort elements",
+    "connections": [
+      {
+        "displayName": "Android Views (MDC-Android)",
+        "resourceType": "ANDROID_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://github.com/material-components/material-components-android/blob/master/docs/components/Button.md#toggle-button"
+      },
+      {
+        "displayName": "Web",
+        "resourceType": "LIT_IMPLEMENTATION",
+        "status": "UNAVAILABLE",
+        "resourceUrl": null
+      },
+      {
+        "displayName": "Flutter",
+        "resourceType": "FLUTTER_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://api.flutter.dev/flutter/material/SegmentedButton-class.html"
+      },
+      {
+        "displayName": "Jetpack Compose",
+        "resourceType": "JETPACK_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://developer.android.com/develop/ui/compose/components/segmented-button"
+      },
+      {
+        "displayName": "Design Kit (Figma)",
+        "resourceType": "FIGMA",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://www.figma.com/community/file/1035203688168086460"
+      }
+    ]
+  },
+  "components/badges": {
+    "displayName": "Badges",
+    "definition": "Badges show notifications, counts, or status information on navigation items and icons",
+    "connections": [
+      {
+        "displayName": "Android Views (MDC-Android)",
+        "resourceType": "ANDROID_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://github.com/material-components/material-components-android/blob/master/docs/components/BadgeDrawable.md"
+      },
+      {
+        "displayName": "Design Kit (Figma)",
+        "resourceType": "FIGMA",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://www.figma.com/community/file/1035203688168086460"
+      },
+      {
+        "displayName": "Web",
+        "resourceType": "LIT_IMPLEMENTATION",
+        "status": "UNAVAILABLE",
+        "resourceUrl": null
+      },
+      {
+        "displayName": "Jetpack Compose",
+        "resourceType": "JETPACK_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://developer.android.com/develop/ui/compose/components/badges"
+      },
+      {
+        "displayName": "Flutter",
+        "resourceType": "FLUTTER_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://api.flutter.dev/flutter/material/Badge-class.html"
+      }
+    ]
+  },
+  "components/divider": {
+    "displayName": "Divider",
+    "definition": "Dividers are thin lines that group content in lists or other containers",
+    "connections": [
+      {
+        "displayName": "Android Views (MDC-Android)",
+        "resourceType": "ANDROID_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://github.com/material-components/material-components-android/blob/master/docs/components/Divider.md"
+      },
+      {
+        "displayName": "Web",
+        "resourceType": "LIT_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://github.com/material-components/material-web/blob/main/docs/components/divider.md"
+      },
+      {
+        "displayName": "Jetpack Compose",
+        "resourceType": "JETPACK_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://developer.android.com/develop/ui/compose/components/divider"
+      },
+      {
+        "displayName": "Design Kit (Figma)",
+        "resourceType": "FIGMA",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://www.figma.com/community/file/1035203688168086460"
+      },
+      {
+        "displayName": "Flutter",
+        "resourceType": "FLUTTER_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://api.flutter.dev/flutter/material/Divider-class.html"
+      }
+    ]
+  },
+  "components/fab-menu": {
+    "displayName": "FAB menu",
+    "definition": "The floating action button (FAB) menu opens from a FAB to display multiple related actions",
+    "connections": [
+      {
+        "displayName": "Android Views (MDC-Android): Expressive",
+        "resourceType": "ANDROID_IMPLEMENTATION",
+        "status": "UNAVAILABLE",
+        "resourceUrl": null
+      },
+      {
+        "displayName": "Web: Expressive",
+        "resourceType": "LIT_IMPLEMENTATION",
+        "status": "UNAVAILABLE",
+        "resourceUrl": null
+      },
+      {
+        "displayName": "Jetpack Compose: Expressive",
+        "resourceType": "JETPACK_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://developer.android.com/reference/kotlin/androidx/compose/material3/package-summary#FloatingActionButtonMenu(kotlin.Boolean,kotlin.Function0,androidx.compose.ui.Modifier,androidx.compose.ui.Alignment.Horizontal,kotlin.Function1)"
+      },
+      {
+        "displayName": "Design Kit (Figma)",
+        "resourceType": "FIGMA",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://www.figma.com/community/file/1035203688168086460"
+      }
+    ]
+  },
+  "components/button-groups": {
+    "displayName": "Button groups",
+    "definition": "Button groups organize buttons and add interactions between them",
+    "connections": [
+      {
+        "displayName": "Android Views (MDC-Android): Expressive",
+        "resourceType": "ANDROID_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://github.com/material-components/material-components-android/blob/master/docs/components/Button.md#button-groups"
+      },
+      {
+        "displayName": "Web: Expressive",
+        "resourceType": "LIT_IMPLEMENTATION",
+        "status": "UNAVAILABLE",
+        "resourceUrl": null
+      },
+      {
+        "displayName": "Jetpack Compose: Expressive",
+        "resourceType": "JETPACK_IMPLEMENTATION",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://developer.android.com/reference/kotlin/androidx/compose/material3/package-summary#ButtonGroup(androidx.compose.ui.Modifier,kotlin.Float,androidx.compose.foundation.layout.Arrangement.Horizontal,kotlin.Function1)"
+      },
+      {
+        "displayName": "Design Kit (Figma)",
+        "resourceType": "FIGMA",
+        "status": "AVAILABLE",
+        "resourceUrl": "https://www.figma.com/community/file/1035203688168086460"
+      }
+    ]
+  }
+}

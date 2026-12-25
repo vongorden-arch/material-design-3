@@ -1,0 +1,106 @@
+# Choosing a scheme
+
+> 来源：https://m3.material.io/styles/color/choosing-a-scheme ｜ 官方内容快照：`2026-12-17_12-20-16` ｜ 存档：官方英文原文（机器可读结构转 Markdown）
+
+Static color schemes emphasize brand and uniformity, while dynamic schemes emphasize content or user settings to make products feel more personal
+
+_Updated: 2026-07-17T04:58:21.083Z_
+
+## Tab 1
+
+<!-- canonical tab URL: https://m3.material.io/styles/color/choosing-a-scheme -->
+
+A **color scheme** describes all of a product's colors, color roles, and color relationships across light and dark themes.
+
+There are two kinds of color schemes in Material:
+
+1. Static
+2. Dynamic
+
+[▶ 观看视频：Discover when and how to use different color schemes, including static baseline, dynamic user-generated, and dynamic content-based color schemes](https://firebasestorage.googleapis.com/v0/b/design-spec/o/projects%2Fgm3sandbox%2Fimages%2Flinbzkgu-MAT020.05-v2%20Internal.mp4?alt=media)
+
+> 图像说明：Types of color schemes in Material Design 3.
+
+## Static color
+
+Working with static color will be the most like other color workflows you may have used. Static colors won't ever change based on user input or in-app content.
+
+Material provides a static baseline color scheme including default color assignments and mappings.
+
+![Email UI in blue baseline scheme, shown in dark and light theme.](https://lh3.googleusercontent.com/j-JLmGXG9zrnK7fJ7-FsVu1lEpz9oLlYVlRAmaTA3tcI_BYxJETtJ2ukAB5EPokqWwzsKHdBEFBYY11G4tm4BmP64HNPxwybufl2eozWyTE=s1352)
+
+*Colors are static in the baseline color scheme*
+
+> 图像说明：Email UI in blue baseline scheme, shown in dark and light theme.
+
+**What you get:**
+
+✓ Accessible colors
+✓ Pre-made baseline color scheme
+✓ Colors that won't break an M2 app
+✓ Ability to easily update to dynamic color in the future
+
+**What you *don't* get:**
+
+✗ Personalized colors
+✗ Colors that change based on user's wallpaper or in-app content
+✗ User-controlled contrast settings
+
+**Products using baseline** (as of Oct 2023)
+
+- Maps
+- Search App (Android)
+- Home
+- Play Store
+- Primitives
+
+### **Use static (baseline) color if**
+
+- You're not ready to implement dynamic color (though it'll be easy to switch when you are)
+- Your product is migrating from M2 and you want to get M3 features without breaking your app
+- Your product is for enterprise users who wouldn't benefit from personalized color or user-controlled contrast settings
+- Your product is built for iOS
+
+**Choosing baseline?**[**Start designing with the baseline colors**](/m3/pages/static/baseline)
+
+## Dynamic color
+
+Dynamic color will automatically create an accessible color scheme based on a specific source color.
+
+Because the UI could end up with any number of different source colors, it's best to initially design it using the baseline color scheme so you can ensure the right color roles are mapped to the right components in your product. You'll use the Material Theme Builder to see how your UI mocks look across a range of source colors and adjust it as-needed.
+
+![Email UI changing from yellow, to red, to green color schemes, shown in light and dark theme.](https://lh3.googleusercontent.com/4p1DG6HPLsZifLgs6GHdT-klrp_l670mP3Hpt-uKAAy_Vm5wb5ukfzKRWwoKfjcKhN5tLYaPWyy3QuV4dE2ZGUQ4YR_rGB_Dxz_NOFCvKe43=s1352)
+
+*While the actual colors may change, the color role mappings remain the same across dynamic color schemes*
+
+> 图像说明：Email UI changing from yellow, to red, to green color schemes, shown in light and dark theme.
+
+**What you get:**
+
+✓ Accessible colors
+✓ Personalized colors that change based on a user's wallpaper or in-app content
+✓ Ability to use advanced customizations like chroma fidelity to alter the dynamic color output
+✓ User-controlled contrast settings
+
+**What you *don't* get:**
+
+✗ Exact same UI colors across all devices
+
+**Products using dynamic color** (as of Oct 2023)
+
+- Gmail
+- Photos
+- Keep
+- Docs / Slides / Sheets
+- Meet
+- Assistant
+- Translate
+
+### **Use dynamic color if**
+
+- You want your product to showcase personalization
+- You want the colors to change base on a user's wallpaper or in-app content
+- You want your product to offer user-controlled contrast settings
+- You aren't sure if you'll need to also use a mix of dynamic and static colors (you can customize your color scheme to include static colors as your work progresses)
+
+**Choosing dynamic color? Next**[**pick a dynamic color source**](/m3/pages/dynamic/choosing-a-source)

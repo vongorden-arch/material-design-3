@@ -1,0 +1,74 @@
+# Compose Material 3 1.5.0 is stable
+
+> 来源：https://m3.material.io/blog/compose-material-3-is-stable ｜ 官方内容快照：`2026-12-17_12-20-16` ｜ 浏览器/DSM 模型存档（官方英文原文）
+
+Includes expressive components, theming, improved accessibility, and more
+
+![Material Android](https://lh3.googleusercontent.com/3KbIRrFE7rrzO-UaCo-lEps1M4imf1SoWcAo8bSXuCVGVkFZYJ_z-XgYmeWrzu-NgRDtrkKkvaxacwfZjmfgxDnCnVBOyOfcfmN6fGpARIR8=s512)
+
+*Material Android*
+
+With the release of [Compose Material 3 version 1.5.0](https://developer.android.com/jetpack/androidx/releases/compose-material3#1.5.0) and [Jetpack Compose 1.13](https://goo.gle/compose-blog-nov-2026), Material 3 core and Expressive APIs graduated to stable. This milestone gives you a complete, production-ready design system for building modern, expressive UIs in Jetpack Compose.
+
+As Material 3 enters its [sixth year of availability](https://m3.material.io/blog/announcing-material-you), the Compose Material 2 library is no longer actively maintained. We recommend [migrating from Material 2 to Material 3](https://developer.android.com/develop/ui/compose/designsystems/material2-material3) to get the latest bug fixes and design language for Android.
+
+## What’s new
+
+### Compose Material 3 1.5.0
+
+Compose Material 3 version 1.5.0 promotes most M3 experimental APIs to stable, and includes improved [M3 Expressive](https://m3.material.io/blog/building-with-m3-expressive) component behaviors, performance, expressive theming, typography, accessibility, and keyboard navigation. Adopt M3 Expressive APIs to deliver premium Android experiences.
+
+With this release:
+
+- Every core Material 2 component has a stable Material 3 equivalent, with long-standing components like app bars, search, sliders, carousels, and basic alert dialogs graduating to stable
+- New stable M3 Expressive components include split buttons, button groups, shape-morphing toggle buttons and chips, floating toolbars, wavy progress indicators, nested menu and segmented list items
+- Expressive color schemes, shapes, and motion are now stable, and you can set a custom brand font across the entire type scale at once
+- Accessibility and keyboard navigation are improved, with updated focus order and keyboard support across date pickers, time pickers, sliders, scaffolds, and navigation components
+
+See all the new features in action in the [Compose Material 3 catalog](https://play.google.com/store/apps/details?id=androidx.compose.material.catalog). For the full list of changes, read the [Compose Material 3 version 1.5.0 release notes](https://developer.android.com/jetpack/androidx/releases/compose-material3#1.5.0).
+
+[▶ 观看视频：A wavy progress indicator at top of screen, then the page content appears.](https://firebasestorage.googleapis.com/v0/b/design-spec/o/projects%2Fm3%2Fimages%2Fmwjuar1t-m0qw57zf-Progress-Indicator-L.mp4?alt=media)
+
+![Material 3 Expressive APIs are stable.](https://lh3.googleusercontent.com/8J0a_pkESSNt7DB5pTBfRuIdId5IKGOOScZm0sjWK3O7Amba7zb3kOI7LnLZ2IjP2UbKN3v6FO51SutO69XKL3q22zLTXTwkLuO6PJJJntMK=s2048)
+
+> 图像说明：Material 3 Expressive APIs are stable.
+
+### Jetpack Compose 1.13 release
+
+Alongside the Compose Material 3 release, Jetpack Compose version 1.13 is also rolling out as stable. Compose 1.13 makes UI development easier and more expressive with a new performance analysis skill, stable flexbox and grid layouts, native progressive blur, custom failure handling in UI tests, and more.
+
+[Read more about Jetpack Compose 1.13](https://goo.gle/compose-blog-nov-2026)
+
+## Migrate to Compose Material 3 today
+
+With all core Material 2 equivalents and Material 3 Expressive components now production-ready, there’s no reason to wait to make the switch. The Compose Material 2 library (androidx.compose.material) is deprecated and no longer actively maintained.
+
+#### Why migrate now?
+
+- Every core Material 2 component now has a stable Material 3 equivalent
+- You get access to Material 3 Expressive components, theming, and motion
+- Material 3 receives ongoing accessibility improvements and bug fixes
+
+#### Still using Material 2?
+
+Follow our guide to [migrate from Material 2 to Material 3](https://developer.android.com/develop/ui/compose/designsystems/material2-material3).
+
+#### Still building with Material Views?
+
+[Material Views is in maintenance mode](https://m3.material.io/blog/material-is-compose-first). Now’s the time to [migrate to Jetpack Compose](https://goo.gle/compose-migration). Get started by migrating your apps screen-by-screen with the [migration Android skill,](https://github.com/android/skills) which you can use with Android Studio, Android CLI, or any other AI tool.
+
+![Migrate to Compose Material 3.](https://lh3.googleusercontent.com/f7nU2P5Iude65DNsUP4CKtVPZYegujwk5v9t9pycP9jb8fBqDoDWr5Byqtj767I3HQrRH1HV6ysVDTBbqaxEQgrQILJA2mLF3xq6SITjSTA4=s2048)
+
+> 图像说明：Migrate to Compose Material 3.
+
+## Resources
+
+| Type | Resource |
+| --- | --- |
+| Compose Material 3 implementation | M2 to M3 migration guide |
+| | Compose M3 catalog |
+| | Compose M3 version 1.5.0 release notes |
+| | Compose M3 API reference |
+| Jetpack Compose implementation | Compose 1.13 release blog post |
+| Design | M3 design guidelines |
+| | M3 Figma Design Kit |

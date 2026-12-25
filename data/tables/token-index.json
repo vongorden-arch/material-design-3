@@ -1,0 +1,828 @@
+{
+  "styles/color/static": [
+    {
+      "file": "COLOR.20543ce18892f7d9.json",
+      "type": "COLOR",
+      "tab": "Baseline",
+      "tokenCount": 289,
+      "tokenSetCount": 2,
+      "requestedTokenSets": [
+        "Color schemes",
+        "Palettes"
+      ]
+    }
+  ],
+  "styles/elevation": [
+    {
+      "file": "ELEVATION.20543ce18892f7d9.json",
+      "type": "ELEVATION",
+      "tab": "Tokens",
+      "tokenCount": 14,
+      "tokenSetCount": 1,
+      "requestedTokenSets": []
+    }
+  ],
+  "styles/spacing": [
+    {
+      "file": "MEASUREMENT.20543ce18892f7d9.json",
+      "type": "MEASUREMENT",
+      "tab": "Tokens",
+      "tokenCount": 21,
+      "tokenSetCount": 2,
+      "requestedTokenSets": [
+        "Spacing"
+      ]
+    }
+  ],
+  "components/sliders": [
+    {
+      "file": "TOKEN_TABLE.0045edb815f2325e.json",
+      "type": "TOKEN_TABLE",
+      "tab": "Specs",
+      "tokenCount": 187,
+      "tokenSetCount": 6,
+      "requestedTokenSets": []
+    }
+  ],
+  "components/date-pickers": [
+    {
+      "file": "TOKEN_TABLE.01c5310367774eb8.json",
+      "type": "TOKEN_TABLE",
+      "tab": "Specs",
+      "tokenCount": 306,
+      "tokenSetCount": 3,
+      "requestedTokenSets": [
+        "Date picker - Docked",
+        "Date picker - Modal",
+        "Date picker - Modal input"
+      ]
+    }
+  ],
+  "components/side-sheets": [
+    {
+      "file": "TOKEN_TABLE.06c2c925cf96adca.json",
+      "type": "TOKEN_TABLE",
+      "tab": "Specs",
+      "tokenCount": 83,
+      "tokenSetCount": 1,
+      "requestedTokenSets": []
+    }
+  ],
+  "components/search": [
+    {
+      "file": "TOKEN_TABLE.07341534518f78d0.json",
+      "type": "TOKEN_TABLE",
+      "tab": "Specs",
+      "tokenCount": 147,
+      "tokenSetCount": 2,
+      "requestedTokenSets": []
+    }
+  ],
+  "components/app-bars": [
+    {
+      "file": "TOKEN_TABLE.07341534518f78d0.json",
+      "type": "TOKEN_TABLE",
+      "tab": "Specs",
+      "tokenCount": 147,
+      "tokenSetCount": 2,
+      "requestedTokenSets": []
+    },
+    {
+      "file": "TOKEN_TABLE.3ec622835c7987b5.json",
+      "type": "TOKEN_TABLE",
+      "tab": "Specs",
+      "tokenCount": 275,
+      "tokenSetCount": 10,
+      "requestedTokenSets": [
+        "App bar - Common",
+        "App bar - Size - Small",
+        "App bar - Size - Medium Flexible",
+        "App bar - Size - Large Flexible"
+      ]
+    },
+    {
+      "file": "TOKEN_TABLE.3ec622835c7987b5.json",
+      "type": "TOKEN_TABLE",
+      "tab": "Specs",
+      "tokenCount": 275,
+      "tokenSetCount": 10,
+      "requestedTokenSets": [
+        "App bar - Size - Medium (baseline)",
+        "App bar - Size - Large (baseline)",
+        "[Deprecated] Top app bar - Small",
+        "[Deprecated] Top app bar - Medium",
+        "[Deprecated] Top app bar -  Large",
+        "[Deprecated] Top app bar - Small, Center-aligned"
+      ]
+    }
+  ],
+  "components/button-groups": [
+    {
+      "file": "TOKEN_TABLE.082d7fd6e058b011.json",
+      "type": "TOKEN_TABLE",
+      "tab": "Specs",
+      "tokenCount": 66,
+      "tokenSetCount": 10,
+      "requestedTokenSets": [
+        "Button group standard - Size - Xsmall",
+        "Button group standard - Size - Small",
+        "Button group standard - Size - Medium",
+        "Button group standard - Size - Large",
+        "Button group standard - Size - Xlarge",
+        "Button group connected - Size - Xsmall",
+        "Button group connected - Size - Small",
+        "Button group connected - Size - Medium",
+        "Button group connected - Size - Large",
+        "Button group connected - Size - Xlarge"
+      ]
+    }
+  ],
+  "components/dialogs": [
+    {
+      "file": "TOKEN_TABLE.0b1e39a67d5bafdc.json",
+      "type": "TOKEN_TABLE",
+      "tab": "Specs",
+      "tokenCount": 176,
+      "tokenSetCount": 2,
+      "requestedTokenSets": [
+        "Dialog - Basic",
+        "Dialog - Full screen"
+      ]
+    }
+  ],
+  "components/icon-buttons": [
+    {
+      "file": "TOKEN_TABLE.0fe2282006ae098b.json",
+      "type": "TOKEN_TABLE",
+      "tab": "Specs",
+      "tokenCount": 457,
+      "tokenSetCount": 13,
+      "requestedTokenSets": [
+        "Icon button",
+        "Icon button - Color - Filled",
+        "Icon button - Color - Tonal",
+        "Icon button - Color - Outlined",
+        "Icon button - Color - Standard",
+        "Icon button - Size - Xsmall",
+        "Icon button - Size - Small",
+        "Icon button - Size - Medium",
+        "Icon button - Size - Large",
+        "Icon button - Size - Xlarge"
+      ]
+    },
+    {
+      "file": "TOKEN_TABLE.0fe2282006ae098b.json",
+      "type": "TOKEN_TABLE",
+      "tab": "Specs",
+      "tokenCount": 457,
+      "tokenSetCount": 13,
+      "requestedTokenSets": [
+        "[Deprecated] Icon button - Filled",
+        "[Deprecated] Icon button - Tonal",
+        "[Deprecated] Icon button - Outlined"
+      ]
+    }
+  ],
+  "components/cards": [
+    {
+      "file": "TOKEN_TABLE.100ebfb4332adab1.json",
+      "type": "TOKEN_TABLE",
+      "tab": "Specs",
+      "tokenCount": 130,
+      "tokenSetCount": 3,
+      "requestedTokenSets": [
+        "Card - Elevated",
+        "Card - Filled",
+        "Card - Outlined"
+      ]
+    }
+  ],
+  "components/fab-menu": [
+    {
+      "file": "TOKEN_TABLE.1a076cec8bc202c2.json",
+      "type": "TOKEN_TABLE",
+      "tab": "Specs",
+      "tokenCount": 190,
+      "tokenSetCount": 7,
+      "requestedTokenSets": [
+        "FAB menu - Common",
+        "FAB menu close button - Color - Primary",
+        "FAB menu close button - Color - Secondary",
+        "FAB menu close button - Color - Tertiary",
+        "FAB menu list items - Color - Primary",
+        "FAB menu list items - Color - Secondary",
+        "FAB menu list items - Color - Tertiary"
+      ]
+    }
+  ],
+  "components/buttons": [
+    {
+      "file": "TOKEN_TABLE.1c4257f8804f9478.json",
+      "type": "TOKEN_TABLE",
+      "tab": "Specs",
+      "tokenCount": 697,
+      "tokenSetCount": 16,
+      "requestedTokenSets": [
+        "Button - Color - Elevated",
+        "Button - Color - Filled",
+        "Button - Color - Tonal",
+        "Button - Color - Outlined",
+        "Button - Color - Text",
+        "Button - Size - Xsmall",
+        "Button - Size - Small",
+        "Button - Size - Medium",
+        "Button - Size - Large",
+        "Button - Size - Xlarge"
+      ]
+    },
+    {
+      "file": "TOKEN_TABLE.1c4257f8804f9478.json",
+      "type": "TOKEN_TABLE",
+      "tab": "Specs",
+      "tokenCount": 697,
+      "tokenSetCount": 16,
+      "requestedTokenSets": [
+        "[Deprecated] Button - Elevated",
+        "[Deprecated] Button - Filled",
+        "[Deprecated] Button - Tonal",
+        "[Deprecated] Button – Outlined",
+        "[Deprecated] Button - Text"
+      ]
+    }
+  ],
+  "components/toolbars": [
+    {
+      "file": "TOKEN_TABLE.2956a7939bf0879c.json",
+      "type": "TOKEN_TABLE",
+      "tab": "Specs",
+      "tokenCount": 172,
+      "tokenSetCount": 6,
+      "requestedTokenSets": [
+        "Toolbar - Color - Standard",
+        "Toolbar - Color - Vibrant",
+        "Toolbar - Docked",
+        "Toolbar - Floating",
+        "Toolbar - Floating - FAB"
+      ]
+    },
+    {
+      "file": "TOKEN_TABLE.2956a7939bf0879c.json",
+      "type": "TOKEN_TABLE",
+      "tab": "Specs",
+      "tokenCount": 172,
+      "tokenSetCount": 6,
+      "requestedTokenSets": [
+        "Bottom app bar (baseline)",
+        "Toolbar - Docked",
+        "Toolbar - Floating",
+        "Toolbar - Color - Standard",
+        "Toolbar - Color - Vibrant",
+        "Toolbar - Floating - FAB"
+      ]
+    }
+  ],
+  "components/checkbox": [
+    {
+      "file": "TOKEN_TABLE.31f16b44fe03b0c0.json",
+      "type": "TOKEN_TABLE",
+      "tab": "Specs",
+      "tokenCount": 131,
+      "tokenSetCount": 1,
+      "requestedTokenSets": []
+    }
+  ],
+  "components/switch": [
+    {
+      "file": "TOKEN_TABLE.33b1b2925d9ff561.json",
+      "type": "TOKEN_TABLE",
+      "tab": "Specs",
+      "tokenCount": 130,
+      "tokenSetCount": 1,
+      "requestedTokenSets": []
+    }
+  ],
+  "components/snackbar": [
+    {
+      "file": "TOKEN_TABLE.346ae12a744b45dd.json",
+      "type": "TOKEN_TABLE",
+      "tab": "Specs",
+      "tokenCount": 74,
+      "tokenSetCount": 1,
+      "requestedTokenSets": []
+    }
+  ],
+  "components/extended-fab": [
+    {
+      "file": "TOKEN_TABLE.36500f77b86d20a5.json",
+      "type": "TOKEN_TABLE",
+      "tab": "Specs",
+      "tokenCount": 433,
+      "tokenSetCount": 12,
+      "requestedTokenSets": [
+        "Extended FAB - Size - Small",
+        "Extended FAB - Size - Medium",
+        "Extended FAB - Size - Large",
+        "Extended FAB - Color - Tonal primary",
+        "Extended FAB - Color - Tonal secondary",
+        "Extended FAB - Color - Tonal tertiary",
+        "Extended FAB - Color - Primary",
+        "Extended FAB - Color - Secondary",
+        "Extended FAB - Color - Tertiary"
+      ]
+    },
+    {
+      "file": "TOKEN_TABLE.36500f77b86d20a5.json",
+      "type": "TOKEN_TABLE",
+      "tab": "Specs",
+      "tokenCount": 433,
+      "tokenSetCount": 12,
+      "requestedTokenSets": [
+        "Extended FAB - Color - Tonal primary",
+        "Extended FAB - Color - Primary",
+        "Extended FAB - Size - Large",
+        "Extended FAB - Size - Medium",
+        "Extended FAB - Color - Tonal secondary",
+        "Extended FAB - Color - Tonal tertiary",
+        "Extended FAB - Size - Small",
+        "Extended FAB - Size - Baseline",
+        "Extended FAB - Color - Tertiary",
+        "Extended FAB - Color - Surface",
+        "Extended FAB - Color - Secondary",
+        "Extended FAB - Color - Branded"
+      ]
+    }
+  ],
+  "components/navigation-drawer": [
+    {
+      "file": "TOKEN_TABLE.376969f91547be8e.json",
+      "type": "TOKEN_TABLE",
+      "tab": "Specs",
+      "tokenCount": 134,
+      "tokenSetCount": 1,
+      "requestedTokenSets": []
+    }
+  ],
+  "components/tooltips": [
+    {
+      "file": "TOKEN_TABLE.37697297db0555a6.json",
+      "type": "TOKEN_TABLE",
+      "tab": "Specs",
+      "tokenCount": 156,
+      "tokenSetCount": 2,
+      "requestedTokenSets": [
+        "Tooltip - Plain",
+        "Tooltip - Rich"
+      ]
+    }
+  ],
+  "components/menus": [
+    {
+      "file": "TOKEN_TABLE.385a28e5d3bb3dd0.json",
+      "type": "TOKEN_TABLE",
+      "tab": "Specs",
+      "tokenCount": 347,
+      "tokenSetCount": 4,
+      "requestedTokenSets": [
+        "Menus - Common",
+        "Menus - Color - Vibrant",
+        "Menus - Color - Standard"
+      ]
+    },
+    {
+      "file": "TOKEN_TABLE.385a28e5d3bb3dd0.json",
+      "type": "TOKEN_TABLE",
+      "tab": "Specs",
+      "tokenCount": 347,
+      "tokenSetCount": 4,
+      "requestedTokenSets": [
+        "Menu (baseline)"
+      ]
+    }
+  ],
+  "components/time-pickers": [
+    {
+      "file": "TOKEN_TABLE.39f4b152dd9bd292.json",
+      "type": "TOKEN_TABLE",
+      "tab": "Specs",
+      "tokenCount": 391,
+      "tokenSetCount": 3,
+      "requestedTokenSets": [
+        "Time pickers"
+      ]
+    },
+    {
+      "file": "TOKEN_TABLE.39f4b152dd9bd292.json",
+      "type": "TOKEN_TABLE",
+      "tab": "Specs",
+      "tokenCount": 391,
+      "tokenSetCount": 3,
+      "requestedTokenSets": [
+        "Time picker - Input",
+        "Time picker - Dial"
+      ]
+    }
+  ],
+  "components/floating-action-button": [
+    {
+      "file": "TOKEN_TABLE.41587918e51cca98.json",
+      "type": "TOKEN_TABLE",
+      "tab": "Specs",
+      "tokenCount": 533,
+      "tokenSetCount": 21,
+      "requestedTokenSets": [
+        "FAB - Size - Regular",
+        "FAB - Size - Medium",
+        "FAB - Size - Large",
+        "FAB - Color - Tonal primary",
+        "FAB - Color - Tonal secondary",
+        "FAB - Color - Tonal tertiary",
+        "FAB - Color - Primary",
+        "FAB - Color - Secondary",
+        "FAB - Color - Tertiary"
+      ]
+    },
+    {
+      "file": "TOKEN_TABLE.41587918e51cca98.json",
+      "type": "TOKEN_TABLE",
+      "tab": "Specs",
+      "tokenCount": 533,
+      "tokenSetCount": 21,
+      "requestedTokenSets": [
+        "[Deprecated] FAB - Size - Small",
+        "FAB - Color - Surface"
+      ]
+    }
+  ],
+  "components/scroll-fields": [
+    {
+      "file": "TOKEN_TABLE.42f95ef205743188.json",
+      "type": "TOKEN_TABLE",
+      "tab": "Specs",
+      "tokenCount": 99,
+      "tokenSetCount": 1,
+      "requestedTokenSets": []
+    }
+  ],
+  "components/carousel": [
+    {
+      "file": "TOKEN_TABLE.43a124d2adc8a2ef.json",
+      "type": "TOKEN_TABLE",
+      "tab": "Specs",
+      "tokenCount": 66,
+      "tokenSetCount": 1,
+      "requestedTokenSets": []
+    }
+  ],
+  "components/chips": [
+    {
+      "file": "TOKEN_TABLE.484a63be03b01a17.json",
+      "type": "TOKEN_TABLE",
+      "tab": "Specs",
+      "tokenCount": 474,
+      "tokenSetCount": 5,
+      "requestedTokenSets": [
+        "Chips"
+      ]
+    },
+    {
+      "file": "TOKEN_TABLE.484a63be03b01a17.json",
+      "type": "TOKEN_TABLE",
+      "tab": "Specs",
+      "tokenCount": 474,
+      "tokenSetCount": 5,
+      "requestedTokenSets": [
+        "Chip - Assist",
+        "Chip - Filter",
+        "Chip - Input",
+        "Chip - Suggestion"
+      ]
+    }
+  ],
+  "components/navigation-bar": [
+    {
+      "file": "TOKEN_TABLE.52865380210a9b69.json",
+      "type": "TOKEN_TABLE",
+      "tab": "Specs",
+      "tokenCount": 159,
+      "tokenSetCount": 4,
+      "requestedTokenSets": [
+        "Nav bar - Common",
+        "Nav bar - Item - Vertical",
+        "Nav bar - Item - Horizontal"
+      ]
+    },
+    {
+      "file": "TOKEN_TABLE.52865380210a9b69.json",
+      "type": "TOKEN_TABLE",
+      "tab": "Specs",
+      "tokenCount": 159,
+      "tokenSetCount": 4,
+      "requestedTokenSets": [
+        "Navigation bar (baseline)",
+        "Nav bar - Common",
+        "Nav bar - Item - Vertical",
+        "Nav bar - Item - Horizontal"
+      ]
+    }
+  ],
+  "components/badges": [
+    {
+      "file": "TOKEN_TABLE.59a1b3a9a90ca8b3.json",
+      "type": "TOKEN_TABLE",
+      "tab": "Specs",
+      "tokenCount": 32,
+      "tokenSetCount": 1,
+      "requestedTokenSets": []
+    }
+  ],
+  "components/navigation-rail": [
+    {
+      "file": "TOKEN_TABLE.5b55bd7cc1ea6e29.json",
+      "type": "TOKEN_TABLE",
+      "tab": "Specs",
+      "tokenCount": 218,
+      "tokenSetCount": 7,
+      "requestedTokenSets": [
+        "Nav rail - Common",
+        "Nav rail - Collapsed",
+        "Nav rail - Expanded",
+        "Nav rail item - Common",
+        "Nav rail item - Vertical",
+        "Nav rail item - Horizontal"
+      ]
+    },
+    {
+      "file": "TOKEN_TABLE.5b55bd7cc1ea6e29.json",
+      "type": "TOKEN_TABLE",
+      "tab": "Specs",
+      "tokenCount": 218,
+      "tokenSetCount": 7,
+      "requestedTokenSets": [
+        "Navigation rail (baseline)",
+        "Nav rail item - Horizontal",
+        "Nav rail item - Common",
+        "Nav rail - Common",
+        "Nav rail - Collapsed",
+        "Nav rail - Expanded",
+        "Nav rail item - Vertical"
+      ]
+    }
+  ],
+  "components/tabs": [
+    {
+      "file": "TOKEN_TABLE.6039f0080a95df1e.json",
+      "type": "TOKEN_TABLE",
+      "tab": "Specs",
+      "tokenCount": 130,
+      "tokenSetCount": 2,
+      "requestedTokenSets": [
+        "Tabs - Primary navigation",
+        "Tabs - Secondary navigation"
+      ]
+    }
+  ],
+  "components/text-fields": [
+    {
+      "file": "TOKEN_TABLE.60990dd98dea0998.json",
+      "type": "TOKEN_TABLE",
+      "tab": "Specs",
+      "tokenCount": 750,
+      "tokenSetCount": 7,
+      "requestedTokenSets": [
+        "Text fields"
+      ]
+    },
+    {
+      "file": "TOKEN_TABLE.60990dd98dea0998.json",
+      "type": "TOKEN_TABLE",
+      "tab": "Specs",
+      "tokenCount": 750,
+      "tokenSetCount": 7,
+      "requestedTokenSets": [
+        "Text field - Outlined",
+        "Text field - Filled",
+        "Text field - Select, outlined",
+        "Text field - Select, filled",
+        "Text field - Autocomplete, filled",
+        "Text field - Autocomplete, outlined"
+      ]
+    }
+  ],
+  "components/split-button": [
+    {
+      "file": "TOKEN_TABLE.624e8f2da4007fc8.json",
+      "type": "TOKEN_TABLE",
+      "tab": "Specs",
+      "tokenCount": 334,
+      "tokenSetCount": 9,
+      "requestedTokenSets": [
+        "Split button - Size - Xsmall",
+        "Split button - Size - Small",
+        "Split button - Size - Medium",
+        "Split button - Size - Large",
+        "Split button - Size - Xlarge"
+      ]
+    },
+    {
+      "file": "TOKEN_TABLE.624e8f2da4007fc8.json",
+      "type": "TOKEN_TABLE",
+      "tab": "Specs",
+      "tokenCount": 334,
+      "tokenSetCount": 9,
+      "requestedTokenSets": [
+        "Button - Color - Elevated",
+        "Button - Color - Filled",
+        "Button - Color - Tonal",
+        "Button - Color - Outlined"
+      ]
+    }
+  ],
+  "components/segmented-buttons": [
+    {
+      "file": "TOKEN_TABLE.67e2613d87ca6f98.json",
+      "type": "TOKEN_TABLE",
+      "tab": "Specs",
+      "tokenCount": 84,
+      "tokenSetCount": 1,
+      "requestedTokenSets": []
+    }
+  ],
+  "components/loading-indicator": [
+    {
+      "file": "TOKEN_TABLE.68895be451a51c31.json",
+      "type": "TOKEN_TABLE",
+      "tab": "Specs",
+      "tokenCount": 27,
+      "tokenSetCount": 1,
+      "requestedTokenSets": []
+    }
+  ],
+  "components/radio-button": [
+    {
+      "file": "TOKEN_TABLE.6acb269a58d5f93f.json",
+      "type": "TOKEN_TABLE",
+      "tab": "Specs",
+      "tokenCount": 48,
+      "tokenSetCount": 1,
+      "requestedTokenSets": []
+    }
+  ],
+  "components/lists": [
+    {
+      "file": "TOKEN_TABLE.6c818a16475113bd.json",
+      "type": "TOKEN_TABLE",
+      "tab": "Specs",
+      "tokenCount": 311,
+      "tokenSetCount": 4,
+      "requestedTokenSets": [
+        "List - Common",
+        "List - Expand"
+      ]
+    },
+    {
+      "file": "TOKEN_TABLE.6c818a16475113bd.json",
+      "type": "TOKEN_TABLE",
+      "tab": "Specs",
+      "tokenCount": 311,
+      "tokenSetCount": 4,
+      "requestedTokenSets": [
+        "List - Common"
+      ]
+    }
+  ],
+  "components/progress-indicators": [
+    {
+      "file": "TOKEN_TABLE.6f51f7ab7775a392.json",
+      "type": "TOKEN_TABLE",
+      "tab": "Specs",
+      "tokenCount": 87,
+      "tokenSetCount": 5,
+      "requestedTokenSets": [
+        "Progress Indicator - Common",
+        "Progress indicator - Linear",
+        "Progress indicator - Circular"
+      ]
+    },
+    {
+      "file": "TOKEN_TABLE.6f51f7ab7775a392.json",
+      "type": "TOKEN_TABLE",
+      "tab": "Specs",
+      "tokenCount": 87,
+      "tokenSetCount": 5,
+      "requestedTokenSets": [
+        "[Deprecated] Progress indicator - Circular",
+        "[Deprecated] Progress indicator - Linear"
+      ]
+    }
+  ],
+  "components/bottom-sheets": [
+    {
+      "file": "TOKEN_TABLE.75e530a1014802b3.json",
+      "type": "TOKEN_TABLE",
+      "tab": "Specs",
+      "tokenCount": 43,
+      "tokenSetCount": 1,
+      "requestedTokenSets": []
+    }
+  ],
+  "components/divider": [
+    {
+      "file": "TOKEN_TABLE.77f7657eb270e53d.json",
+      "type": "TOKEN_TABLE",
+      "tab": "Specs",
+      "tokenCount": 7,
+      "tokenSetCount": 1,
+      "requestedTokenSets": []
+    }
+  ],
+  "foundations/interaction/states": [
+    {
+      "file": "TOKEN_TYPE_UNSPECIFIED.20543ce18892f7d9.json",
+      "type": "TOKEN_TYPE_UNSPECIFIED",
+      "tab": "State layers",
+      "tokenCount": 74,
+      "tokenSetCount": 3,
+      "requestedTokenSets": [
+        "State opacities"
+      ]
+    }
+  ],
+  "styles/shape": [
+    {
+      "file": "TOKEN_TYPE_UNSPECIFIED.20543ce18892f7d9.json",
+      "type": "TOKEN_TYPE_UNSPECIFIED",
+      "tab": "Corner radius scale",
+      "tokenCount": 74,
+      "tokenSetCount": 3,
+      "requestedTokenSets": [
+        "Shape"
+      ]
+    }
+  ],
+  "styles/motion/overview": [
+    {
+      "file": "TOKEN_TYPE_UNSPECIFIED.20543ce18892f7d9.json",
+      "type": "TOKEN_TYPE_UNSPECIFIED",
+      "tab": "Specs",
+      "tokenCount": 74,
+      "tokenSetCount": 3,
+      "requestedTokenSets": [
+        "Motion"
+      ]
+    }
+  ],
+  "styles/motion/easing-and-duration": [
+    {
+      "file": "TOKEN_TYPE_UNSPECIFIED.20543ce18892f7d9.json",
+      "type": "TOKEN_TYPE_UNSPECIFIED",
+      "tab": "Tokens & specs",
+      "tokenCount": 74,
+      "tokenSetCount": 3,
+      "requestedTokenSets": [
+        "Motion"
+      ]
+    }
+  ],
+  "styles/typography": [
+    {
+      "file": "TYPOGRAPHY.20543ce18892f7d9.json",
+      "type": "TYPOGRAPHY",
+      "tab": "Type scale & tokens",
+      "tokenCount": 871,
+      "tokenSetCount": 5,
+      "requestedTokenSets": [
+        "Type scale"
+      ]
+    },
+    {
+      "file": "TYPOGRAPHY.20543ce18892f7d9.json",
+      "type": "TYPOGRAPHY",
+      "tab": "Type scale & tokens",
+      "tokenCount": 871,
+      "tokenSetCount": 5,
+      "requestedTokenSets": [
+        "Type scale - Emphasized "
+      ]
+    },
+    {
+      "file": "TYPOGRAPHY.20543ce18892f7d9.json",
+      "type": "TYPOGRAPHY",
+      "tab": "Type scale & tokens",
+      "tokenCount": 871,
+      "tokenSetCount": 5,
+      "requestedTokenSets": [
+        "Fonts & weights"
+      ]
+    },
+    {
+      "file": "TYPOGRAPHY.20543ce18892f7d9.json",
+      "type": "TYPOGRAPHY",
+      "tab": "Type scale & tokens",
+      "tokenCount": 871,
+      "tokenSetCount": 5,
+      "requestedTokenSets": [
+        "Fonts & weights"
+      ]
+    }
+  ]
+}

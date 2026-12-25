@@ -1,0 +1,471 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#FEF7FF">
+  <title>形间 · Material 3 Expressive 起始模板</title>
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+
+  <!-- 本页不加载任何外部图标库：用内联 SVG 保持完全离线可用。 -->
+  <svg class="svg-sprite" aria-hidden="true" focusable="false" width="0" height="0">
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m16.5 16.5 4.5 4.5"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2.2M12 19.8V22M4.93 4.93l1.56 1.56M17.51 17.51l1.56 1.56M2 12h2.2M19.8 12H22M4.93 19.07l1.56-1.56M17.51 6.49l1.56-1.56"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20.5 15.2A8.8 8.8 0 0 1 8.8 3.5 8.6 8.6 0 1 0 20.5 15.2Z"/></symbol>
+    <symbol id="i-home" viewBox="0 0 24 24"><path d="m3.5 11 8.5-7 8.5 7v8.5a1 1 0 0 1-1 1h-4.8V15h-5.4v5.5H4.5a1 1 0 0 1-1-1Z"/></symbol>
+    <symbol id="i-grid" viewBox="0 0 24 24"><rect x="4" y="4" width="6" height="6" rx="2"/><rect x="14" y="4" width="6" height="6" rx="2"/><rect x="4" y="14" width="6" height="6" rx="2"/><rect x="14" y="14" width="6" height="6" rx="2"/></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v16H6.5A2.5 2.5 0 0 0 4 21.5Z"/><path d="M4 5.5v16M8 7h8M8 11h6"/></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.3v.2"/></symbol>
+    <symbol id="i-bookmark" viewBox="0 0 24 24"><path d="M6.5 4h11v16l-5.5-3.7L6.5 20Z"/></symbol>
+    <symbol id="i-bookmark-filled" viewBox="0 0 24 24"><path d="M6.5 4h11v16l-5.5-3.7L6.5 20Z" fill="currentColor"/></symbol>
+    <symbol id="i-more" viewBox="0 0 24 24"><circle cx="12" cy="5" r="1.4" fill="currentColor" stroke="none"/><circle cx="12" cy="12" r="1.4" fill="currentColor" stroke="none"/><circle cx="12" cy="19" r="1.4" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.2 4.2L19 6.8"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 2.5c.6 5 2.6 7.4 8 9.5-5.4 2.1-7.4 4.5-8 9.5-.6-5-2.6-7.4-8-9.5 5.4-2.1 7.4-4.5 8-9.5Z" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></symbol>
+    <symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5Z"/><path d="m3 12 9 5 9-5M3 16l9 5 9-5"/></symbol>
+  </svg>
+
+  <div class="ambient ambient--one" aria-hidden="true"></div>
+  <div class="ambient ambient--two" aria-hidden="true"></div>
+
+  <div class="app-shell">
+    <aside class="rail" aria-label="侧边导航">
+      <a class="brand" href="#home" aria-label="形间 · 返回首页">
+        <span class="brand-mark" aria-hidden="true"><span></span><span></span></span>
+        <span class="brand-name">形间</span>
+      </a>
+      <nav class="rail-nav" aria-label="主导航">
+        <a class="rail-item is-active" href="#home" data-nav="home" aria-current="page">
+          <svg class="icon" aria-hidden="true"><use href="#i-home"/></svg><span>今天</span>
+        </a>
+        <a class="rail-item" href="#lab" data-nav="lab">
+          <svg class="icon" aria-hidden="true"><use href="#i-grid"/></svg><span>组件</span>
+        </a>
+        <a class="rail-item" href="#library" data-nav="library">
+          <svg class="icon" aria-hidden="true"><use href="#i-book"/></svg><span>指南</span>
+        </a>
+        <a class="rail-item" href="#about" data-nav="about">
+          <svg class="icon" aria-hidden="true"><use href="#i-info"/></svg><span>关于</span>
+        </a>
+      </nav>
+      <div class="rail-foot">
+        <button class="rail-create" type="button" data-open-create aria-label="新建项目">
+          <span class="rail-create__icon" aria-hidden="true"><svg class="icon"><use href="#i-plus"/></svg></span>
+          <span class="rail-create__label">新建项目</span>
+        </button>
+      </div>
+    </aside>
+
+    <div class="page">
+      <header class="top-bar">
+        <a class="top-brand" href="#home" aria-label="形间 · 首页">
+          <span class="brand-mark brand-mark--small" aria-hidden="true"><span></span><span></span></span>
+          <span>形间</span>
+        </a>
+        <button class="search-trigger" id="searchTrigger" type="button" aria-haspopup="dialog" aria-label="搜索页面与组件">
+          <svg class="icon" aria-hidden="true"><use href="#i-search"/></svg>
+          <span>搜索页面与组件</span>
+          <kbd>⌘ K</kbd>
+        </button>
+        <div class="top-actions">
+          <button class="icon-btn has-tooltip" type="button" data-tooltip="切换外观" aria-label="切换外观" id="themeToggle">
+            <svg class="icon icon-sun" aria-hidden="true"><use href="#i-sun"/></svg>
+            <svg class="icon icon-moon" aria-hidden="true"><use href="#i-moon"/></svg>
+          </button>
+          <button class="avatar" type="button" aria-label="账户：林语">林</button>
+        </div>
+      </header>
+
+      <main id="main" tabindex="-1">
+        <!-- HERO -->
+        <section class="section hero" id="home" aria-labelledby="hero-title">
+          <div class="hero-copy">
+            <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> M3 Expressive · 离线起始模板</p>
+            <h1 id="hero-title" class="hero-title md-emphasized-display-large">把想法，<br><span class="hero-accent">做成形。</span></h1>
+            <p class="hero-lead">一个有呼吸感的 Material 3 工作台。令牌、组件、动效与无障碍规则都在本地，不依赖外部字体或图标服务。</p>
+            <div class="hero-actions">
+              <button class="btn btn--filled btn--large" type="button" data-open-create>
+                <svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg>新建项目
+              </button>
+              <a class="btn btn--tonal btn--large" href="#lab">
+                浏览组件<svg class="icon icon--end" aria-hidden="true"><use href="#i-arrow"/></svg>
+              </a>
+            </div>
+            <dl class="hero-facts" aria-label="模板要点">
+              <div><dt>40+</dt><dd>语义色角色</dd></div>
+              <div><dt>30</dt><dd>字体样式</dd></div>
+              <div><dt>100%</dt><dd>本地资源</dd></div>
+            </dl>
+          </div>
+
+          <div class="hero-art" aria-hidden="true">
+            <div class="art-orbit art-orbit--one"></div>
+            <div class="art-orbit art-orbit--two"></div>
+            <div class="art-blob art-blob--peach"></div>
+            <div class="art-blob art-blob--lilac"></div>
+            <svg class="art-flower" viewBox="0 0 240 240">
+              <g class="flower-petals">
+                <ellipse cx="120" cy="52" rx="27" ry="40" transform="rotate(0 120 120)"/>
+                <ellipse cx="120" cy="52" rx="27" ry="40" transform="rotate(45 120 120)"/>
+                <ellipse cx="120" cy="52" rx="27" ry="40" transform="rotate(90 120 120)"/>
+                <ellipse cx="120" cy="52" rx="27" ry="40" transform="rotate(135 120 120)"/>
+                <ellipse cx="120" cy="52" rx="27" ry="40" transform="rotate(180 120 120)"/>
+                <ellipse cx="120" cy="52" rx="27" ry="40" transform="rotate(225 120 120)"/>
+                <ellipse cx="120" cy="52" rx="27" ry="40" transform="rotate(270 120 120)"/>
+                <ellipse cx="120" cy="52" rx="27" ry="40" transform="rotate(315 120 120)"/>
+              </g>
+              <circle cx="120" cy="120" r="36" class="flower-core"/>
+              <circle cx="120" cy="120" r="13" class="flower-dot"/>
+            </svg>
+            <div class="art-note art-note--top">
+              <span class="note-symbol"><svg class="icon"><use href="#i-spark"/></svg></span>
+              <span><b>Motion physics</b><small>spring · default</small></span>
+            </div>
+            <div class="art-note art-note--bottom">
+              <span class="note-avatar">形</span>
+              <span><b>形状会回应</b><small>press · morph · settle</small></span>
+            </div>
+            <span class="art-pill">corner · full</span>
+          </div>
+        </section>
+
+        <!-- METRICS -->
+        <section class="section metrics" aria-labelledby="metrics-title">
+          <div class="section-heading">
+            <div>
+              <p class="kicker">本周节奏</p>
+              <h2 id="metrics-title" class="md-emphasized-headline-medium">小小的进展，也值得被看见</h2>
+            </div>
+            <a class="text-link" href="#library">查看复盘<svg class="icon icon--end" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          </div>
+          <div class="metric-grid">
+            <article class="metric-card metric-card--primary">
+              <div class="metric-top"><span class="metric-icon"><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg></span><span class="metric-trend">↑ 12%</span></div>
+              <p class="metric-label">专注时长</p><p class="metric-value">18.5<small>小时</small></p>
+              <div class="metric-bars" aria-hidden="true"><i style="--h:34%"></i><i style="--h:54%"></i><i style="--h:42%"></i><i style="--h:72%"></i><i style="--h:58%"></i><i style="--h:86%"></i><i style="--h:70%"></i></div>
+              <p class="metric-foot">比上周多出 2 小时</p>
+            </article>
+            <article class="metric-card metric-card--tertiary">
+              <div class="metric-top"><span class="metric-icon"><svg class="icon" aria-hidden="true"><use href="#i-spark"/></svg></span><span class="metric-trend">+ 8</span></div>
+              <p class="metric-label">灵感收集</p><p class="metric-value">46<small>条</small></p>
+              <div class="metric-bubbles" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+              <p class="metric-foot">最活跃的一天是周三</p>
+            </article>
+            <article class="metric-card metric-card--secondary">
+              <div class="metric-top"><span class="metric-icon"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></span><span class="metric-trend">75%</span></div>
+              <p class="metric-label">已完成目标</p><p class="metric-value">12<small>/ 16 项</small></p>
+              <div class="metric-ring" aria-hidden="true"><span>75</span></div>
+              <p class="metric-foot">再完成 4 项就达成本周目标</p>
+            </article>
+          </div>
+        </section>
+
+        <!-- COMPONENT LAB -->
+        <section class="section lab" id="lab" aria-labelledby="lab-title">
+          <div class="section-heading">
+            <div>
+              <p class="kicker">组件游乐场</p>
+              <h2 id="lab-title" class="md-emphasized-headline-medium">不只是好看，是真的能用</h2>
+            </div>
+            <p class="section-aside">以下控件都可用键盘操作；状态变化不会只依赖颜色。</p>
+          </div>
+
+          <div class="lab-grid">
+            <article class="panel panel--actions">
+              <div class="panel-head">
+                <div><p class="panel-index">01</p><h3 class="md-emphasized-title-large">动作与层级</h3></div>
+                <span class="tag">Button family</span>
+              </div>
+              <p class="panel-copy">一个区域只保留一个最突出的动作。其余按重要性降为 tonal、outlined、text 或仅图标。</p>
+              <div class="button-row" role="group" aria-label="强调等级">
+                <button class="btn btn--filled" type="button" data-toast="已保存到「灵感工坊」">保存工作</button>
+                <button class="btn btn--tonal" type="button" data-toast="已打开详情预览">查看详情</button>
+                <button class="btn btn--outlined" type="button" data-toast="已加入稍后处理">稍后处理</button>
+                <button class="btn btn--text" type="button" data-toast="已了解，本提示不再出现">知道了</button>
+              </div>
+              <div class="button-row button-row--icons">
+                <button class="icon-btn icon-btn--filled has-tooltip" type="button" aria-label="收藏这个项目" aria-pressed="false" id="bookmarkToggle" data-tooltip="收藏">
+                  <svg class="icon" aria-hidden="true"><use href="#i-bookmark"/></svg>
+                </button>
+                <button class="icon-btn icon-btn--tonal has-tooltip" type="button" aria-label="共享项目，2 条新消息" data-tooltip="共享与消息" data-toast="共享链接已复制">
+                  <span class="badge" aria-hidden="true">2</span><svg class="icon" aria-hidden="true"><use href="#i-layers"/></svg>
+                </button>
+                <div class="menu-anchor">
+                  <button class="icon-btn has-tooltip" type="button" id="menuButton" aria-haspopup="menu" aria-expanded="false" aria-controls="actionMenu" aria-label="更多项目操作" data-tooltip="更多操作">
+                    <svg class="icon" aria-hidden="true"><use href="#i-more"/></svg>
+                  </button>
+                  <div class="menu" id="actionMenu" role="menu" aria-labelledby="menuButton" hidden>
+                    <button class="menu-item" type="button" role="menuitem"><svg class="icon" aria-hidden="true"><use href="#i-bookmark"/></svg>收藏项目<kbd>⌘ D</kbd></button>
+                    <button class="menu-item" type="button" role="menuitem"><svg class="icon" aria-hidden="true"><use href="#i-layers"/></svg>复制为模板</button>
+                    <div class="menu-divider" role="separator"></div>
+                    <button class="menu-item menu-item--danger" type="button" role="menuitem" data-open-delete><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg>删除项目</button>
+                  </div>
+                </div>
+                <span class="inline-note">试试 Tab、空格与 Esc</span>
+              </div>
+              <div class="chip-row" role="group" aria-label="筛选项目标签">
+                <button class="chip chip--filter" type="button" aria-pressed="true"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>全部</button>
+                <button class="chip chip--filter" type="button" aria-pressed="false">界面设计</button>
+                <button class="chip chip--filter" type="button" aria-pressed="false">动效</button>
+                <button class="chip chip--input" type="button" data-toast="已添加标签「探索中」"><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg>添加标签</button>
+              </div>
+            </article>
+
+            <article class="panel panel--selection">
+              <div class="panel-head">
+                <div><p class="panel-index">02</p><h3 class="md-emphasized-title-large">选择与状态</h3></div>
+                <span class="tag">Selection</span>
+              </div>
+              <p class="panel-copy">互斥选项用单选/分段组；独立设置用开关；多选用复选框。</p>
+              <p class="field-caption" id="rangeLabel">工作区视图</p>
+              <div class="connected-group" role="radiogroup" aria-labelledby="rangeLabel" data-connected>
+                <button class="connected-item is-selected" type="button" role="radio" aria-checked="true" tabindex="0">单栏</button>
+                <button class="connected-item" type="button" role="radio" aria-checked="false" tabindex="-1">双栏</button>
+                <button class="connected-item" type="button" role="radio" aria-checked="false" tabindex="-1">自由</button>
+              </div>
+              <div class="control-stack">
+                <label class="switch-row">
+                  <span><b>自动保存草稿</b><small>停止输入 2 秒后写入本地</small></span>
+                  <span class="switch"><input type="checkbox" role="switch" id="autoSave" checked><span class="switch-track" aria-hidden="true"><span class="switch-thumb"></span></span></span>
+                </label>
+                <label class="switch-row">
+                  <span><b>减少装饰动效</b><small>不影响进度与状态反馈</small></span>
+                  <span class="switch"><input type="checkbox" role="switch" id="calmMotion"><span class="switch-track" aria-hidden="true"><span class="switch-thumb"></span></span></span>
+                </label>
+              </div>
+              <div class="check-radio-row">
+                <label class="check-row"><input type="checkbox" checked><span class="check-box" aria-hidden="true"><svg class="icon"><use href="#i-check"/></svg></span>包含示例数据</label>
+                <label class="check-row"><input type="checkbox"><span class="check-box" aria-hidden="true"><svg class="icon"><use href="#i-check"/></svg></span>同步到云端</label>
+              </div>
+            </article>
+
+            <article class="panel panel--form">
+              <div class="panel-head">
+                <div><p class="panel-index">03</p><h3 class="md-emphasized-title-large">起草一个新想法</h3></div>
+                <span class="tag">Input</span>
+              </div>
+              <form id="draftForm" novalidate>
+                <div class="field">
+                  <input id="projectName" name="projectName" type="text" placeholder=" " autocomplete="off" required>
+                  <label for="projectName">项目名称</label>
+                </div>
+                <div class="field">
+                  <input id="projectNote" name="projectNote" type="text" placeholder=" " autocomplete="off">
+                  <label for="projectNote">一句话说明（可选）</label>
+                </div>
+                <div class="range-row">
+                  <label for="hours">预计投入 <output id="hoursOut" for="hours">6 小时</output></label>
+                  <input id="hours" name="hours" type="range" min="1" max="12" step="1" value="6">
+                  <div class="range-legend" aria-hidden="true"><span>1h</span><span>6h</span><span>12h</span></div>
+                </div>
+                <button class="btn btn--filled btn--full" type="submit">保存到草稿箱</button>
+              </form>
+            </article>
+
+            <article class="panel panel--feedback">
+              <div class="panel-head">
+                <div><p class="panel-index">04</p><h3 class="md-emphasized-title-large">反馈与内容组织</h3></div>
+                <span class="tag">Tabs · Snackbar · Progress</span>
+              </div>
+              <div class="tabs-demo" data-tabs>
+                <div class="tabs" role="tablist" aria-label="发布提示">
+                  <button class="tab is-active" type="button" role="tab" id="tab-design" aria-selected="true" aria-controls="panel-design" tabindex="0">设计</button>
+                  <button class="tab" type="button" role="tab" id="tab-dev" aria-selected="false" aria-controls="panel-dev" tabindex="-1">开发</button>
+                  <button class="tab" type="button" role="tab" id="tab-ship" aria-selected="false" aria-controls="panel-ship" tabindex="-1">发布</button>
+                </div>
+                <div class="tab-panel" role="tabpanel" id="panel-design" aria-labelledby="tab-design" tabindex="0">
+                  <span class="tab-icon tab-icon--primary" aria-hidden="true"><svg class="icon"><use href="#i-spark"/></svg></span>
+                  <div><b>先让层级说清楚</b><p>一个主操作、少量强调色、足够的留白。Expressive 的张力应集中在关键时刻。</p></div>
+                </div>
+                <div class="tab-panel" role="tabpanel" id="panel-dev" aria-labelledby="tab-dev" tabindex="0" hidden>
+                  <span class="tab-icon tab-icon--tertiary" aria-hidden="true"><svg class="icon"><use href="#i-layers"/></svg></span>
+                  <div><b>组件只读语义令牌</b><p>用 <code>--md-sys-color-*</code> 与 type role，不在业务 CSS 中写死 hex 或 px 字号。</p></div>
+                </div>
+                <div class="tab-panel" role="tabpanel" id="panel-ship" aria-labelledby="tab-ship" tabindex="0" hidden>
+                  <span class="tab-icon tab-icon--secondary" aria-hidden="true"><svg class="icon"><use href="#i-check"/></svg></span>
+                  <div><b>带着检查单发布</b><p>深色、200% 文本、键盘焦点、减少动效与真实长文案都通过后再上线。</p></div>
+                </div>
+              </div>
+              <div class="progress-block">
+                <div class="progress-head"><span>本周发布准备度</span><strong>72%</strong></div>
+                <div class="linear-progress" role="progressbar" aria-label="本周发布准备度" aria-valuemin="0" aria-valuemax="100" aria-valuenow="72"><span style="width:72%"></span></div>
+              </div>
+              <div class="feedback-actions">
+                <button class="btn btn--tonal" type="button" data-toast="已同步 3 个本地更改" data-action="撤销">显示提示</button>
+                <button class="btn btn--outlined" type="button" data-open-sheet>打开快捷面板</button>
+                <span class="loading-cluster" role="status" aria-label="正在同步"><i></i><i></i><i></i><i></i></span>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- GUIDE / CHECKLIST -->
+        <section class="section library" id="library" aria-labelledby="library-title">
+          <div class="section-heading">
+            <div>
+              <p class="kicker">重置应用之前</p>
+              <h2 id="library-title" class="md-emphasized-headline-medium">三条规则，一张会发光的检查单</h2>
+            </div>
+            <p class="section-aside">内容来自官方规范，并整理为可执行的中文工作流。</p>
+          </div>
+          <div class="guide-layout">
+            <div class="rule-list">
+              <article class="rule-card">
+                <span class="rule-number">01</span>
+                <div><h3 class="md-emphasized-title-large">先结构，后皮肤</h3><p>先按断点搭 bars → rails → panes，决定一个屏幕只服务一个主任务。然后才给组件加颜色、圆角和动效。</p></div>
+                <span class="rule-mark rule-mark--primary" aria-hidden="true"><svg class="icon"><use href="#i-layers"/></svg></span>
+              </article>
+              <article class="rule-card">
+                <span class="rule-number">02</span>
+                <div><h3 class="md-emphasized-title-large">令牌是契约</h3><p>品牌变化只重映射 <code>--md-sys-*</code>。组件消费 <code>primary</code> 与配对的 <code>on-primary</code>，而不是到处写紫色 hex。</p></div>
+                <span class="rule-mark rule-mark--tertiary" aria-hidden="true"><svg class="icon"><use href="#i-spark"/></svg></span>
+              </article>
+              <article class="rule-card">
+                <span class="rule-number">03</span>
+                <div><h3 class="md-emphasized-title-large">可达性不是最后的补丁</h3><p>48×48 触控目标、可见焦点环、Enter/Space/Esc、减少动效和错误的多重提示，都属于组件本体。</p></div>
+                <span class="rule-mark rule-mark--secondary" aria-hidden="true"><svg class="icon"><use href="#i-check"/></svg></span>
+              </article>
+            </div>
+            <article class="panel checklist-panel">
+              <div class="panel-head">
+                <div><p class="panel-index">Live</p><h3 class="md-emphasized-title-large">重置检查单</h3></div>
+                <span class="tag">可交互</span>
+              </div>
+              <p class="panel-copy">勾选你已完成的项。进度会同步到视觉、读屏与键盘状态。</p>
+              <ul class="task-list" id="resetChecklist">
+                <li><label class="task"><input type="checkbox" checked><span class="check-box" aria-hidden="true"><svg class="icon"><use href="#i-check"/></svg></span><span>冻结旧的硬编码颜色与字号</span></label></li>
+                <li><label class="task"><input type="checkbox"><span class="check-box" aria-hidden="true"><svg class="icon"><use href="#i-check"/></svg></span><span>接入并验证 light / dark 令牌</span></label></li>
+                <li><label class="task"><input type="checkbox"><span class="check-box" aria-hidden="true"><svg class="icon"><use href="#i-check"/></svg></span><span>把主导航改成 rail + 底部栏切换</span></label></li>
+                <li><label class="task"><input type="checkbox"><span class="check-box" aria-hidden="true"><svg class="icon"><use href="#i-check"/></svg></span><span>逐类替换按钮、输入、弹层并过键盘验收</span></label></li>
+                <li><label class="task"><input type="checkbox"><span class="check-box" aria-hidden="true"><svg class="icon"><use href="#i-check"/></svg></span><span>在 320px、200% 文本和减少动效下复测</span></label></li>
+              </ul>
+              <div class="checklist-footer">
+                <div><span class="checklist-count"><strong id="checkCount">1</strong> / 5 已完成</span><span class="checklist-caption">每一步都可验证</span></div>
+                <div class="linear-progress linear-progress--check" id="checkProgress" role="progressbar" aria-label="重置检查单进度" aria-valuemin="0" aria-valuemax="5" aria-valuenow="1"><span style="width:20%"></span></div>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- ABOUT -->
+        <section class="section about" id="about" aria-labelledby="about-title">
+          <div class="about-card">
+            <div class="about-copy">
+              <p class="kicker">关于这个模板</p>
+              <h2 id="about-title" class="md-emphasized-headline-medium">一份能带走的 Material 3</h2>
+              <p>原生 HTML、CSS 与少量 JavaScript；没有构建依赖，也没有外部网络请求。把它复制到任意框架项目中，再用组件目录与规范原文逐步扩展。</p>
+              <div class="about-tags"><span>无构建步骤</span><span>语义化 HTML</span><span>CSS 令牌</span><span>原生 dialog / popover</span></div>
+            </div>
+            <div class="swatch-board" aria-label="当前主题色板">
+              <div class="swatch swatch--primary"><span>Primary</span><b>#6750A4</b></div>
+              <div class="swatch swatch--secondary"><span>Secondary</span><b>#625B71</b></div>
+              <div class="swatch swatch--tertiary"><span>Tertiary</span><b>#7D5260</b></div>
+              <div class="swatch swatch--surface"><span>Surface</span><b>#FEF7FF</b></div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <span>形间 · Material 3 Expressive 起始模板</span>
+        <span>内容快照 2026-12-17 · 本地知识库版本</span>
+      </footer>
+    </div>
+
+    <nav class="bottom-nav" aria-label="底部主导航">
+      <a class="bottom-item is-active" href="#home" data-nav="home" aria-current="page"><span class="bottom-icon"><svg class="icon" aria-hidden="true"><use href="#i-home"/></svg></span><span>今天</span></a>
+      <a class="bottom-item" href="#lab" data-nav="lab"><span class="bottom-icon"><svg class="icon" aria-hidden="true"><use href="#i-grid"/></svg></span><span>组件</span></a>
+      <a class="bottom-item" href="#library" data-nav="library"><span class="bottom-icon"><svg class="icon" aria-hidden="true"><use href="#i-book"/></svg></span><span>指南</span></a>
+      <a class="bottom-item" href="#about" data-nav="about"><span class="bottom-icon"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg></span><span>关于</span></a>
+    </nav>
+
+    <button class="mobile-fab" type="button" data-open-create aria-label="新建项目">
+      <svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg>
+    </button>
+  </div>
+
+  <!-- Snackbar -->
+  <div class="snackbar" id="snackbar" role="status" aria-live="polite" hidden>
+    <span id="snackbarText"></span>
+    <button class="snackbar-action" id="snackbarAction" type="button" hidden>撤销</button>
+    <button class="snackbar-close" id="snackbarClose" type="button" aria-label="关闭提示"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+  </div>
+
+  <!-- Create dialog -->
+  <dialog class="dialog" id="createDialog" aria-labelledby="createTitle">
+    <form id="createForm">
+      <div class="dialog-head">
+        <span class="dialog-symbol dialog-symbol--primary" aria-hidden="true"><svg class="icon"><use href="#i-spark"/></svg></span>
+        <button class="icon-btn dialog-close" type="button" data-close aria-label="关闭"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+      </div>
+      <h2 id="createTitle" class="md-emphasized-headline-small">新建一个想法</h2>
+      <p class="dialog-copy">先给它一个名字。你随时可以把草稿移动或删除。</p>
+      <div class="field">
+        <input id="newProjectName" name="newProjectName" type="text" placeholder=" " autocomplete="off" required>
+        <label for="newProjectName">项目名称</label>
+      </div>
+      <div class="dialog-actions">
+        <button class="btn btn--text" type="button" data-close>取消</button>
+        <button class="btn btn--filled" type="submit"><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg>创建项目</button>
+      </div>
+    </form>
+  </dialog>
+
+  <!-- Confirm dialog -->
+  <dialog class="dialog dialog--compact" id="deleteDialog" aria-labelledby="deleteTitle">
+    <div class="dialog-head">
+      <span class="dialog-symbol dialog-symbol--error" aria-hidden="true"><svg class="icon"><use href="#i-close"/></svg></span>
+      <button class="icon-btn dialog-close" type="button" data-close aria-label="关闭"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+    </div>
+    <h2 id="deleteTitle" class="md-emphasized-headline-small">删除这个项目？</h2>
+    <p class="dialog-copy">「灵感工坊」及其草稿会移到回收站。此操作不会立即永久删除，但会从你的工作区消失。</p>
+    <div class="dialog-actions">
+      <button class="btn btn--text" type="button" data-close autofocus>保留项目</button>
+      <button class="btn btn--danger" type="button" id="confirmDelete">移到回收站</button>
+    </div>
+  </dialog>
+
+  <!-- Search dialog -->
+  <dialog class="dialog dialog--search" id="searchDialog" aria-labelledby="searchTitle">
+    <h2 id="searchTitle" class="sr-only">站内搜索</h2>
+    <div class="search-field">
+      <svg class="icon" aria-hidden="true"><use href="#i-search"/></svg>
+      <input id="searchInput" type="search" placeholder="输入关键词：按钮、布局、色彩、动效……" autocomplete="off" aria-label="搜索页面与组件">
+      <button class="icon-btn" type="button" data-close aria-label="关闭搜索"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+    </div>
+    <p class="search-hint">本地快速跳转</p>
+    <div class="search-results" id="searchResults">
+      <a href="#home" data-search="首页 理念 动态色 Material 3 Expressive 介绍"><svg class="icon" aria-hidden="true"><use href="#i-home"/></svg><span><b>今天</b><small>M3 Expressive 起始页与核心理念</small></span></a>
+      <a href="#lab" data-search="组件 按钮 button 输入 表单 选择 芯片 菜单 tabs 反馈"><svg class="icon" aria-hidden="true"><use href="#i-grid"/></svg><span><b>组件游乐场</b><small>Button、Input、Selection、Tabs、Snackbar</small></span></a>
+      <a href="#library" data-search="指南 布局 断点 色彩 排版 动效 形状 检查单"><svg class="icon" aria-hidden="true"><use href="#i-book"/></svg><span><b>重置指南</b><small>三条实施规则与可交互检查单</small></span></a>
+      <a href="#about" data-search="关于 令牌 tokens CSS 本地 离线 字体"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg><span><b>关于模板</b><small>技术栈、令牌与颜色样本</small></span></a>
+    </div>
+    <p class="search-empty" id="searchEmpty" hidden>没有匹配项。试试「布局」或「按钮」。</p>
+  </dialog>
+
+  <!-- Bottom / side sheet -->
+  <dialog class="sheet" id="sheetDialog" aria-labelledby="sheetTitle">
+    <div class="sheet-handle" aria-hidden="true"></div>
+    <div class="sheet-head">
+      <div><p class="kicker">快捷面板</p><h2 id="sheetTitle" class="md-emphasized-headline-small">继续刚才的工作</h2></div>
+      <button class="icon-btn" type="button" data-close aria-label="关闭面板"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+    </div>
+    <p class="sheet-copy">sheet 承载辅助内容，不阻断主任务。窄屏从底部进入，宽屏停靠到右侧。</p>
+    <div class="sheet-grid">
+      <button class="quick-card" type="button" data-toast="已恢复上次编辑位置"><span class="quick-symbol quick-symbol--primary"><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg></span><span><b>继续编辑</b><small>「灵感工坊」· 2 分钟前</small></span></button>
+      <button class="quick-card" type="button" data-toast="已创建空白草稿"><span class="quick-symbol quick-symbol--tertiary"><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></span><span><b>空白草稿</b><small>从一张干净的画布开始</small></span></button>
+      <button class="quick-card" type="button" data-open-create><span class="quick-symbol quick-symbol--secondary"><svg class="icon" aria-hidden="true"><use href="#i-spark"/></svg></span><span><b>从模板新建</b><small>3 个本地模板可选</small></span></button>
+    </div>
+  </dialog>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
